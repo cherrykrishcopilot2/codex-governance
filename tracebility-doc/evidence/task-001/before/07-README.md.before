@@ -1,0 +1,21 @@
+# Factory Documentation
+
+All files in this collection belong to the `arc-honeywell-factory` repository. Updated: 16 October 2026.
+
+| Folder / file | Contents | Entry point |
+|---|---|---|
+| `tasks/` | Numbered task audit records and the task index. | [Task index](tasks/tasks.md) |
+| `client-demo/` | Client preparation, demo guides, questions, workflow diagrams and the security control matrix. | [Client demo index](client-demo/README.md) |
+| `meetings/` | Dated meeting packs, master action trackers, child records and reusable templates. | [Meeting index](meetings/README.md) |
+| `evidence/` | Retained source/test/scan/review evidence. Preserve original bytes. | Follow the evidence links in the task or client document. |
+| `implementation-plan.md` | Collection-level implementation history and current plan. | [Implementation plan](implementation-plan.md) |
+
+The layout was reorganized on 15–16 October 2026. Current Markdown links use these locations. Literal paths and commands in historical audit text retain their original execution context; do not treat an old command path as the current document location.
+
+```mermaid
+flowchart TD
+    N01["1. docs/charan-doc"] --> N02["2. tasks: task records and index"]
+    N01 --> N03["3. client-demo: preparation and review documents"]
+    N01 --> N04["4. meetings: master trackers and child records"]
+    N01 --> N05["5. evidence: retained artifacts"]
+```

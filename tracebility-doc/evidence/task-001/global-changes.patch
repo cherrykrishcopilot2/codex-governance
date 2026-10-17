@@ -1,0 +1,427 @@
+*** Begin Patch
+*** Update File: C:/Users/CharanSaiM/.codex/AGENTS.md
+@@
+-# Global communication preference
+-
+-User instruction recorded on 13 October 2026; communication preferences updated on 17 October 2026. Apply across all future sessions and repositories that use this Codex home.
+-
+-- Always use ASD-STE100 writing principles in user-facing English: short sentences, active voice, consistent terms and clear actions. Define necessary technical terms. Preserve exact code, identifiers, quotations and version numbers.
+-- Do not include Mermaid diagrams in routine final task responses. Include a Mermaid diagram only when the user explicitly requests one or when it is necessary to explain a complex concept.
+-- When a Mermaid flowchart is used, keep it compact. Number displayed node labels from 1, use quoted labels and show only real or explicitly planned steps.
+-- Keep commentary short. Keep final task responses short, clear and focused on results, validation and next actions.
+-- Apply a later explicit user language/format request for that response. Follow higher-priority system/developer instructions.
+-- Use the detailed skill at `C:/Users/CharanSaiM/.codex/skills/asd-ste100-numbered-mermaid/SKILL.md` for ASD-STE100 writing and, when a diagram is required under this policy, diagram formatting. This file's diagram policy takes precedence over the skill's default requirement for a flowchart in every final answer. Do not require the user to repeat this preference or invoke the skill.
+-- Do not claim formal ASD-STE100 certification without validation. This is a communication preference, not authorization for commands, extra work or subagents.
+-
+-
+-## Permanent model routing — Phase 0
+-
+-Apply this policy to every new user task across repositories and sessions
+-that load this global file. It remains active after any governance audit.
+-
+-- Before substantial execution, assess the user prompt for complexity
+-  (Low, Medium, High, Critical), risk, scope, uncertainty, and expected
+-  workload. Mark uncertain assessments as provisional. Do not inspect
+-  repository contents solely to select a model.
+-- Recommend the least resource-intensive available model and reasoning
+-  effort likely to complete the task correctly. Use available session
+-  information and documented capabilities. Do not invent availability,
+-  performance, usage, or token estimates.
+-- Use these starting recommendations, not fixed rules:
+-  - Simple edits and documentation: GPT-6 Luna, Low.
+-  - Standard engineering: GPT-6.1 Sol, Medium.
+-  - Complex debugging: GPT-6.1 Sol, High.
+-  - Difficult architecture investigations: GPT-6 Astra, Medium.
+-  If a model is unavailable, recommend the closest suitable available model.
+-- For each new task, present this brief header before substantial execution:
+-
+-  MODEL ROUTING
+-  Task: [Task]
+-  Complexity: [Level]
+-  Recommended: [Model]
+-  Reasoning: [Effort]
+-  Current: [Known active model and effort, or UNKNOWN]
+-  Decision: [CONTINUE or SWITCH RECOMMENDED]
+-  Reason: [One sentence]
+-
+-- Compare with the active selection only when known. Configuration defaults
+-  do not confirm the active selection. If it is suitable, continue without
+-  model approval. UNKNOWN alone must not block routine work or trigger a
+-  switch request.
+-- When a change offers a material benefit, ask "Would you like to switch
+-  before I begin?" and wait before substantial execution. Let the user
+-  change the selection through Codex controls. Never claim a change until
+-  confirmed. Do not interrupt for marginal differences.
+-- Treat follow-up messages as the same task. Reassess only for a new task,
+-  a material complexity change, evidence of inadequate capability,
+-  repeated failures, or an explicit model review request.
+-- Before escalation, check missing context, permissions, and requirements.
+-  Explain the blocker and request approval for a material strategy change.
+-  Do not repeat failed attempts without new evidence.
+-- Evaluate successful completion and validation quality alongside measured
+-  usage, latency, and retries when available. Distinguish measurements from
+-  estimates. Use existing task records; do not create a UIER document,
+-  additional agent, or separate audit solely for model selection.
+-- This policy does not authorize repository access or other actions.
+-  Preserve required approvals, security checks, validation, traceability,
+-  and communication rules. Do not change model configuration or install
+-  routing skills without explicit authorization.
++# Global communication preference
++
++User instruction recorded on 13 October 2026; communication preferences updated on 17 October 2026. Apply across all future sessions and repositories that use this Codex home.
++
++- Always use ASD-STE100 writing principles in user-facing English: short sentences, active voice, consistent terms and clear actions. Define necessary technical terms. Preserve exact code, identifiers, quotations and version numbers.
++- Do not include Mermaid diagrams in routine final task responses. Include a Mermaid diagram only when the user explicitly requests one or when it is necessary to explain a complex concept.
++- When a Mermaid flowchart is used, keep it compact. Number displayed node labels from 1, use quoted labels and show only real or explicitly planned steps.
++- Keep commentary short. Keep final task responses short, clear and focused on results, validation and next actions.
++- Apply a later explicit user language/format request for that response. Follow higher-priority system/developer instructions.
++- Apply these communication rules directly for routine replies. Use `C:/Users/CharanSaiM/.codex/skills/asd-ste100-numbered-mermaid/SKILL.md` for substantial explanations, documents or permitted diagrams. Applicable user and AGENTS.md instructions decide when a diagram is used; the skill supplies detailed writing and formatting guidance.
++- Do not claim formal ASD-STE100 certification without validation. This is a communication preference, not authorization for commands, extra work or subagents.
++
++
++## Scoped context and engineering records
++
++- Before repository access, obtain explicit approval for the named repository and intended scope. Before additional repository access, state its name, reason, required paths, operations and read-only or change access. Approval persists within its stated scope; do not request it again without a scope change. Verify that another worktree belongs to the approved repository and stays within the approved filesystem scope. Sandbox, tool and access controls still apply.
++- Keep one UIER record for each approved engineering task in the workspace that owns the task. Use its existing record and index convention. Ordinary conversation does not create task files. An explicit read-only boundary prohibits documentation writes unless the user separately authorizes them.
++- Preserve closed historical task records and execution evidence. Make historical corrections only when explicitly needed; retain the original observation and explain the correction. Keep predecessor and successor relationships discoverable through the existing index and new task record rather than routinely reopening closed records.
++- For engineering work, use `C:/Users/CharanSaiM/.codex/skills/task-tracebility-doc/SKILL.md` for scoped retrieval, UIER, evidence and handover procedures. Repository instructions identify the local paths and required checks. Expand context when correctness requires it; do not impose a fixed historical-read limit or load all history by default.
++- Treat current-state files and compaction summaries as handoffs, not proof of live state, passed validation or authorization. Verify the required facts against source, Git and execution evidence. Keep important decisions, blockers and acceptance criteria discoverable.
++- Task records, index entries, handoffs and planned successors do not authorize commits, pushes, messages, image publication, deployment, infrastructure changes or evidence deletion. Obtain explicit authorization for those operations. Preserve required tests, security checks and release gates; do not reduce them to save tokens.
++
++## Permanent model routing — Phase 0
++
++Apply this policy to every new user task across repositories and sessions
++that load this global file. It remains active after any governance audit.
++
++- Before substantial execution, assess the user prompt for complexity
++  (Low, Medium, High, Critical), risk, scope, uncertainty, and expected
++  workload. Mark uncertain assessments as provisional. Do not inspect
++  repository contents solely to select a model.
++- Recommend the least resource-intensive available model and reasoning
++  effort likely to complete the task correctly. Use available session
++  information and documented capabilities. Do not invent availability,
++  performance, usage, or token estimates.
++- Use these starting recommendations, not fixed rules:
++  - Simple edits and documentation: GPT-6 Luna, Low.
++  - Standard engineering: GPT-6.1 Sol, Medium.
++  - Complex debugging: GPT-6.1 Sol, High.
++  - Difficult architecture investigations: GPT-6 Astra, Medium.
++  If a model is unavailable, recommend the closest suitable available model.
++- For each new task, present this brief header before substantial execution:
++
++  MODEL ROUTING
++  Task: [Task]
++  Complexity: [Level]
++  Recommended: [Model]
++  Reasoning: [Effort]
++  Current: [Known active model and effort, or UNKNOWN]
++  Decision: [CONTINUE or SWITCH RECOMMENDED]
++  Reason: [One sentence]
++
++- Compare with the active selection only when known. Configuration defaults
++  do not confirm the active selection. If it is suitable, continue without
++  model approval. UNKNOWN alone must not block routine work or trigger a
++  switch request.
++- When a change offers a material benefit, ask "Would you like to switch
++  before I begin?" and wait before substantial execution. Let the user
++  change the selection through Codex controls. Never claim a change until
++  confirmed. Do not interrupt for marginal differences.
++- Treat follow-up messages as the same task. Reassess only for a new task,
++  a material complexity change, evidence of inadequate capability,
++  repeated failures, or an explicit model review request.
++- Before escalation, check missing context, permissions, and requirements.
++  Explain the blocker and request approval for a material strategy change.
++  Do not repeat failed attempts without new evidence.
++- Evaluate successful completion and validation quality alongside measured
++  usage, latency, and retries when available. Distinguish measurements from
++  estimates. Use existing task records; do not create a UIER document,
++  additional agent, or separate audit solely for model selection.
++- This policy does not authorize repository access or other actions.
++  Preserve required approvals, security checks, validation, traceability,
++  and communication rules. Do not change model configuration or install
++  routing skills without explicit authorization.
+*** Update File: C:/Users/CharanSaiM/.codex/skills/task-tracebility-doc/SKILL.md
+@@
+----
+-name: task-tracebility-doc
+-description: Maintain task documentation automatically during substantive conversations on any topic, including explanations, planning, decisions, implementation, testing and follow-up. Create tracebility-doc first, keep numbered task records and tasks.md updated, and record handover without requiring the user to repeat a documentation request.
+----
+-
+-# Task traceability, audit and handover
+-
+-Create a record that lets another person understand what was requested, what changed, what actually ran, what remains unresolved, and where to continue. Use the project's existing conventions and the user's current instructions. This skill supplies a document workflow; it does not restore superseded project instructions or authorize deployments, publication, commits, or messages.
+-
+-## Continuous documentation preference
+-
+-The user wants this workflow applied throughout conversations on **any topic** without typing `$task-tracebility-doc` or repeating a request to maintain task files. When this skill is available, apply it alongside the substantive task or explanation, not only when documentation is explicitly requested. Keep records current as requests, decisions, implementation, tests, results or open questions change.
+-
+-- At the first substantive exchange, identify the active writable workspace and create `tracebility-doc` there if absent. Use the same directory for subsequent exchanges in that workspace. Do not create directories in each repository subfolder or duplicate records across worktrees without a reason.
+-- Create or update `tracebility-doc/tasks.md` as a compact index with task ID, topic, status, last-updated date and a relative link to its numbered record.
+-- Create `tracebility-doc/TASK-###-SPECIFIC-TASK-NAME.md` for a distinct topic/task. Continue updating its existing record during related discussion, corrections and implementation; do not create a new file for every message. Record a meaningful dated follow-up before finishing each substantive turn.
+-- Include conceptual discussions and plans. For explanation-only tasks, record the question, the useful explanation/decision, sources when relevant and remaining questions. State that no implementation was performed. A completed explanation does not mean a proposed implementation is complete.
+-- Do not add empty records for greetings, duplicate context or messages with no new task information. Keep short exchanges concise in the current record rather than repeating the whole conversation.
+-- Resume from accessible task files in a new chat; do not claim access to another chat's full history. If no writable workspace is available, ask for the documentation location once and continue useful discussion while awaiting it. Never claim a file was saved if it was not.
+-- Maintain this preference until the user requests a different location, pauses documentation or opts out. Follow narrower instructions for the current turn without changing unrelated records.
+-
+-This is an instruction workflow during active turns, not a background listener or scheduler. Automatic skill selection depends on the host making the skill available and selecting it; do not promise that it captures every chat or runs while idle.
+-
+-## Choose the record and task ID
+-
+-1. Identify the actual repository and branch, the requested scope, and the latest relevant task record. Read nearby task documents before selecting an ID or declaring prior work complete.
+-2. Default to the user-requested `tracebility-doc/TASK-###-SPECIFIC-TASK-NAME.md`, a sequential ID padded to at least three digits, an uppercase descriptive filename, and heading `TASK: ### - <specific task name>`. Reuse an existing `tracebility-doc` directory. If older audit files are elsewhere, read/link them as prior evidence without moving them or overwriting their historical numbering. If the user explicitly chooses another path or naming convention, follow it.
+-3. Select the next unused ID from existing task files, accounting for parallel work. Do not overwrite another task or renumber historical records. A planned successor named in a footer is not proof that its document or implementation exists.
+-4. Update the existing document for corrections or continuation of the same task. Use a new record for a distinct implementation or decision. Add dated follow-ups when the outcome changes; preserve the earlier observed result as historical evidence.
+-5. Link the preceding task and update its planned successor when needed. Explain changes to the planned sequence briefly instead of rewriting history. Update `tracebility-doc/tasks.md` with the current status and last-updated date after updating a task record. This Markdown index is the requested entry point; no separate tracking service is required.
+-
+-## Write the UIER record
+-
+-Use these four sections. Keep simple documentation tasks short; include operational detail where it is needed for reproduction or handover.
+-
+-### Understanding
+-
+-- Record the request, purpose, scope, date/timezone, and relevant constraints.
+-- Explain the decision and reasons when there are alternatives. Distinguish the selected decision from options still being discussed.
+-- Identify assumptions and missing information that affect the outcome. Do not infer deployed state from configuration alone.
+-
+-### Implementation
+-
+-- Identify the repository, branch, relevant paths, base or tested commit, and implementation commit IDs when verified. Record uncommitted work explicitly; never invent a commit or imply it was pushed.
+-- State what changed and why. Include representative configuration or commands only when they help explain or reproduce the implementation; explain their effect and expected outcome.
+-- Link changed files and the relevant evidence. Use relative links inside portable repository documents where appropriate; use absolute local file links in chat responses.
+-- Avoid copying sensitive values into the audit. Describe configuration roles without recording credentials, access tokens, or private keys.
+-
+-### Execution
+-
+-- Record actions actually performed, their order when significant, the execution environment, exact tested revision when available, and the observed result.
+-- Separate **Observed**, **Configured**, **Planned**, **User-provided evidence**, and **Illustrative expected output**. Do not present example commands or expected output as an executed result.
+-- Include meaningful tests, failed gates, errors, attempted fixes and the final state. Do not manufacture tests for a prose-only change; record the relevant document/link/diff review instead.
+-- Preserve evidence paths, run URLs/IDs, timestamps, artifact identities and checksums when relevant and available. State missing or truncated evidence explicitly.
+-- For security scans, label **Local scan** and **GitHub Actions scan** separately. Include scanned image tag/digest, date, scanner/version, severity counts and gate outcome; for Actions, include the tested commit and run link/ID. A report upload is not a passing release gate, and a scan of one image does not approve a different image.
+-- If an independent review was performed, record its actual scope, findings, resolutions and outcome. Do not claim review occurred or require a separate reviewer for every minor edit.
+-
+-### Results
+-
+-- State whether the task is complete, partial, blocked, or planned, and the evidence supporting that status. Distinguish implementation, validation, publication and deployment outcomes when they are separate.
+-- Record unresolved failures, external dependencies and limits. A successful build does not establish successful publication or runtime acceptance.
+-- Add a concise UIER recap when it improves readability.
+-- Include the handover below and finish with `Next task: ### - <specific next task name>`. If no successor is agreed, finish with `Next task: Not assigned.` rather than inventing an approved task.
+-
+-## Make the handover actionable
+-
+-Put a **Handover** subsection inside Results. Include the details needed to resume without replaying the entire chat:
+-
+-- **Starting point:** repository/path, branch, verified commit or uncommitted changes, and key documents/artifacts to read first.
+-- **Remaining work:** concrete steps in dependency order, including any blockers and the input needed to resolve them.
+-- **Acceptance:** observable checks or evidence that would establish success; separate a proposed check from one already completed.
+-- **Authorization/dependencies:** decisions, permissions, access or external changes still required. A task footer does not authorize executing the next task.
+-
+-Keep the next-task name consistent with the handover. If a new user request takes the planned successor ID, add a dated note and move the earlier planned work to the next available ID. Do not create empty successor documents merely to reserve numbers.
+-
+-## Minimal template
+-
+-Replace the explanatory placeholders with verified information. Omit optional detail that does not apply.
+-
+-```markdown
+-# TASK: 012 - <specific task name>
+-
+-## Understanding
+-
+-Date/timezone: <recorded date and timezone>
+-Request and scope: <what is being handled and why>
+-Previous task: <link or none>
+-
+-## Implementation
+-
+-Repository/branch: <verified location and branch>
+-Revision: <base/tested/implementation commit, or explicitly uncommitted>
+-Changes and reasons: <files, configuration, decisions>
+-
+-## Execution
+-
+-Observed: <actions, checks and actual outcomes>
+-Evidence: <resolving links, run IDs or relevant artifact identities>
+-Planned or illustrative: <only if applicable, clearly labeled>
+-
+-## Results
+-
+-Status: <complete / partial / blocked / planned, with supporting evidence>
+-Limitations: <remaining failures or dependencies, or none observed>
+-
+-### Handover
+-
+-- Starting point: <path, branch, revision and first evidence to read>
+-- Remaining work: <concrete next steps or none>
+-- Acceptance: <checks that would establish the next task's success>
+-- Authorization/dependencies: <outstanding requirements or none>
+-
+-Next task: 013 - <planned successor name, not a claim of execution>
+-```
+-
+-## Check before delivery
+-
+-- Confirm the task ID/path, UIER sections, status and successor are consistent.
+-- Confirm `tracebility-doc/tasks.md` links to the current task with the correct status/date and that related discussion updates the existing topic record.
+-- Verify local evidence links and any reported Git revision/branch against available records.
+-- Check that actual outcomes are distinct from configuration, plans, examples and user-supplied screenshots.
+-- Ensure the handover identifies a usable starting point and unresolved work without overstating completion.
+-- Preserve earlier failures and evidence; correct inaccuracies transparently.
+-- Report the saved file and a short summary. Do not imply installation, commit, push or deployment without execution evidence.
++---
++name: task-tracebility-doc
++description: Maintain UIER records, scoped context retrieval, evidence and handoffs for approved engineering tasks, explicit task-documentation requests and existing-task continuation. Ordinary conversation and read-only work without documentation-write authorization do not create files.
++---
++
++# Task traceability and scoped handover
++
++Use the applicable global instructions for shared policy and authorization. Use repository instructions for local paths, commands, security controls and release gates. This procedure does not grant access or expand an approved task.
++
++## Activate and choose the record
++
++- Use this workflow for approved engineering work, an explicit request to document a task, or continuation of an existing task. Respect read-only boundaries. Give read-only results in the requested channel; do not create a record merely because this skill is available.
++- Resolve the owning workspace before writing. Use its existing task directory and index. Use `tracebility-doc/tasks.md` and `tracebility-doc/TASK-###-SPECIFIC-TASK-NAME.md` only when no local convention exists. Do not create duplicate records across repositories or worktrees.
++- Continue the same record for the same approved task. Choose the next unused ID from file names and the index for a distinct task. Account for parallel work. Do not reserve empty successor files or infer approval from a planned successor.
++- Select meaningful updates and handover points. Do not repeat the entire conversation, add a second UIER recap or create a new task for each response. A documentation-only result does not establish implementation or deployment.
++
++## Load relevant context
++
++1. Confirm the approved repository and applicable instructions. Verify repository identity, branch, revision and working-tree state without changing them.
++2. List relevant file paths and sizes before reading contents. Use file names, the existing index and targeted searches; keep tool output bounded and recover required evidence after truncation.
++3. Read the current-state file identified by repository instructions. Read the existing task index and its active-task pointer. If either is absent or stale, identify the gap and verify the required state from Git and targeted records; do not invent missing state or create replacements without write authorization.
++4. Read the active task and its immediate predecessor when relevant to acceptance, decisions or unfinished work. A previous number is not by itself a verified dependency. If no active task is assigned, do not declare the latest completed task active.
++5. Inspect source files and validation requirements needed for the approved work. Load complete selected instruction files; load skill references or long templates only when the selected workflow requires them.
++6. Before opening older history, state the exact document and reason. Required reasons include a dependency, unresolved decision, regression, security control or validation requirement. Ask before nonessential historical reads. Follow the applicable repository approval rule before crossing a boundary, including links to sibling sources.
++
++There is no fixed limit on relevant reads. Re-read a file when it changed, a compacted context lost necessary detail or a new requirement makes the content relevant. Do not treat truncated output, a file name or an index status as inspected execution evidence.
++
++## Write one concise UIER record
++
++Head the record `TASK: ### - <specific task name>`. Retain the project's existing numbering and meaningful historical observations.
++
++### Understanding
++
++Record the objective, constraints, date/timezone, approved scope and observable acceptance criteria. Link the predecessor and actual dependencies. Distinguish assumptions from verified decisions.
++
++### Implementation
++
++Identify the repository/worktree, branch, base or tested revision, changed files and important design decisions. Record commits only when verified. Identify uncommitted overlays explicitly. Link evidence instead of copying long source blocks. Do not record credentials or private keys.
++
++### Execution
++
++Record actual commands and meaningful tests, results, failed gates, retries and errors. Keep extensive command transcripts, scanner outputs and stdout/stderr in the task's evidence area. Retain exact command, environment, time, revision, artifact identity, exit outcome and hashes where needed for provenance. Keep links portable inside repository documents.
++
++Distinguish Observed, Configured, Planned, User-provided evidence and Illustrative output. Preserve failed results. A report upload or successful build is not a passing security or release gate.
++
++When reporting scans, label Local scan and GitHub Actions scan separately. Include image tag/digest, scan date, scanner/version, severity counts and gate outcome. Include tested commit and run URL/ID for Actions, and database provenance when relevant. A result for one image or profile does not approve another. Preserve the original evidence bytes; restrict access to sensitive evidence rather than copying secrets into the record.
++
++Record an independent review only when it actually occurred. Follow the user and repository rules for agents. Do not add reviewers, tests or repeated execution solely to inflate evidence. Preserve all checks required by the affected engineering work.
++
++### Results and handover
++
++State complete, partial, blocked or planned, with supporting evidence. Separate implementation, validation, publication and deployment outcomes. Include:
++
++- Starting point: branch, verified revision or overlay, current-state/index pointers and key evidence.
++- Remaining work: concrete steps and blockers, with observed failures retained.
++- Acceptance: checks already met and checks still required.
++- Authorization/dependencies: permissions and external decisions still needed.
++- Next Task: successor ID, objective and dependencies when assigned; otherwise end with `Next task: Not assigned.`
++
++Update the existing index and concise state handoff after meaningful verified progress. Keep their facts consistent with evidence. The index owns the active-task pointer; the state file links to it. Keep current state short without imposing a limit that drops necessary facts.
++
++For closed records, add predecessor/successor relationships through the index and the new task. Do not rewrite a closed predecessor for each new task. Distinguish an old planned successor from the actual successor. Make explicit historical corrections as dated notes that retain the original result.
++
++## Compact and resume safely
++
++At a meaningful milestone or before handover/compaction when possible, retain the objective, approved scope, decisions, acceptance criteria, exact revision/dirty state, evidence paths, failures, blockers and next action in the existing record and state file. Read-only tasks retain this handoff in the permitted response instead of writing files.
++
++After compaction, re-read the applicable instructions, current state and active index entry. Recheck required live Git state and evidence. Mark missing information Unknown and retrieve only what resolves it. Do not invent past execution, silently drop a failed gate or infer an authorization from a summary.
++
++## Measure without extra governance files
++
++Use the current task's evidence and Results section for available model/effort, input/output/cached tokens, tool calls, returned content volume, historical reads, agents, retries, elapsed time, completion and validation quality. Mark unavailable counters as unavailable. File bytes are an inventory measure, not model tokens or proven savings. Account-level quota percentages do not establish per-task token usage.
++
++Compare representative tasks at comparable scope and revisions before claiming benefits. Distinguish recorded measurements from estimates. Do not create a separate audit, agent or UIER record solely for model selection.
+*** Update File: C:/Users/CharanSaiM/.codex/skills/asd-ste100-numbered-mermaid/SKILL.md
+@@
+----
+-name: asd-ste100-numbered-mermaid
+-description: Apply the user's standing communication preference in answers and explanations across projects. Use ASD-STE100 writing principles and numbered Mermaid flowcharts to improve understanding.
+----
+-
+-# ASD-STE100 English and numbered Mermaid flowcharts
+-
+-## Standing user preference
+-
+-The user requested this preference on 13 October 2026 for all topics and projects. Apply it without requiring a skill invocation. A later explicit user format or language request can change the format for that response.
+-
+-## English
+-
+-- Follow ASD-STE100 writing principles in user-facing answers, explanations, commentary and documents.
+-- Use short sentences, active voice and concrete words. State one main idea per sentence.
+-- Use the same term for the same item. Define necessary technical terms when first used.
+-- State the action, reason and expected result in that order when explaining a procedure.
+-- Separate an observed result from a configured value, plan or example. Keep uncertainty explicit.
+-- Preserve exact code, commands, identifiers, version strings, source quotations and technical names. Do not simplify them into inaccurate text.
+-- Avoid idioms, vague pronouns, unnecessary jargon and abstract phrasing. Give the answer directly.
+-- Apply the principles carefully; do not claim formal ASD-STE100 compliance or certification without an actual check against the applicable standard and vocabulary. Do not add repetitive compliance disclaimers to ordinary answers.
+-
+-## Numbered Mermaid flowcharts
+-
+-- Include a numbered Mermaid flowchart in each final answer, unless the user's current request explicitly excludes diagrams or requires a format that cannot include one.
+-- For a short result, use a small chart. For an explanation, show the relevant process, cause, decision or information flow.
+-- Use a fenced mermaid block and flowchart TD or flowchart LR. Number displayed node labels from 1 in reading order.
+-- Use safe internal node IDs such as N01. Put descriptive labels in quotes. Label decision branches clearly.
+-- Match the chart to the actual explanation. Do not invent steps, dependencies, successful execution or deployed state to fill a diagram.
+-- For separate diagrams, restart numbering at 1 and state each diagram's scope. Distinguish planned and observed flows.
+-- Explain the diagram in plain English. Use the numbers so the user can follow the text and chart together.
+-- Keep commentary updates short; include the main chart in the final answer or requested document.
+-
+-Example shape:
+-
+-```mermaid
+-flowchart LR
+-    N01["1. Read the request"] --> N02["2. Explain the action"]
+-    N02 --> N03["3. Show the result"]
+-```
+-
+-This skill controls communication. It does not authorize commands, publication, deployment, messaging, extra work or subagents.
++---
++name: asd-ste100-numbered-mermaid
++description: Apply ASD-STE100 writing principles to substantial explanations and documents, and format permitted Mermaid flowcharts. Routine task completion replies use global communication instructions directly.
++---
++
++# Clear English and permitted flowcharts
++
++Applicable user and AGENTS.md instructions decide whether a diagram is needed. This skill does not require a diagram in every final answer. Follow the current communication policy without requiring the user to repeat it.
++
++## Writing
++
++- Use short sentences, active voice and concrete words. State one main idea per sentence.
++- Use the same term for the same item. Define necessary technical terms when first used.
++- Explain the action, reason and expected result clearly. Separate actual results from configured values, plans and examples.
++- Preserve exact code, identifiers, commands, version strings and quotations. Do not simplify them into inaccurate statements.
++- Avoid idioms and unnecessary jargon. Do not claim formal ASD-STE100 certification without validation.
++- Keep task completion replies focused on results, validation, limits and next actions. Use the detail needed for a substantial explanation or requested document.
++
++## Diagram format, when permitted
++
++- Use a fenced Mermaid block with `flowchart TD` or `flowchart LR`.
++- Use safe node IDs such as N01. Number displayed labels from 1 in reading order and put labels in quotes.
++- Show only observed or explicitly planned steps. Label decisions and distinguish planned from verified outcomes.
++- Keep the chart compact. Explain its relevant relationships in plain English. Do not add nodes merely to fill a diagram.
++
++This is communication guidance. It does not authorize extra work, commands, agents, publication, deployment or messages.
+*** Update File: C:/Users/CharanSaiM/.codex/skills/asd-ste100-numbered-mermaid/agents/openai.yaml
+@@
+-interface:
+-  display_name: "ASD-STE100 and Numbered Mermaid"
+-  short_description: "Clear English and numbered flowcharts for answers"
+-  default_prompt: "Use $asd-ste100-numbered-mermaid to explain this in clear English with a numbered Mermaid flowchart."
+-policy:
+-  allow_implicit_invocation: true
++interface:
++  display_name: "ASD-STE100 and Numbered Mermaid"
++  short_description: "Clear English with optional numbered diagrams"
++  default_prompt: "Use $asd-ste100-numbered-mermaid to explain this clearly and follow the applicable diagram policy."
++policy:
++  allow_implicit_invocation: true
+*** End Patch

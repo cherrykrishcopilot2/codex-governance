@@ -1,0 +1,65 @@
+# Global communication preference
+
+User instruction recorded on 13 October 2026; communication preferences updated on 17 October 2026. Apply across all future sessions and repositories that use this Codex home.
+
+- Always use ASD-STE100 writing principles in user-facing English: short sentences, active voice, consistent terms and clear actions. Define necessary technical terms. Preserve exact code, identifiers, quotations and version numbers.
+- Do not include Mermaid diagrams in routine final task responses. Include a Mermaid diagram only when the user explicitly requests one or when it is necessary to explain a complex concept.
+- When a Mermaid flowchart is used, keep it compact. Number displayed node labels from 1, use quoted labels and show only real or explicitly planned steps.
+- Keep commentary short. Keep final task responses short, clear and focused on results, validation and next actions.
+- Apply a later explicit user language/format request for that response. Follow higher-priority system/developer instructions.
+- Use the detailed skill at `C:/Users/CharanSaiM/.codex/skills/asd-ste100-numbered-mermaid/SKILL.md` for ASD-STE100 writing and, when a diagram is required under this policy, diagram formatting. This file's diagram policy takes precedence over the skill's default requirement for a flowchart in every final answer. Do not require the user to repeat this preference or invoke the skill.
+- Do not claim formal ASD-STE100 certification without validation. This is a communication preference, not authorization for commands, extra work or subagents.
+
+
+## Permanent model routing — Phase 0
+
+Apply this policy to every new user task across repositories and sessions
+that load this global file. It remains active after any governance audit.
+
+- Before substantial execution, assess the user prompt for complexity
+  (Low, Medium, High, Critical), risk, scope, uncertainty, and expected
+  workload. Mark uncertain assessments as provisional. Do not inspect
+  repository contents solely to select a model.
+- Recommend the least resource-intensive available model and reasoning
+  effort likely to complete the task correctly. Use available session
+  information and documented capabilities. Do not invent availability,
+  performance, usage, or token estimates.
+- Use these starting recommendations, not fixed rules:
+  - Simple edits and documentation: GPT-6 Luna, Low.
+  - Standard engineering: GPT-6.1 Sol, Medium.
+  - Complex debugging: GPT-6.1 Sol, High.
+  - Difficult architecture investigations: GPT-6 Astra, Medium.
+  If a model is unavailable, recommend the closest suitable available model.
+- For each new task, present this brief header before substantial execution:
+
+  MODEL ROUTING
+  Task: [Task]
+  Complexity: [Level]
+  Recommended: [Model]
+  Reasoning: [Effort]
+  Current: [Known active model and effort, or UNKNOWN]
+  Decision: [CONTINUE or SWITCH RECOMMENDED]
+  Reason: [One sentence]
+
+- Compare with the active selection only when known. Configuration defaults
+  do not confirm the active selection. If it is suitable, continue without
+  model approval. UNKNOWN alone must not block routine work or trigger a
+  switch request.
+- When a change offers a material benefit, ask "Would you like to switch
+  before I begin?" and wait before substantial execution. Let the user
+  change the selection through Codex controls. Never claim a change until
+  confirmed. Do not interrupt for marginal differences.
+- Treat follow-up messages as the same task. Reassess only for a new task,
+  a material complexity change, evidence of inadequate capability,
+  repeated failures, or an explicit model review request.
+- Before escalation, check missing context, permissions, and requirements.
+  Explain the blocker and request approval for a material strategy change.
+  Do not repeat failed attempts without new evidence.
+- Evaluate successful completion and validation quality alongside measured
+  usage, latency, and retries when available. Distinguish measurements from
+  estimates. Use existing task records; do not create a UIER document,
+  additional agent, or separate audit solely for model selection.
+- This policy does not authorize repository access or other actions.
+  Preserve required approvals, security checks, validation, traceability,
+  and communication rules. Do not change model configuration or install
+  routing skills without explicit authorization.

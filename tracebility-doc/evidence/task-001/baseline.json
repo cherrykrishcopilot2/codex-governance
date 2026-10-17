@@ -1,0 +1,2365 @@
+{
+  "recordedUtc": "2026-10-17T04:15:00.3814813Z",
+  "timezone": "Asia/Calcutta",
+  "pilotRoot": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\KnackForge Docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory",
+  "origin": "https://github.com/cherrykrishcopilot2/arc-runner-image-poc.git",
+  "branch": "release/honeywell-factory",
+  "head": "fd7e5ff595df162e550dbc2f5e9308dbe57b29cf",
+  "workingTree": [
+    " M README.md",
+    " D docs/charan-doc/CLIENT-DEMO-PREPARATION-ASD-STE100.md",
+    " D docs/charan-doc/CLIENT-DEMO-PREPARATION.md",
+    " D docs/charan-doc/TASK-004-IMAGE-BUILD-TO-ARC-FLOW.md",
+    " D docs/charan-doc/TASK-073-ADD-JAVA-JDK-AND-KUSTOMIZE-TO-RUNNER.md",
+    " D docs/charan-doc/TASK-074-RUN-PRIVATE-GITHUB-FACTORY-INSPECTION.md",
+    " D docs/charan-doc/TASK-075-STANDARDIZE-BUILD-AND-SCANNER-FILENAMES.md",
+    " D docs/charan-doc/TASK-076-CHECK-VENDOR-PATCHES-FOR-RUNNER-GO-COMPONENTS.md",
+    " D docs/charan-doc/TASK-077-SET-PROJECT-DOCUMENTATION-LOCATION.md",
+    " D docs/charan-doc/TASK-078-REVIEW-HONEYWELL-UBUNTU26-SECURITY-GATE-FAILURES.md",
+    " D docs/charan-doc/TASK-079-UPDATE-DOCKER-CLI-TO-PATCHED-GO-BUILD.md",
+    " D docs/charan-doc/TASK-080-REVIEW-COMPOSE-REMOVAL-FROM-DEFAULT-RUNNER.md",
+    " D docs/charan-doc/TASK-081-REMOVE-COMPOSE-FROM-DEFAULT-RUNNER.md",
+    " D docs/charan-doc/TASK-082-REBUILD-KUSTOMIZE-WITH-PATCHED-GO.md",
+    " D docs/charan-doc/TASK-083-REMOVE-PEBBLE-FROM-HARDENED-IMAGES.md",
+    " D docs/charan-doc/TASK-084-DIAGNOSE-DOCKER-CLI-VALIDATOR-COPY-ERROR.md",
+    " D docs/charan-doc/TASK-085-DIAGNOSE-ACR-PROTECTION-READBACK.md",
+    " D docs/charan-doc/TASK-086-DISPLAY-FINAL-ACR-CHECKS-IN-CONSOLE.md",
+    " D docs/charan-doc/TASK-087-DIAGNOSE-GRYPE-RUNNER-SCAN-STORAGE-FAILURE.md",
+    " D docs/charan-doc/TASK-088-RECLAIM-FACTORY-STORAGE-AFTER-EVIDENCE-UPLOAD.md",
+    " D docs/charan-doc/TASK-089-FIX-ORDERED-ACR-RECEIPT-CONSOLE-CHECK.md",
+    " D docs/charan-doc/TASK-090-VERIFY-ACR-PUBLICATION-BY-REGISTRY-IDENTITY.md",
+    " D docs/charan-doc/TASK-091-UPDATE-RELEASE-VERSION-AFTER-ACR-TAG-COLLISION.md",
+    " D docs/charan-doc/TASK-092-GENERATE-PUBLICATION-VERSIONS-FROM-RUN-AND-ATTEMPT.md",
+    " D docs/charan-doc/TASK-093-EXPLAIN-IMAGE-PROPAGATION-TO-ARC-EPHEMERAL-PODS.md",
+    " D docs/charan-doc/TASK-094-PUBLISH-RUNNER-WITH-BUILD-AND-RELEASE-TAGS.md",
+    " D docs/charan-doc/TASK-095-REVIEW-TAGS-FOR-THREE-UBUNTU-RUNNER-FAMILIES.md",
+    " D docs/charan-doc/TASK-096-PUBLISH-FAMILY-LATEST-AND-DATED-RUNNER-BUILD-TAGS.md",
+    " D docs/charan-doc/TASK-097-DRAFT-ARC-RUNNER-PROGRESS-UPDATE.md",
+    " D docs/charan-doc/TASK-098-RESEARCH-PROJECT-DRIVEN-RUNNER-TOOL-INSTALLATION.md",
+    " D docs/charan-doc/TASK-099-FIX-JSON-HANDOFF-TIMESTAMP-FOR-ACR-TAGS.md",
+    " D docs/charan-doc/TASK-100-CREATE-COMPREHENSIVE-ARC-FACTORY-DEMO-GUIDE.md",
+    " D docs/charan-doc/TASK-101-SAVE-GLOBAL-ASD-STE100-AND-NUMBERED-MERMAID-PREFERENCE.md",
+    " D docs/charan-doc/TASK-102-EXPLAIN-IMAGE-VERSION-EXECUTION-IDENTITY.md",
+    " D docs/charan-doc/TASK-103-COMMIT-AND-PUSH-CLIENT-DEMO-DOCUMENTATION.md",
+    " D docs/charan-doc/TASK-104-DRAFT-DAILY-PLAN-FOR-TAGGING-AND-VULNERABILITY-FIXES.md",
+    " D docs/charan-doc/TASK-105-DIAGNOSE-UBUNTU24-RUNNER-DOTNET-SECURITY-FAILURE.md",
+    " D docs/charan-doc/TASK-106-REBUILD-RUNNER-WITH-PATCHED-DOTNET-AND-CRYPTOGRAPHY.md",
+    " D docs/charan-doc/TASK-107-REPORT-MEASURED-RUNNER-IMAGE-SIZE.md",
+    " D docs/charan-doc/TASK-108-VALIDATE-OFFICIAL-RUNNER-2338-SECURITY-REPLACEMENT.md",
+    " D docs/charan-doc/TASK-109-CREATE-CLEAR-ENGLISH-CLIENT-DEMO-GUIDE.md",
+    " D docs/charan-doc/TASK-110-COMMIT-VALIDATED-REPAIR-AND-VENDOR-COMPARISON.md",
+    " M docs/charan-doc/implementation-plan.md",
+    " D docs/charan-doc/tasks.md",
+    "?? AGENTS.md",
+    "?? docs/charan-doc/README.md",
+    "?? docs/charan-doc/client-demo/CLIENT-DEMO-PREPARATION-ASD-STE100.md",
+    "?? docs/charan-doc/client-demo/CLIENT-DEMO-PREPARATION.md",
+    "?? docs/charan-doc/client-demo/CLIENT-DEMO-QUESTIONS-AND-ANSWERS.md",
+    "?? docs/charan-doc/client-demo/IMAGE-FACTORY-WORKFLOW-AND-SHA-TRACEABILITY.md",
+    "?? docs/charan-doc/client-demo/README.md",
+    "?? docs/charan-doc/client-demo/SECURITY-HARDENING-VALIDATION-AND-ACR-CONTROL-MATRIX.md",
+    "?? docs/charan-doc/client-demo/output/pdf/ARCHITECTURE-DECISION-REVIEW.pdf",
+    "?? docs/charan-doc/evidence/task-112/chart-index.json",
+    "?? docs/charan-doc/evidence/task-112/document-review.json",
+    "?? docs/charan-doc/evidence/task-112/job-step-coverage.json",
+    "?? docs/charan-doc/evidence/task-112/source-files.json",
+    "?? docs/charan-doc/evidence/task-113/document-review.json",
+    "?? docs/charan-doc/evidence/task-113/source-files.json",
+    "?? docs/charan-doc/evidence/task-115/tracker-review.json",
+    "?? docs/charan-doc/evidence/task-116/layout-review.json",
+    "?? docs/charan-doc/evidence/task-117/COVERAGE-AND-REVIEW.md",
+    "?? docs/charan-doc/evidence/task-117/README.md",
+    "?? docs/charan-doc/evidence/task-117/build_report.py",
+    "?? docs/charan-doc/evidence/task-117/layout-metrics.json",
+    "?? docs/charan-doc/evidence/task-117/quality-review.json",
+    "?? docs/charan-doc/evidence/task-117/research_content.py",
+    "?? docs/charan-doc/evidence/task-117/review_report.py",
+    "?? docs/charan-doc/evidence/task-117/source-ledger.json",
+    "?? docs/charan-doc/evidence/task-117/visual-review-1.jpg",
+    "?? docs/charan-doc/evidence/task-117/visual-review-2.jpg",
+    "?? docs/charan-doc/evidence/task-117/visual-review-3.jpg",
+    "?? docs/charan-doc/meetings/README.md",
+    "?? docs/charan-doc/meetings/_templates/ACTION-ITEM.template.md",
+    "?? docs/charan-doc/meetings/_templates/MASTER-ACTION-TRACKER.template.md",
+    "?? docs/charan-doc/meetings/_templates/PAVITRA-PSER-REVIEW.template.md",
+    "?? docs/charan-doc/meetings/_templates/README.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/00-ORIGINAL-TRANSCRIPT.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/01-MEETING-SUMMARY.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/02-DECISIONS-AND-OPEN-QUESTIONS.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/03-ACTION-REGISTER.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/04-ARCHITECTURE-OPTIONS-AND-DESIGN-GAPS.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/05-TECHNICAL-CLAIMS-AND-CORRECTIONS.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/06-IMAGE-FACTORY-AND-SECURITY-FOLLOW-UP.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/07-VALIDATION-AND-DEMO-PLAN.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/08-CLIENT-FOLLOW-UP-DRAFT.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/09-SOURCES-AND-TRANSCRIPT-QUALITY.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/10-DOCUMENT-REVIEW.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/11-CLIENT-IMAGE-FACTORY-SUMMARY.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/MASTER-ACTION-TRACKER.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/PAVITRA-PSER-REVIEW.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/README.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/actions/ARC-01-ARCHITECTURE-DECISION.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/actions/ARC-02-CAPACITY-AND-CONCURRENCY.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/actions/ARC-03-SCALING-OWNERSHIP.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/actions/ARC-04-DEBUGGING-AND-RECOVERY.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/actions/ARC-05-ARTIFACT-PERSISTENCE-AND-RERUN.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/actions/ARC-06-GITHUB-AUTHENTICATION.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/actions/ARC-07-AUTOMATED-ONBOARDING.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/actions/ARC-08-SECURITY-AND-ISOLATION.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/actions/ARC-09-IMAGE-FACTORY.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/actions/ARC-10-DASHBOARD-INTEGRATION.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/actions/ARC-11-MIGRATION-RUNBOOK.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/actions/ARC-12-SOLUTION-DESIGN-TRACEABILITY.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/references/SUPPLIED-PAVITRA-ACTION-TRACKER.md",
+    "?? docs/charan-doc/meetings/meeting1-2026-10-15/references/SUPPLIED-PSER-COMMUNICATION.md",
+    "?? docs/charan-doc/tasks/README.md",
+    "?? docs/charan-doc/tasks/TASK-004-IMAGE-BUILD-TO-ARC-FLOW.md",
+    "?? docs/charan-doc/tasks/TASK-073-ADD-JAVA-JDK-AND-KUSTOMIZE-TO-RUNNER.md",
+    "?? docs/charan-doc/tasks/TASK-074-RUN-PRIVATE-GITHUB-FACTORY-INSPECTION.md",
+    "?? docs/charan-doc/tasks/TASK-075-STANDARDIZE-BUILD-AND-SCANNER-FILENAMES.md",
+    "?? docs/charan-doc/tasks/TASK-076-CHECK-VENDOR-PATCHES-FOR-RUNNER-GO-COMPONENTS.md",
+    "?? docs/charan-doc/tasks/TASK-077-SET-PROJECT-DOCUMENTATION-LOCATION.md",
+    "?? docs/charan-doc/tasks/TASK-078-REVIEW-HONEYWELL-UBUNTU26-SECURITY-GATE-FAILURES.md",
+    "?? docs/charan-doc/tasks/TASK-079-UPDATE-DOCKER-CLI-TO-PATCHED-GO-BUILD.md",
+    "?? docs/charan-doc/tasks/TASK-080-REVIEW-COMPOSE-REMOVAL-FROM-DEFAULT-RUNNER.md",
+    "?? docs/charan-doc/tasks/TASK-081-REMOVE-COMPOSE-FROM-DEFAULT-RUNNER.md",
+    "?? docs/charan-doc/tasks/TASK-082-REBUILD-KUSTOMIZE-WITH-PATCHED-GO.md",
+    "?? docs/charan-doc/tasks/TASK-083-REMOVE-PEBBLE-FROM-HARDENED-IMAGES.md",
+    "?? docs/charan-doc/tasks/TASK-084-DIAGNOSE-DOCKER-CLI-VALIDATOR-COPY-ERROR.md",
+    "?? docs/charan-doc/tasks/TASK-085-DIAGNOSE-ACR-PROTECTION-READBACK.md",
+    "?? docs/charan-doc/tasks/TASK-086-DISPLAY-FINAL-ACR-CHECKS-IN-CONSOLE.md",
+    "?? docs/charan-doc/tasks/TASK-087-DIAGNOSE-GRYPE-RUNNER-SCAN-STORAGE-FAILURE.md",
+    "?? docs/charan-doc/tasks/TASK-088-RECLAIM-FACTORY-STORAGE-AFTER-EVIDENCE-UPLOAD.md",
+    "?? docs/charan-doc/tasks/TASK-089-FIX-ORDERED-ACR-RECEIPT-CONSOLE-CHECK.md",
+    "?? docs/charan-doc/tasks/TASK-090-VERIFY-ACR-PUBLICATION-BY-REGISTRY-IDENTITY.md",
+    "?? docs/charan-doc/tasks/TASK-091-UPDATE-RELEASE-VERSION-AFTER-ACR-TAG-COLLISION.md",
+    "?? docs/charan-doc/tasks/TASK-092-GENERATE-PUBLICATION-VERSIONS-FROM-RUN-AND-ATTEMPT.md",
+    "?? docs/charan-doc/tasks/TASK-093-EXPLAIN-IMAGE-PROPAGATION-TO-ARC-EPHEMERAL-PODS.md",
+    "?? docs/charan-doc/tasks/TASK-094-PUBLISH-RUNNER-WITH-BUILD-AND-RELEASE-TAGS.md",
+    "?? docs/charan-doc/tasks/TASK-095-REVIEW-TAGS-FOR-THREE-UBUNTU-RUNNER-FAMILIES.md",
+    "?? docs/charan-doc/tasks/TASK-096-PUBLISH-FAMILY-LATEST-AND-DATED-RUNNER-BUILD-TAGS.md",
+    "?? docs/charan-doc/tasks/TASK-097-DRAFT-ARC-RUNNER-PROGRESS-UPDATE.md",
+    "?? docs/charan-doc/tasks/TASK-098-RESEARCH-PROJECT-DRIVEN-RUNNER-TOOL-INSTALLATION.md",
+    "?? docs/charan-doc/tasks/TASK-099-FIX-JSON-HANDOFF-TIMESTAMP-FOR-ACR-TAGS.md",
+    "?? docs/charan-doc/tasks/TASK-100-CREATE-COMPREHENSIVE-ARC-FACTORY-DEMO-GUIDE.md",
+    "?? docs/charan-doc/tasks/TASK-101-SAVE-GLOBAL-ASD-STE100-AND-NUMBERED-MERMAID-PREFERENCE.md",
+    "?? docs/charan-doc/tasks/TASK-102-EXPLAIN-IMAGE-VERSION-EXECUTION-IDENTITY.md",
+    "?? docs/charan-doc/tasks/TASK-103-COMMIT-AND-PUSH-CLIENT-DEMO-DOCUMENTATION.md",
+    "?? docs/charan-doc/tasks/TASK-104-DRAFT-DAILY-PLAN-FOR-TAGGING-AND-VULNERABILITY-FIXES.md",
+    "?? docs/charan-doc/tasks/TASK-105-DIAGNOSE-UBUNTU24-RUNNER-DOTNET-SECURITY-FAILURE.md",
+    "?? docs/charan-doc/tasks/TASK-106-REBUILD-RUNNER-WITH-PATCHED-DOTNET-AND-CRYPTOGRAPHY.md",
+    "?? docs/charan-doc/tasks/TASK-107-REPORT-MEASURED-RUNNER-IMAGE-SIZE.md",
+    "?? docs/charan-doc/tasks/TASK-108-VALIDATE-OFFICIAL-RUNNER-2338-SECURITY-REPLACEMENT.md",
+    "?? docs/charan-doc/tasks/TASK-109-CREATE-CLEAR-ENGLISH-CLIENT-DEMO-GUIDE.md",
+    "?? docs/charan-doc/tasks/TASK-110-COMMIT-VALIDATED-REPAIR-AND-VENDOR-COMPARISON.md",
+    "?? docs/charan-doc/tasks/TASK-111-PREPARE-CLIENT-ANSWERS-ON-TOOLS-AND-IMAGE-FAMILIES.md",
+    "?? docs/charan-doc/tasks/TASK-112-CREATE-WORKFLOW-AND-SHA-TRACEABILITY-FLOWCHARTS.md",
+    "?? docs/charan-doc/tasks/TASK-113-PREPARE-SECURITY-HARDENING-AND-ACR-CONTROL-MATRIX.md",
+    "?? docs/charan-doc/tasks/TASK-114-DOCUMENT-CLIENT-ARCHITECTURE-REVIEW-MEETING.md",
+    "?? docs/charan-doc/tasks/TASK-115-ADOPT-MEETING-MASTER-TRACKERS-AND-PSER-REVIEWS.md",
+    "?? docs/charan-doc/tasks/TASK-116-ORGANIZE-TASKS-CLIENT-DEMO-AND-MEETINGS.md",
+    "?? docs/charan-doc/tasks/TASK-117-CONSOLIDATE-CLIENT-ARCHITECTURE-DECISIONS.md",
+    "?? docs/charan-doc/tasks/tasks.md"
+  ],
+  "staged": [],
+  "managed": [
+    {
+      "path": "C:\\Users\\CharanSaiM\\.codex\\AGENTS.md",
+      "bytes": 4399,
+      "sha256": "44510c4b915a34ae3cbbe5be5382043e3c8cb5bcb261690e4175726d53d6450f",
+      "backup": "before/01-AGENTS.md.before"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\.codex\\skills\\task-tracebility-doc\\SKILL.md",
+      "bytes": 10808,
+      "sha256": "8272fae832741806a89951aa4851c329335193c65ab20ad4b8019760d5f83444",
+      "backup": "before/02-SKILL.md.before"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\.codex\\skills\\asd-ste100-numbered-mermaid\\SKILL.md",
+      "bytes": 2802,
+      "sha256": "085e8cf5d85ee8ea246b70342d410d04d8a06e886909084f9adbbda726a31e26",
+      "backup": "before/03-SKILL.md.before"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\.codex\\skills\\asd-ste100-numbered-mermaid\\agents\\openai.yaml",
+      "bytes": 297,
+      "sha256": "4069f51ba21c5d5f679bb8369494e5d622b551dc38e0243a9fd879e8566e630e",
+      "backup": "before/04-openai.yaml.before"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\KnackForge Docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\AGENTS.md",
+      "bytes": 3962,
+      "sha256": "d1fde5d8ea3a9f41bca83b639070870369bdb4979af0fec732f41bfc111a0ba1",
+      "backup": "before/05-AGENTS.md.before"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\KnackForge Docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\tasks.md",
+      "bytes": 11487,
+      "sha256": "1c4b25d7a519ee717f3800c3f44a1d653f897530535f1d2fd374321dedc068f8",
+      "backup": "before/06-tasks.md.before"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\KnackForge Docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\README.md",
+      "bytes": 1410,
+      "sha256": "59a8b32f29d6875dabfc310a4a5767fa95518c35b9d2a953758ccc6c611980a9",
+      "backup": "before/07-README.md.before"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\KnackForge Docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\implementation-plan.md",
+      "bytes": 54324,
+      "sha256": "041327c3aedaf65d446511896260b2f004cc56030acf4b01a4bf35263b9a0b44",
+      "backup": "before/08-implementation-plan.md.before"
+    }
+  ],
+  "newFiles": [
+    "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\KnackForge Docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\CURRENT-STATE.md"
+  ],
+  "protected": [
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\.github\\workflows\\build-runner.yml",
+      "bytes": 68571,
+      "sha256": "f46576252d265cfac2ed45333a73ed1a533ac36cf79c86611d71407e4199642c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\catalog\\profiles.json",
+      "bytes": 4166,
+      "sha256": "33e5f8da7e3c19436cdde30efd1bb053a1f468a205ca1dfdcbb0d0b1f6e252a1"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\catalog\\scanners.json",
+      "bytes": 409,
+      "sha256": "34df9e44f172703dc786da2ecbe72218fb2072b15b62a5ee5cca7e7c6a56166f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\config\\grype.yaml",
+      "bytes": 594,
+      "sha256": "1c7d0069ddd00ce16091748d4b650f5f723c8c5ccc10d522d6a98b892184a0c6"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\config\\runner-dotnet\\Runner.Common.json",
+      "bytes": 85454,
+      "sha256": "4cec67275c058057b1ac36d5e26cd422199468fc33b134cc81b43f4bfed470c4"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\config\\runner-dotnet\\Runner.Listener.json",
+      "bytes": 87751,
+      "sha256": "304b5ebf70f2032a9e97874c581e0382c50db2f9e28b54e0ce2b5e13bed09d46"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\config\\runner-dotnet\\Runner.PluginHost.json",
+      "bytes": 85625,
+      "sha256": "c097c20dfb3da723011dde3ee6ee13c7f139f1820154d9ae25a0cd22251dd633"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\config\\runner-dotnet\\Runner.Plugins.json",
+      "bytes": 85235,
+      "sha256": "e0dc1af2d9608904c5204488843da76d53ad4aeb6e0baf9a84be5129997e2cc8"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\config\\runner-dotnet\\Runner.Sdk.json",
+      "bytes": 85104,
+      "sha256": "f249c788e5b6d18f6164690f3ea7d4dc4b0f0dd8d77442b7dd756e87436dfd5c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\config\\runner-dotnet\\Runner.Worker.json",
+      "bytes": 89565,
+      "sha256": "2a6dd49eecef39ff60c3e27cb49424075b38c50b0e5e6cb40159a389f0e31194"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\config\\runner-dotnet\\Sdk.json",
+      "bytes": 84061,
+      "sha256": "9ccd63c3125235059d2067736cc1c11270791b573731f872d18ee95c2e3a6c3c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docker\\linux\\ubuntu.Dockerfile",
+      "bytes": 19126,
+      "sha256": "ab53a51887a6f7a511f97ed49fe294ceabf358f4c069e2eb3f08699a472e0164"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\.gitattributes",
+      "bytes": 387,
+      "sha256": "52251f405d608c7ae4db806857744328cb50a7bf26909b5499de17b93b481b4a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\client-demo\\CLIENT-DEMO-PREPARATION-ASD-STE100.md",
+      "bytes": 125303,
+      "sha256": "4b73e656702b3071141bad705e5259b4ce4a139821c149dfd70a928878b78316"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\client-demo\\CLIENT-DEMO-PREPARATION.md",
+      "bytes": 104933,
+      "sha256": "d34e43c12cd2f33b2a19ecdc35cc6c9005ff07046b45b09f4e4206de9960c3f4"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\client-demo\\CLIENT-DEMO-QUESTIONS-AND-ANSWERS.md",
+      "bytes": 8153,
+      "sha256": "b4aeabeec1ed4ce689f2f7e2adb64dc216ae6c38e2902328af02d2654a40aeb1"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\client-demo\\IMAGE-FACTORY-WORKFLOW-AND-SHA-TRACEABILITY.md",
+      "bytes": 46212,
+      "sha256": "611c0acbb3a3d3d84afd2d02fbe49595a1d16c606d8d0a384f289090946d5ba2"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\client-demo\\README.md",
+      "bytes": 2101,
+      "sha256": "2a17ad60e4b389e94ac9a56d659f4a50f2b552e38290f4e531bd15aeda0b1dfb"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\client-demo\\SECURITY-HARDENING-VALIDATION-AND-ACR-CONTROL-MATRIX.md",
+      "bytes": 55653,
+      "sha256": "8d6f365271c8a5c39379f0e9142270071ada0b4b8fb7d942d9e23840792ca023"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\client-demo\\output\\pdf\\ARCHITECTURE-DECISION-REVIEW.pdf",
+      "bytes": 85451,
+      "sha256": "fbdb3b7780382b01248bac1de18cd89477b6dcef5ac17fd72926c5cb01b43e3d"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\.gitattributes",
+      "bytes": 276,
+      "sha256": "9f31b7692e4c2f826dfe54dffc649d285d4c7047b3bd1180e0beb34480edae76"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-076\\docker-latest-package-metadata.json",
+      "bytes": 2076,
+      "sha256": "e4953485d3add81be06272584609209fc5dd86e67328c8093241245c490f4bea"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-076\\evidence-hashes.json",
+      "bytes": 815,
+      "sha256": "8b765bfffbe519297082cb24df13dda98b69c37d483e9e77c2a019aa9ec95963"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-076\\historical-task073-trivy-blockers.json",
+      "bytes": 2697,
+      "sha256": "e9c51f1aeb2d8fa0971735ea4330d4cb5cfcf4f67cae0c24844240632d0d46da"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-076\\jammy-Packages.txt",
+      "bytes": 642242,
+      "sha256": "2cb5f8e345b50073a1ecadbad702061947f6082f7e86bae8a0acd04efde6aab1"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-076\\latest-releases.json",
+      "bytes": 350,
+      "sha256": "b6bb9ae317c5263eda676bbd3e11a402113a502e9ca319f1c87ae47e68899d86"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-076\\noble-Packages.txt",
+      "bytes": 467494,
+      "sha256": "5b2b5ce8ba135074033f5cbf9bfe59fbc00d7c192323a1f52ad052e0832aea4c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-076\\resolute-Packages.txt",
+      "bytes": 161043,
+      "sha256": "2f622c041c55c50a36d43918e48d3711e2230209050724d29136f946f5e7ceba"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-078\\remediation-source-check.json",
+      "bytes": 1349,
+      "sha256": "022eea71a01a26241840e20b56fcac1ba3e5976337d1a53807bd11e230e5682f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-078\\screenshot-01.png",
+      "bytes": 109966,
+      "sha256": "541e2cbda8ad3f49e38f02079533b33bf3756f0639134c61340935b017833124"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-078\\screenshot-02.png",
+      "bytes": 207689,
+      "sha256": "852d827c30637786238df3c4103c1a5edf58dc6a0a68ae9c3ce58c2a26160326"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-078\\screenshot-03.png",
+      "bytes": 122309,
+      "sha256": "c56d7124a4e3d2c3de1bbee91e902c3dfd655044fcd1ab3ab98d70cde63205ec"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-078\\screenshot-04.png",
+      "bytes": 149564,
+      "sha256": "fc5a2b28735120a8ec6696f76f80edf4792498c8bbee7f16f43ca4ee25ac2b31"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-078\\screenshot-05.png",
+      "bytes": 106212,
+      "sha256": "e55a675dd42f268b09d2dc698368fb087463868cc495ce0c07b0296ac85a316c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-078\\screenshot-06.png",
+      "bytes": 71821,
+      "sha256": "a425cd402ad43090c14b2673cf0e97a9808139617277469ceadbb3b20b9c6022"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-078\\screenshot-manifest.json",
+      "bytes": 1833,
+      "sha256": "7b2fe7bce134be82504ceeffc87fb6cf5706877dc7f0ce6b348aef191cdd569c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-079\\binary-build-info.json",
+      "bytes": 924,
+      "sha256": "16f97437346438a47f478570f7b7d4097d1595e9541865f2f480dcbdc5aaa4d7"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-079\\runner-scan-summary.json",
+      "bytes": 1472,
+      "sha256": "41bc433d629a0c66a63ecd6e4f14b7dac79f9b6dba68eff4a5e7555d6c417668"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-079\\verified-packages.json",
+      "bytes": 1734,
+      "sha256": "8b06faf8a861fb490546593d731cca591d1b7ca91f7f7fb928345876b8e2b9c7"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-081\\image-scan-summary.json",
+      "bytes": 2668,
+      "sha256": "625e3086aee071e10967614f343c17f62f3ba03d5e6ce5bd25116d96220a6174"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-081\\negative-probes.json",
+      "bytes": 574,
+      "sha256": "b4cc256abad6ceb49efb5e2a2971c83e5bc6006a2ede9c54c56e2e8b4544799b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-082\\go-release.json",
+      "bytes": 12530,
+      "sha256": "a63a5e5143744fed644c13f1f2e40ae21b21be855fbbb558d307d5182a14c660"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-082\\image-scan-summary.json",
+      "bytes": 2740,
+      "sha256": "b2af07553cc28100972a55cef9b86426a0dbc2e9fd971c5114ba7c5447a0cb3a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-082\\kustomize-build-info.txt",
+      "bytes": 2160,
+      "sha256": "35522d6ad6832aef339fd337292eacbb4cfd25c228e815db7a50d927e235129d"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-082\\kustomize-build.json",
+      "bytes": 474,
+      "sha256": "0f32fe26daab512d7cc42dda661d338cc72ee26fcd7321e276ac2f309a8a2219"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-082\\kustomize-tag-object.json",
+      "bytes": 873,
+      "sha256": "4931de9f390f79f02b36c0ee85e606e86a6fcfa08f458199455ac3f05f1fa731"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-082\\kustomize-tag.json",
+      "bytes": 434,
+      "sha256": "9eaae8a38e13fb91dd752fbd2d24335140b222de575d651282576f7946734962"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-082\\kustomize-version.json",
+      "bytes": 163,
+      "sha256": "425ad8bc32aa06a4e19371b130fe32ecc427c045f9adfe887ea4960f476fa5ad"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-082\\negative-runtime-probe.json",
+      "bytes": 217,
+      "sha256": "75ed0d20e81c08a1866834451d274b47e6a4ddb58ea08b4488d052cc9d732128"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-082\\source-and-contract-checks.json",
+      "bytes": 1566,
+      "sha256": "23d6e09c526f4f9d60a1d553c4b87acc9288aae7bc9a32cc27df2407e321e481"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-082\\source-pins.json",
+      "bytes": 419,
+      "sha256": "650b61b8ae738cba278997c81b5f64060f6d958c5d8e96bd2d4560dbe21770ec"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-083\\image-scan-summary.json",
+      "bytes": 2362,
+      "sha256": "b1f62b34bb50c0f7a4a559141895782a6e3dca546ad5df57d749b847f68d5574"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-083\\negative-probes.json",
+      "bytes": 1048,
+      "sha256": "0a9870dbefc500d34b90428aed233fe970a275a9a282710d0e0b226dc7d60a82"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-083\\os-runtime-config.json",
+      "bytes": 87,
+      "sha256": "679ecabf89f7fe4c3dfa996254739c52b47336bee47692c629043c43b3779c87"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-083\\pebble-origin.txt",
+      "bytes": 271,
+      "sha256": "2754756b3e13dc128e2f45085b4b93de593f205dfd8001ecc885f4faa2a6cb58"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-083\\source-manifest.json",
+      "bytes": 730,
+      "sha256": "499c346a8fd93ef640f33566c5f7faee2fadd63794eadf1b0a9e89e850e99604"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-084\\build-footer.png",
+      "bytes": 30537,
+      "sha256": "557e097200a2f42f7d5dba52db72a65b46bfb067706cfb1a3f04abcb1d648919"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-084\\confirmed-copy-error-screenshots.json",
+      "bytes": 316,
+      "sha256": "dcc91371c301a4e5d6779858aa7eaea879e13c2bf4e15d48752295b0bb7ca954"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-084\\delivery-history.json",
+      "bytes": 671,
+      "sha256": "476e2c372c010ddbee9260328f4f2d1108f7b323b7c829c531e95bbcc73e087b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-084\\destination-validator-with-installer-bottom.png",
+      "bytes": 165024,
+      "sha256": "a840ce537a837ba16d295cb7060817ad4d0a3567502e0b84177703329dedff2f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-084\\destination-validator-with-installer-top.png",
+      "bytes": 211501,
+      "sha256": "2d81fab22ddf26a28a8aca5099527fc451edb012a947ba2ad374deccea5a7ddf"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-084\\file-history.json",
+      "bytes": 1185,
+      "sha256": "7b88431026af2fdfb2cd3d241e71bf64fbb0b97faa579c2433bda01ffcbc5b9c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-084\\installer-and-validator-error.png",
+      "bytes": 115071,
+      "sha256": "298778bb6b95f7f9a65770d03efbd2495dbc11da789c78ae9e2f458a4cf30a78"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-084\\screenshots.json",
+      "bytes": 274,
+      "sha256": "43d84ab06049b1caf8d7fc1419a890fdd470f12d8c874531eabc3da661d62db2"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-085\\codex-clipboard-17ef32f5-619c-4a75-9267-974dc2ec5ff1.png",
+      "bytes": 153342,
+      "sha256": "5a973e739b08d990ef82ffe022641960c1bf991e4eea728911e9703a562cb3f0"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-085\\codex-clipboard-1db04479-0aa9-4cff-a070-05859b27bfad.png",
+      "bytes": 190675,
+      "sha256": "b39f794424e9c3dcb5eacc7a7daeac0408960853f13d7dcc13337b9090f98ad9"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-085\\codex-clipboard-279c94d5-3c70-4ebe-8fe2-3b6b3b9bcc3d.png",
+      "bytes": 190675,
+      "sha256": "b39f794424e9c3dcb5eacc7a7daeac0408960853f13d7dcc13337b9090f98ad9"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-085\\codex-clipboard-b363ad6b-a015-452a-8f94-749ea521c5be.png",
+      "bytes": 95416,
+      "sha256": "8275f3ed7e860ad76e725a94f2307a3251dd5b33ac46c9608d5f4332af9822e0"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-085\\codex-clipboard-b6047794-c531-4fb4-abe5-113604b21e44.png",
+      "bytes": 57328,
+      "sha256": "5e0710b60d32eef75b5e0815b0cca0650652564d112cfbc1d36c0a3711b7e008"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-085\\codex-clipboard-bade7e51-a553-45d1-9844-c36ccf025a7a.png",
+      "bytes": 104795,
+      "sha256": "da44f21bad510ec5b31475a2060cfc19f5bcd484b6c7350817e266329e065899"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-085\\codex-clipboard-e5c6e306-feb6-4c33-94aa-9646e371d699.png",
+      "bytes": 104795,
+      "sha256": "da44f21bad510ec5b31475a2060cfc19f5bcd484b6c7350817e266329e065899"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-085\\delivery-check.json",
+      "bytes": 163,
+      "sha256": "74e65da81961a827eeb6f189e882379bda947573c52dd78b7d62fd5f0fc7553c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-085\\observed-publication.json",
+      "bytes": 825,
+      "sha256": "3844f60236cfba6e07289fb993ceb36d88b87c00377caa97f6a8e989b2310391"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-085\\screenshots.json",
+      "bytes": 1167,
+      "sha256": "272757ef4eca66eff64c0efe4567875bd52ab54212d6dbf4ec877a7f9b0dcbff"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-085\\source-files.json",
+      "bytes": 287,
+      "sha256": "9abc951e9e20809f2ffde7f5c46bb546e512dedbac80ada2de432bf5bf892f9c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-085\\2026-10-13\\codex-clipboard-09776cbe-8d7b-4ad6-9db1-db78d7d98ad5.png",
+      "bytes": 95171,
+      "sha256": "ad33c81ed6efa963ac379906172865e016538efccafed87e931b3536c7bd4e8d"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-085\\2026-10-13\\codex-clipboard-2b723492-6897-4655-adcb-603d3f1908e8.png",
+      "bytes": 103251,
+      "sha256": "154e707713c6ad3eecdefefb092f5b9af8874fc30830d5bd65fcc2ff27f74a11"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-085\\2026-10-13\\codex-clipboard-d2c69383-e5c3-41a1-a231-a14c0404ada9.png",
+      "bytes": 37194,
+      "sha256": "b517c3c6a72383a211b3913a3ec1bbcb69e7459ebb08ad218aac763ccf9e34d1"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-085\\2026-10-13\\screenshots.json",
+      "bytes": 503,
+      "sha256": "48f9b3bed4a2db258c4683cbbbbb5c84af18bcfc515fd63ebe8d7bec57469d86"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-086\\bad-final-attributes-table.txt",
+      "bytes": 848,
+      "sha256": "dd445444e6023576107ba01ebaf64b62e0972e5607fd9b1528035cda725cdd60"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-086\\bad-final-attributes.json",
+      "bytes": 5674,
+      "sha256": "ae4eb504caa038e26feb4320b706137c39fcd3bfe61ab31461e8fcdaae142814"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-086\\delivery-check.json",
+      "bytes": 157,
+      "sha256": "0851278cda5e775adf3098b53f2d8923dc3234c58364ab62baee277d31ac0b57"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-086\\final-read-denied-table.txt",
+      "bytes": 848,
+      "sha256": "dd445444e6023576107ba01ebaf64b62e0972e5607fd9b1528035cda725cdd60"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-086\\final-read-denied.json",
+      "bytes": 5674,
+      "sha256": "ae4eb504caa038e26feb4320b706137c39fcd3bfe61ab31461e8fcdaae142814"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-086\\final-tag-drift-table.txt",
+      "bytes": 848,
+      "sha256": "57ac9ae433465a4c9d72d508b599ffd31779b912fee42230c3c52bbbbd01c536"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-086\\final-tag-drift.json",
+      "bytes": 5722,
+      "sha256": "e93880fd98db063d6f1d0857440d2d585e17ea2d273886ac8ebc6b1c3bef8061"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-086\\fresh-table.txt",
+      "bytes": 848,
+      "sha256": "e1286c1342904640cb1f462b2e200e6452cbc2164a3628ae7474b8a5aac50b92"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-086\\fresh.json",
+      "bytes": 5739,
+      "sha256": "1f9d9073505ed3657ec54ccfadd6c67cb86e22d5da0ede289f944a1fb40e2202"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-086\\offline-tests.txt",
+      "bytes": 7723,
+      "sha256": "8aa202d41f38897f80546e68f73d2e3eb665935cb66ca44550ca6e9da82103db"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-086\\persistent-final-tag-table.txt",
+      "bytes": 848,
+      "sha256": "2f9faadfe38a2e636667ffd0fbfccb42d40c2ff0f7cd81d0bb4629a8e33cfca6"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-086\\persistent-final-tag.json",
+      "bytes": 5759,
+      "sha256": "ca23ecb255e44f65c71dcaef3888feb142d7875776e8077a28009e2654d28389"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-086\\source-files.json",
+      "bytes": 287,
+      "sha256": "5ddcf0946a0328ec811f74b7ec3ae301fb3417a4df1606f6f08a8592a48c0785"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-087\\all-screenshots.json",
+      "bytes": 819,
+      "sha256": "bef1302e61f42843900ec57621f3c9b2ae02ac55c09bb7b2f2477e77dfa3b8fa"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-087\\docker-reclaimable-storage.png",
+      "bytes": 31483,
+      "sha256": "851bf14097fc0b264652b9ac4a15843e3273243f3319ce2d9f13b98f80e15c2d"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-087\\filesystem-screenshot.json",
+      "bytes": 214,
+      "sha256": "73205d974516d07760f7d45473ec908d9e3bfdcddcb6eeb662b47fedc40fdd40"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-087\\grype-storage-error.png",
+      "bytes": 65286,
+      "sha256": "9ad48954308ee7392d27d49b726f6cd254addc1fcd870709b91769aee07fa75a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-087\\runner-directory-usage.png",
+      "bytes": 152878,
+      "sha256": "7cda3ca5b9576d35a3b1be1142bc2ea3612c9d56baa8e0aa5b43cf7df81df729"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-087\\runner-evidence-error.png",
+      "bytes": 75615,
+      "sha256": "08fb45e40f4405619d1501f3491ae4d1f1014d9bc743c07b7d9df58dde0ad61f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-087\\runner-filesystem-capacity.png",
+      "bytes": 74582,
+      "sha256": "bae441097492e5b05ae75f5ae02186f9318984208fac9474ab90fe7215002826"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-087\\screenshots.json",
+      "bytes": 577,
+      "sha256": "ed2174de5e00cfd8268d0ed6dbc240c0454c230f7565a8e3f4213e786535099c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-087\\security-verdict.png",
+      "bytes": 122493,
+      "sha256": "7f256641a6fe0f1eaabc049236fbf6bae1981cb17d58be9f3ea6307e6a05e046"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-088\\acr-tests.log",
+      "bytes": 7723,
+      "sha256": "8aa202d41f38897f80546e68f73d2e3eb665935cb66ca44550ca6e9da82103db"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-088\\delivery-check.json",
+      "bytes": 225,
+      "sha256": "77843b808d6c94dea948c43a3a24b866e36eb98f3d999b931a7bfc769a5f9da4"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-088\\readme-delivery-check.json",
+      "bytes": 215,
+      "sha256": "ba17a4f356ea4a1ff7c7df00bdd6955c185f608516b63fad7f1f5e5babf86e0a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-088\\readme-source-files.json",
+      "bytes": 822,
+      "sha256": "2a130bcf916a91ebf5035f555ce613524ee7f73c65c3d3897362b25c41361f4a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-088\\source-files.json",
+      "bytes": 703,
+      "sha256": "a7aba9e8767de360a6f259c337bf579da22c17a6e5b376053f679d52fc42b63a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-088\\storage-tests.log",
+      "bytes": 3567,
+      "sha256": "88e3aa7343973e18d6f4395a78e4853ad18f5b0f368e3e0f541eb6e01eb06adf"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-089\\.gitattributes",
+      "bytes": 140,
+      "sha256": "e40c91d321c19f5c7f2ec2c1091ffd75674f9c89880446d2fc54a91f87a2184f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-089\\acr-tests.log",
+      "bytes": 15633,
+      "sha256": "6d50eb0f112d67b4f19d85eb5b70ac75232d05fcfbcb6bc75e56ae1d6052d68c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-089\\delivery-check.json",
+      "bytes": 189,
+      "sha256": "efc178f1511bbdeb56c8be62442a5a7051e4822ea9c904645e782d711a895acf"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-089\\fresh-publication.md",
+      "bytes": 2262,
+      "sha256": "8600516d096a41f648a82baae4944e6ad3c9ad5a770c38905c75d11669ef9ccf"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-089\\persistent-final-tag-publication.md",
+      "bytes": 2262,
+      "sha256": "c85338c8457de01732674907d9ac4156afcde9bd232a841ff2ee1f5611744e2e"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-089\\publication-ordered-receipt-error.png",
+      "bytes": 55012,
+      "sha256": "b3d962397805142f093cba83c7c073b29d86f9913617c539ba28afff9e004521"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-089\\reproduction.log",
+      "bytes": 1757,
+      "sha256": "b116847056f7f1e15b25de9d61063dd2687c10a43eea5f68475489a5414ef371"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-089\\screenshot.json",
+      "bytes": 206,
+      "sha256": "cb3b9e0277d89ab12f845cd0caa7e62b023fe9ed1974a863c502b2c64a4bc221"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-089\\source-files.json",
+      "bytes": 287,
+      "sha256": "7ffadff93e792fdc1ae4b89818fd283637285699e19c12d1f2035869a76a5e56"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-089\\token-denied-publication.md",
+      "bytes": 542,
+      "sha256": "8da8fe4e9cdd8326296435ccd0ab5c18c0723927fc10ed201bde140d447b3c41"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-090\\.gitattributes",
+      "bytes": 110,
+      "sha256": "4b5966d1d1d7af01df0cb9a21b9966700a7bf6ed355f3ea726d8b2985c475d7a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-090\\acr-tests.log",
+      "bytes": 15507,
+      "sha256": "b0d3e621effca438f0c5e22e652864f9e392051b74aa5741855d1a0935f01065"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-090\\delivery-check.json",
+      "bytes": 221,
+      "sha256": "cf0857fccaa6f56493bb511ee7c15a4eef3ad65c4d6555006701139732e4dc35"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-090\\final-missing-tag-table.txt",
+      "bytes": 668,
+      "sha256": "f10b10fe9600422a25ab6aaf2b326bfb251c44445328d62c90542d8c61dd1b2c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-090\\final-missing-tag.json",
+      "bytes": 5747,
+      "sha256": "91bfc093147740b1b02f29663346dc4c0402a3995b244bd4c00e32ec3db4ffc7"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-090\\final-tag-drift-table.txt",
+      "bytes": 668,
+      "sha256": "51b45764afefe52aff5e0b323ebda5db9b1ea3527fdc379514cff6e1dcebba08"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-090\\final-tag-drift.json",
+      "bytes": 5793,
+      "sha256": "e5e28af7bdb15e099ea306f2afa5d69f9c245808d0fe45dc3a93513bf00b2b13"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-090\\fresh-table.txt",
+      "bytes": 668,
+      "sha256": "9c693a838342d92f4db7f447cbbd763ecf05a02140acd17c87e937a3ef35c70b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-090\\fresh.json",
+      "bytes": 5820,
+      "sha256": "c868fbca019635c3c4ecf70818e508a7bdb6a92054cd55d0c39f6132487b45b9"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-090\\source-files.json",
+      "bytes": 406,
+      "sha256": "45acd0f436364ca44e7d4332be0826c27de62d9ea5826ebda170a307a16f19cc"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-091\\.gitattributes",
+      "bytes": 110,
+      "sha256": "4b5966d1d1d7af01df0cb9a21b9966700a7bf6ed355f3ea726d8b2985c475d7a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-091\\acr-tests.log",
+      "bytes": 15635,
+      "sha256": "083ff68911dc61c0d5d09ff752282197ffca31f5f9649cca001cb53d1809a35a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-091\\delivery-check.json",
+      "bytes": 249,
+      "sha256": "d3c8b697a05ceef9d9687f936844e2c4a195282b230f7d334606611814bfe5c1"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-091\\image-identity-and-preflight-error.png",
+      "bytes": 120796,
+      "sha256": "25d36550de663a129f4a36e96e0944acad41a5b064491a5ce4c7a366ad1a1323"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-091\\occupied-os-tag-error.png",
+      "bytes": 66886,
+      "sha256": "6f84d8118b46ee3710e8eb95f1003ab77b34605459b004746b7ac2c055e73c62"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-091\\publication-summary.png",
+      "bytes": 40542,
+      "sha256": "b7a8c18478799fae9f251b2051e261434cb7ca062e3e285f9f4dfdc852a92c56"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-091\\screenshots.json",
+      "bytes": 631,
+      "sha256": "6015e409dd55cc7509d4741918ac89e95c4293725afbc8f89b9176e155623c46"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-091\\source-files.json",
+      "bytes": 406,
+      "sha256": "f6ddf869f0b97e430ab4a8cd7babb63ce46a0ac11a8309ebcd319800a4fe0f96"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-092\\.gitattributes",
+      "bytes": 110,
+      "sha256": "4b5966d1d1d7af01df0cb9a21b9966700a7bf6ed355f3ea726d8b2985c475d7a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-092\\acr-tests.log",
+      "bytes": 18718,
+      "sha256": "0e9c6052bb72cd308197b43e6ce2abc0cfb19c82fe9c8ca8cefd47223acf80b0"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-092\\auto-first.json",
+      "bytes": 5954,
+      "sha256": "e8ce36cf48bde4a0e138f0126b7f81279360ac5067da9171b1e7df0bd91e2465"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-092\\auto-new-run.json",
+      "bytes": 5954,
+      "sha256": "04100e868cea8cfceeca368e632f6d4d564c47f2c823e0dc8d83b2a15a39bf0f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-092\\auto-rerun-publication.md",
+      "bytes": 2151,
+      "sha256": "90bf1280054d1a913426bf019e0ff217b11759f0fb9888755cf41db682a07ab2"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-092\\auto-rerun-table.txt",
+      "bytes": 668,
+      "sha256": "9c693a838342d92f4db7f447cbbd763ecf05a02140acd17c87e937a3ef35c70b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-092\\auto-rerun.json",
+      "bytes": 5954,
+      "sha256": "feda9fa829cfa12d2ef073115f5fdd614a5ca689446daa993e1eeeb41b4b928f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-092\\delivery-check.json",
+      "bytes": 221,
+      "sha256": "d56134bc2d42a40c67a29f17d87416d19a69be218db003cc9ddd59bc6709d89f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-092\\source-files.json",
+      "bytes": 544,
+      "sha256": "601bc053d6de65f8c4f268da9152d746969e0dc7bd53c97f53f8ebe66431c319"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-094\\.gitattributes",
+      "bytes": 61,
+      "sha256": "8b8b0507a1eb5ec319014bebf36b7a5627daae52ef21e5f90bb052add1027534"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-094\\acr-tests.log",
+      "bytes": 27313,
+      "sha256": "a8fc69249c472841cc79476bad35f11a6c46235cc9f97a3148516a7bc338870b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-094\\auto-rerun.json",
+      "bytes": 3268,
+      "sha256": "5939d7f10e9bc11b4d9eaf95d0dd606a2ad12377d42e824e5ea1aa7e1bf9a3a4"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-094\\delivery-check.json",
+      "bytes": 379,
+      "sha256": "a3f14707b54c1b635fefcfca80483f1b22f72c95ddac3aa9d55c0ff1e0b9a904"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-094\\fresh-publication.md",
+      "bytes": 1448,
+      "sha256": "e24899cf413162894565609f6255e953f70c434af8f5e1d58ff09a4520908101"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-094\\fresh-table.txt",
+      "bytes": 446,
+      "sha256": "9cea3ea51059f499dd29cbc55e9336be279eafac2418cd4f1f535e8f6aeea308"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-094\\fresh.json",
+      "bytes": 3188,
+      "sha256": "2b4b66672b42f15242396b15c76c9d1410373a0e3c4d88d287cd46210896dc4a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-094\\occupied-os-ignored.json",
+      "bytes": 3188,
+      "sha256": "7cfb02a6cbd7ff6dc0810adb13d1d28928630c55c30a410f074b82ca83b4ac0b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-094\\occupied-release.json",
+      "bytes": 1238,
+      "sha256": "b6d92ca94024dce2345b55503c5071c5fe696253383d47459346c685ecdd4fed"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-094\\source-files.json",
+      "bytes": 544,
+      "sha256": "e756ec68773e30bb5965bc9db838ac7ae34f4a955d2f0cc93d25bb9fed234aed"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-094\\source-parse.json",
+      "bytes": 331,
+      "sha256": "d163543a9f4048d42107472f95be383bd1eb6fa0b8f9757dfc93393eafe0cf3d"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-096\\.gitattributes",
+      "bytes": 61,
+      "sha256": "8b8b0507a1eb5ec319014bebf36b7a5627daae52ef21e5f90bb052add1027534"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-096\\acr-tests.log",
+      "bytes": 49928,
+      "sha256": "3531856845efd237a28177a96f7b514c3ddba0df1bf8a76c5b8751032c62e338"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-096\\alias-failed.json",
+      "bytes": 1519,
+      "sha256": "08209f36e3324149427cc486430abd73590e53a7239849808a269aa05b1b6035"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-096\\auto-rerun.json",
+      "bytes": 3342,
+      "sha256": "edfe8dcd34f7531409ce95881eb575522c338806f8654e1c4356554869ba526b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-096\\delivery-check.json",
+      "bytes": 378,
+      "sha256": "d89024fc2fd833d2edb0d77cda07d46f84bb8f7db1308d68e866b7b3c6cb598b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-096\\fresh-publication.md",
+      "bytes": 1471,
+      "sha256": "f9c760de26f1d5615feed5006400ae8dac2e774cb4583fbd10762e9e269815cf"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-096\\fresh-table.txt",
+      "bytes": 446,
+      "sha256": "d8bf0e087fe75974c109b61e3e9ad9b6dfae5c43598903adf212d4dfe51a2013"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-096\\fresh.json",
+      "bytes": 3292,
+      "sha256": "b366271d1b7f956b6462c3239a4ec4d2b66af31e6f9083eadffd101f690b4836"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-096\\occupied-build-replaced.json",
+      "bytes": 3292,
+      "sha256": "707fba833ed9aa6fd4f6fa3ab74065031604b96c949580c3f77f3f8cd154f102"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-096\\occupied-latest-replaced.json",
+      "bytes": 3292,
+      "sha256": "1afe753a81ccca7f948ce96779deaf9672f4b0b7c5eb2ee402f3e99fd4f7d599"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-096\\source-files.json",
+      "bytes": 544,
+      "sha256": "522827dce2803f24ea0790ca3a5316d2a39cf03b65e99f2253b40056e90faa14"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-096\\source-parse.json",
+      "bytes": 331,
+      "sha256": "40e400b5551183af1860ddeff820d2fe216061f812434dc909b56091c549329d"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-096\\ubuntu24-family.json",
+      "bytes": 3292,
+      "sha256": "d4c37c9b67f8d668537faa7433b31d7bb514898c5ab01604bc3d608d1334edac"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-096\\ubuntu26-family.json",
+      "bytes": 3292,
+      "sha256": "c5cc6f71e9b8f415966241a4107935f778d580e3172d232f95f8f33723ea778f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-099\\.gitattributes",
+      "bytes": 61,
+      "sha256": "8b8b0507a1eb5ec319014bebf36b7a5627daae52ef21e5f90bb052add1027534"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-099\\acr-tests.log",
+      "bytes": 52010,
+      "sha256": "3f4478a0762c2d1b7f88693523b4b4d09200d0e9809238574b9820b8bd987c95"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-099\\delivery-check.json",
+      "bytes": 379,
+      "sha256": "05e117010be7a8e711d1676eec31eafb974b8204db65f601e0dcd7b7e89c5fe8"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-099\\json-handoff-time-publication.md",
+      "bytes": 1471,
+      "sha256": "efa650501c30db585b0ff0a6d61f72bbae50238e96e72321abfdec79a7dd648c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-099\\json-handoff-time-table.txt",
+      "bytes": 446,
+      "sha256": "d8bf0e087fe75974c109b61e3e9ad9b6dfae5c43598903adf212d4dfe51a2013"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-099\\json-handoff-time.json",
+      "bytes": 3284,
+      "sha256": "71fcab9ba6b904111033e4cccd668034ac3a42e995e4e4516c4e30d3dd16162e"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-099\\provided-timestamp-error.png",
+      "bytes": 49026,
+      "sha256": "1390bd0c182df9fe16364f40d6f833432e304ee7072b5469b6e703c11f4ba2c4"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-099\\reproduction-after.json",
+      "bytes": 422,
+      "sha256": "f793ac46b77651026fc3d6b7b0a13a85179759c5c4f247d3a8de635db79c0e77"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-099\\reproduction-before.json",
+      "bytes": 324,
+      "sha256": "d43a652747f45959b01f3f09552abfef551f8432594781fea6bd58223922f809"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-099\\source-files.json",
+      "bytes": 287,
+      "sha256": "6ece8ed187adea2cd365dab9e287554f8955dbf43d23155b6462357305679de5"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-099\\source-parse.json",
+      "bytes": 331,
+      "sha256": "3bbd63b7457a0e501a5a4a63da60c445e35900a1dba4eef42fac8b65554954f7"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-100\\document-check.json",
+      "bytes": 2474,
+      "sha256": "1b30b74e26936735404ff94ce566eab9faf243abe528e80da50d06ee640b5743"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-100\\initial-document-check.json",
+      "bytes": 3238,
+      "sha256": "124c52fe59e649f29197f0170a27afc5d0a4edd551228b0c9a61cf2626990f9f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-100\\rename-check.json",
+      "bytes": 354,
+      "sha256": "fd57843c6a8170c31717aa6d5ac6c113708d7f22328040bc1469b3ec0b170a76"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-100\\source-snapshot.json",
+      "bytes": 8361,
+      "sha256": "c88c06a83a54425a90c5505b7f939d876c3cdb2bc3deb7af09aaf0272b434e37"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-101\\installation-check.json",
+      "bytes": 1118,
+      "sha256": "bd6e24db759840430d8000113b61f65b58c0dae14f66b053c9ec7807ec4813f8"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-105\\runner-dotnet-findings-1.png",
+      "bytes": 126263,
+      "sha256": "1fa84f5cf0c3242f294a2373c2505cac0323659f3af3c025c4f4d6f530730ed0"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-105\\runner-dotnet-findings-2.png",
+      "bytes": 118785,
+      "sha256": "b9661a2786092bd58e379e9a45c3b617e8ad3a6f6995781c3d36a9655ec31739"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-105\\scan-gate-table.png",
+      "bytes": 28965,
+      "sha256": "8207cbf8535c314fe2e2d3a33ef13e19c38ebdd41e00e2f5fae3b82f98f27348"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-105\\security-verdict.png",
+      "bytes": 63346,
+      "sha256": "597fc6001583aa01af4a04d0fd007496a308164de7072ab418430c5799d7ef95"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-105\\ubuntu24-grype-header-summary.json",
+      "bytes": 990,
+      "sha256": "a2d148125f38812a3020b76b8af4b9335f820fd6559888871c729882c5012680"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-105\\ubuntu24-grype-headers-run-38518668069.png",
+      "bytes": 125770,
+      "sha256": "b83a0240a652d2639187f7563fea87b2a83980cc00b7f7c63b529fe5eff91b16"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-105\\ubuntu24-trivy-header-summary.json",
+      "bytes": 1096,
+      "sha256": "229eb6ac845f02135e0508908762d4fd0a78207f6b821e5fd5e571caff4a3750"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-105\\ubuntu24-trivy-headers-run-38518668069.png",
+      "bytes": 191812,
+      "sha256": "4ce050bea8b5dcdbe06d9a267b2c5cafda6eb1605257cb5b034ea001f333cb4b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-105\\ubuntu26-trivy-header-summary.json",
+      "bytes": 1092,
+      "sha256": "c8f62d407f0866b57fa07abb621ab78213eb043cf2cd0825d105e657b8767cb0"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-105\\ubuntu26-trivy-headers-run-38521561912.png",
+      "bytes": 143300,
+      "sha256": "37ed002330199ce34c1feb358a877d566843e93e500d5bf941a7ab0e7488550a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\build-ubuntu24-r2.log",
+      "bytes": 53783,
+      "sha256": "41d97d304eb5dde734ce364ec3a76c87350194948d96904fca2e98805bb927da"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\crypto-image-r2.log",
+      "bytes": 224,
+      "sha256": "5019a9049f36558d6fd26379fe04aaf848c66e177473cc7288e308c4b928a68c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\delivery-verification.json",
+      "bytes": 355,
+      "sha256": "cfda579bdbf770a417e649b825a5bda64f67570926d576398b153cf395a23dbe"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\evidence-sha256.json",
+      "bytes": 6071,
+      "sha256": "277369a488c8019d2c2819c5f73c3b2a75cd957bb257dc6c450919ef91f000f9"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\export-handoff.log",
+      "bytes": 196,
+      "sha256": "d3e93a1975485a76cd88d01196660da9ff960c9e90f81ad1c079e9ce365f1046"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\final-scan-summary.json",
+      "bytes": 3569,
+      "sha256": "aa26704688f7f832cd742ea1ad57cde691485dce016ce30050668de297307e4e"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\image-handoff.json",
+      "bytes": 9451,
+      "sha256": "32489eb02a86c94a15d5148340d4657898af290b6840c815c314714b12248824"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\installer-negative-r1.log",
+      "bytes": 177,
+      "sha256": "9bb4986d146d7069165797b80552706b0527387ea2e514c6ab3c08951e64de13"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\lock-review.json",
+      "bytes": 1224,
+      "sha256": "2896a507f8869b7e32fec8b235d29d33d18c2bb7c847e68d88aea6e6327b8e37"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\negative-bytes-r1.log",
+      "bytes": 386,
+      "sha256": "b029975cb372251fcddb034ed455ac7a256c9b1bded722215f064f3bae657042"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\offline-tests-r1.log",
+      "bytes": 13315,
+      "sha256": "5b1ddca895d2a3e025198c4bfab2f6aae3669b3cce331eacd03bc49e3f9fcdfc"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\pre-final-task-history.md",
+      "bytes": 19751,
+      "sha256": "3c5be2ded81f01db0e40b08c26d6588dda9da08a2f75d247567bb9195a269b93"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\prepare-contract-tests-r1.log",
+      "bytes": 67030,
+      "sha256": "20fe41df4c0fd86dafa617fd0ef9569481bf24713405d7e565ca607e6e3805b1"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\prototype-bytes-r6.log",
+      "bytes": 352,
+      "sha256": "410453c8492a6b63c2b501e74112f926fb8c5ccdf41c0fc1716fa92b3fd2a8fb"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\scan-execution.json",
+      "bytes": 1072,
+      "sha256": "58e3f7e5503baef613d0c1382e238b10d186fd5935a50a6c990fdd08bf6c204b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\source-snapshot.json",
+      "bytes": 3884,
+      "sha256": "e32b0e97b9f42c647c1976b34ad04c10c7bc9ad2d7f10ff5c64ff66d6fe2d246"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\trivy-db-metadata.json",
+      "bytes": 479,
+      "sha256": "23007bb23a6023ed0bb2ae30217e0c6c62fbf83ef267c8ff1957c8a5ac4abd37"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\config-proof\\manifest.json",
+      "bytes": 3040,
+      "sha256": "08ad254392a5b0ff0e03289ec37c6db54bdc632fbfebff99173b5834151aa82f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\config-proof\\os-build-inspect.json",
+      "bytes": 2170,
+      "sha256": "f03cfd3d611db92762c781eff3749abb3d38ab795be91280b8d11d5284ef6441"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\config-proof\\runner-build-inspect.json",
+      "bytes": 4611,
+      "sha256": "7b2de1053e8a99569fa223bd4d16b6a34d380172d509a5777899e2dc7eee695f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\config-proof\\blobs\\sha256\\701ff9419990c7152bb66b73edc03347bb1e4c58ccb89bfced138a0f1056cf9c",
+      "bytes": 5041,
+      "sha256": "701ff9419990c7152bb66b73edc03347bb1e4c58ccb89bfced138a0f1056cf9c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\config-proof\\blobs\\sha256\\9bcc15c1c555c7c1b5be38c0a31e19545e74c3ef2c4899d35a9111e164b9119b",
+      "bytes": 21099,
+      "sha256": "9bcc15c1c555c7c1b5be38c0a31e19545e74c3ef2c4899d35a9111e164b9119b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\reports\\os\\docker-image.json",
+      "bytes": 2660,
+      "sha256": "c45eaee271468b114c4d5eef86aad74ded69497237be310f7dbf8a043225e484"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\reports\\os\\grype.json",
+      "bytes": 413002,
+      "sha256": "cafe4ddf132acb3a7d0ccc318fa6ff152d8c9879a948ad5ba6632b4aaa690017"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\reports\\os\\trivy.json",
+      "bytes": 663084,
+      "sha256": "a6b3fb691a0c61904a21224325189aa6d7812914c1104a1f312c6fc962570336"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\reports\\runner\\docker-image.json",
+      "bytes": 5441,
+      "sha256": "6efd67b38a84800d4bff32e2857c1caccae6ce5adb9f5f3c5e6b73cd2c6b9931"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\reports\\runner\\grype.json",
+      "bytes": 466838,
+      "sha256": "c72a1612b4299f29f3a4762f2c09af6a9503d990f761d2d3708932412ac26e8a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\reports\\runner\\trivy.json",
+      "bytes": 1142574,
+      "sha256": "4825f0336799cf955becf5e7b44746149cbff2ad12edc620fb01ea5afb71e25b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\runner-build-records\\runner-bin.sha256",
+      "bytes": 27116,
+      "sha256": "cbab8514689c9e9ab2af0285543fd8cea3e1c4a2d5f1cfcf9df73c104ed25f9b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\runner-build-records\\runner-build.json",
+      "bytes": 1922,
+      "sha256": "021e71ed7402c9e54f0c02add996f1ae4ce7276485ff2f179c78746a5db1e842"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\runner-build-records\\runtime-assets.json",
+      "bytes": 2060,
+      "sha256": "f434d64289717a5f72cf1394684f9205eab57bd595fe6117520d67ba5bee9305"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\runner-build-records\\nuget-locks\\Runner.Common.json",
+      "bytes": 85454,
+      "sha256": "4cec67275c058057b1ac36d5e26cd422199468fc33b134cc81b43f4bfed470c4"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\runner-build-records\\nuget-locks\\Runner.Listener.json",
+      "bytes": 87751,
+      "sha256": "304b5ebf70f2032a9e97874c581e0382c50db2f9e28b54e0ce2b5e13bed09d46"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\runner-build-records\\nuget-locks\\Runner.PluginHost.json",
+      "bytes": 85625,
+      "sha256": "c097c20dfb3da723011dde3ee6ee13c7f139f1820154d9ae25a0cd22251dd633"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\runner-build-records\\nuget-locks\\Runner.Plugins.json",
+      "bytes": 85235,
+      "sha256": "e0dc1af2d9608904c5204488843da76d53ad4aeb6e0baf9a84be5129997e2cc8"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\runner-build-records\\nuget-locks\\Runner.Sdk.json",
+      "bytes": 85104,
+      "sha256": "f249c788e5b6d18f6164690f3ea7d4dc4b0f0dd8d77442b7dd756e87436dfd5c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\runner-build-records\\nuget-locks\\Runner.Worker.json",
+      "bytes": 89565,
+      "sha256": "2a6dd49eecef39ff60c3e27cb49424075b38c50b0e5e6cb40159a389f0e31194"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-106\\runner-build-records\\nuget-locks\\Sdk.json",
+      "bytes": 84061,
+      "sha256": "9ccd63c3125235059d2067736cc1c11270791b573731f872d18ee95c2e3a6c3c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\build-ubuntu24-r1.log",
+      "bytes": 16426,
+      "sha256": "97a00500d5dd9b250b3d0b66b32d1e414b15a0f1142303125accf8d183863105"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\evidence-sha256.json",
+      "bytes": 4756,
+      "sha256": "a0964cae0809a043c3d194f1c9e8563db721a5e9e0560cfcf895817409ee10a3"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\experimental-source.patch",
+      "bytes": 4003,
+      "sha256": "6403f5b9e2166320c838436d207778e04f44ef8b224228123aa697e7411f9926"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\export-handoff.log",
+      "bytes": 196,
+      "sha256": "b18b449a0a0d1aca917b9fb809e7d7593d89cb0ee11eb4c05c61dfd0135b8d1d"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\final-review.json",
+      "bytes": 338,
+      "sha256": "2829103e983a04201c7b289aa24e8176b0c10177d964ff6f1cad8258ec1ccb5a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\final-scan-summary.json",
+      "bytes": 3545,
+      "sha256": "827ae86e0dfa80ac51dd5de674d292f21ffb8ab2f2f4c3db5856b4af0a8f5119"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\grype-blockers.json",
+      "bytes": 6209,
+      "sha256": "681211104894c450aec0fecfd5060d1b32f3b465938336975be0c96aa2b5f1fd"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\identity-verification.json",
+      "bytes": 484,
+      "sha256": "0e5d704c3f0881ad02c18e63a06d2693e95d0e6cb3ca19f10b3f8545da7c0ffe"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\image-handoff.json",
+      "bytes": 8156,
+      "sha256": "9f8dda660338c9f622f42cbb5eeea457f8d4da0c479fc229b5595303df20a3c0"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\official-archive-inspection.json",
+      "bytes": 5462,
+      "sha256": "a650210ae2832c62e249b8ac62b6e3953cb218f8ae4a07e3af9dfaa8fd9828c7"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\probe-final.ps1",
+      "bytes": 2451,
+      "sha256": "ac09fb9669f1a009c81b8d44ce576543998699e8d6d1b9352b9fe85948981513"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\required-patch-crypto-probe.log",
+      "bytes": 197,
+      "sha256": "11a417b31381c60dba960eee00aace3fd20721765ec202571e67b914536f88d6"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\required-patch-probe-result.json",
+      "bytes": 485,
+      "sha256": "db2b4d8b61239ec175496ff3c8c965788065cb8fdfd48b21f7d471bf4ef01532"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\runtime-bytes-probe.log",
+      "bytes": 443,
+      "sha256": "8640a690a5c600058a94d4bd0b0577ba8296d82803b040d30778c8d7dcb34bb3"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\scan-execution.json",
+      "bytes": 1178,
+      "sha256": "cb9836eaa2675846a221cf2086c0d10ac0683a0517f732d7c05b19749d70e823"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\scan-final.ps1",
+      "bytes": 3123,
+      "sha256": "745480219dfb148b148955d20a43bad05b22fe758e195c10550ff06dd6b087c0"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\source-snapshot.json",
+      "bytes": 820,
+      "sha256": "1171267d1cdde7b44e7984069bfd1533746353c8d291793a7c53804cb80d2e50"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\trivy-blockers.json",
+      "bytes": 8905,
+      "sha256": "e1a9c29039191db2447a7f8abff3a8412e6135145fe19c779db957237abef04e"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\trivy-db-metadata.json",
+      "bytes": 536,
+      "sha256": "30a6383c52c9a336fbe8996f6deeb2588f351e2b5ccebddb1374c4079f4d2b35"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\verify-and-summarize.ps1",
+      "bytes": 6103,
+      "sha256": "1dac37a243b156cab752b40f77ed434a56e903fd57742df35860918ac162106a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\config-proof\\manifest.json",
+      "bytes": 2966,
+      "sha256": "450b3aeb329d956c99ea9955ce14a8428a1727444e0e079344ef1b3f33a767e4"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\config-proof\\os-build-inspect.json",
+      "bytes": 2172,
+      "sha256": "4e4c3eea18639c5b302357f7761c3f667869997f9560c0a8defd193afe8feff4"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\config-proof\\runner-build-inspect.json",
+      "bytes": 4440,
+      "sha256": "c8b63c6c445d7d3234058672c2381de52ac83387d12ce2cc90159ee9e5b130fa"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\config-proof\\blobs\\sha256\\33e58772c25797ebad34240a0e51d902831c6a3fdda635c175c3abdb0b3f5004",
+      "bytes": 20055,
+      "sha256": "33e58772c25797ebad34240a0e51d902831c6a3fdda635c175c3abdb0b3f5004"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\config-proof\\blobs\\sha256\\701ff9419990c7152bb66b73edc03347bb1e4c58ccb89bfced138a0f1056cf9c",
+      "bytes": 5041,
+      "sha256": "701ff9419990c7152bb66b73edc03347bb1e4c58ccb89bfced138a0f1056cf9c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\reports\\os\\docker-image.json",
+      "bytes": 2662,
+      "sha256": "7264c664a7c033961b030e72327f1927323b3b30cea9b1c24c6515f5a787c4d6"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\reports\\os\\grype.json",
+      "bytes": 413005,
+      "sha256": "0bad98270e7031eb11e8bc51e56c4f8b15787b09d54748f9a77847abf6a3c916"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\reports\\os\\trivy.json",
+      "bytes": 663096,
+      "sha256": "b5b0a25d8310d9e1aec1af1039437bb6ba446b6be4c3994009b43247ba128ff5"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\reports\\runner\\docker-image.json",
+      "bytes": 5240,
+      "sha256": "0718a542e3193315823a3aeaddfd1df9a4803bd8d1a3bacb2550561cc4471ab3"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\reports\\runner\\grype.json",
+      "bytes": 510730,
+      "sha256": "6645149055627fa926c1e06dd6c7b691d5373cb2df083ca5fc9db768fddcf08d"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-108\\reports\\runner\\trivy.json",
+      "bytes": 1249492,
+      "sha256": "577b80c126438d614176f39a72c03e700842d453a0da1ff47bd13305822b0fa7"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-109\\commit-checkpoint-review.json",
+      "bytes": 506,
+      "sha256": "d5633dda864f09a6f3f53d50064bd06a0b07927436211911deb159abb1422b43"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-109\\document-review.json",
+      "bytes": 1007,
+      "sha256": "36461c22e578f7e0130bfdbbe9af80251263ac9ee30b200a73479c3729b900e5"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-109\\reviewed-guide-before-source-commit.md",
+      "bytes": 124513,
+      "sha256": "7154223df6fc59e85dbdc12e07d44b3e96a9775e7a8465f1b3ca297bf17b18bf"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-112\\chart-index.json",
+      "bytes": 3821,
+      "sha256": "3dbcd68e956b1398ee490d90758b0623121682ba877f9dd87c52eb4d352f0c62"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-112\\document-review.json",
+      "bytes": 1250,
+      "sha256": "13923e3eb0b6b8a3cd9d442bc42d0236c4ce2be6139959eac4397b1bb82a662c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-112\\job-step-coverage.json",
+      "bytes": 3022,
+      "sha256": "7021d5b1056540a1f8c5dfa9db8f44e25048f908e0bfd031261ceb3d0ec1a4f8"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-112\\source-files.json",
+      "bytes": 6213,
+      "sha256": "18d8990d8648ce17e7cb689b7dbc49785881689a8ee2b67bcfb3c12bbb9a3259"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-113\\document-review.json",
+      "bytes": 2776,
+      "sha256": "2fadc1758a2174e661e5a76d69feb14521cdcfbdc2944242288fbc7033852128"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-113\\source-files.json",
+      "bytes": 6213,
+      "sha256": "18d8990d8648ce17e7cb689b7dbc49785881689a8ee2b67bcfb3c12bbb9a3259"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-115\\tracker-review.json",
+      "bytes": 6329,
+      "sha256": "45e02519514a727658f52e18db4e0f6782530b907142963adfc796b185449573"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-116\\layout-review.json",
+      "bytes": 17716,
+      "sha256": "e62c3b26873f22547b4861b91052f67d84591c13bf86106f392a8456150ce84a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-117\\build_report.py",
+      "bytes": 13409,
+      "sha256": "2392d4f77299c89a3baf80a7d31f4a51b3e8be94492dffcb68c90ef6de8a5096"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-117\\COVERAGE-AND-REVIEW.md",
+      "bytes": 4325,
+      "sha256": "d345bdc4dc0089218125f14964332016c897d90775e5e2f89e9d54385630ba62"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-117\\layout-metrics.json",
+      "bytes": 984,
+      "sha256": "4744fc87ba3aa05701157b9ab5bc6917f4689691b0944227cf4a11db34abdd6b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-117\\quality-review.json",
+      "bytes": 5736,
+      "sha256": "b34223ae078a4c5d25b32d743d3499e6aec8623bef3409a782c1317613a5f1fb"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-117\\README.md",
+      "bytes": 1612,
+      "sha256": "0a3680c92364c215cf64d16b54fccc974342516fa6367bb4cf136e3850e4cc14"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-117\\research_content.py",
+      "bytes": 23334,
+      "sha256": "80770e7d15b5a85e625855372ab8a4268561e61f441bc80c6e1fa7ac95e68f09"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-117\\review_report.py",
+      "bytes": 4801,
+      "sha256": "07758c0701723588e9a31d7292e506cbac514aec4604bdbefe49adb018110b17"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-117\\source-ledger.json",
+      "bytes": 10095,
+      "sha256": "cc4db29bf7b3f0748848e8275efe60bea4d20724723a38247ffa1c759c89e9c1"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-117\\visual-review-1.jpg",
+      "bytes": 472366,
+      "sha256": "ba832809089630e5fbd1fc9fa4d4654ce629d96a9071b4178d18029764a85679"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-117\\visual-review-2.jpg",
+      "bytes": 586234,
+      "sha256": "1209bbe19d066f68cac8344dbec6ea2d6d7d3eec6e3b13ce6c2d10bf09255e77"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\evidence\\task-117\\visual-review-3.jpg",
+      "bytes": 550272,
+      "sha256": "400ccd5a72374f4c156bb4ece96c432f45204ac119b10e98c0dc5472041e07ec"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\README.md",
+      "bytes": 944,
+      "sha256": "1c36b00534d39671daa1e507aa29713a281c4c0f92cc5701ce7e15ab11fb244a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\00-ORIGINAL-TRANSCRIPT.md",
+      "bytes": 41168,
+      "sha256": "8034e9803519cb70ab9e15bbb9d5282bfcab3da87e669fe1681e8396ffb03096"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\01-MEETING-SUMMARY.md",
+      "bytes": 7717,
+      "sha256": "914be8506d4394b27e242bcaab7ff53186577f630883ea232089ad52c5a17047"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\02-DECISIONS-AND-OPEN-QUESTIONS.md",
+      "bytes": 6883,
+      "sha256": "d6b1a3c830c3150e02d910059d12b7286e6383745bc5ef858f2d11c38efd0d11"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\03-ACTION-REGISTER.md",
+      "bytes": 8406,
+      "sha256": "82ad55f89b6e5bd04608a6f3a410d5a9a2077a4bb5c4f7a46de8d70da48399c2"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\04-ARCHITECTURE-OPTIONS-AND-DESIGN-GAPS.md",
+      "bytes": 12366,
+      "sha256": "db90281370c26e2df1e6ac41f4f9e20a265b26610d659d4e839171a1b6dc82ae"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\05-TECHNICAL-CLAIMS-AND-CORRECTIONS.md",
+      "bytes": 9481,
+      "sha256": "8fa3b30dcfc8fb835374132ecc5eda8b1e9d5b6726470c499da8b518e3f235d2"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\06-IMAGE-FACTORY-AND-SECURITY-FOLLOW-UP.md",
+      "bytes": 8170,
+      "sha256": "6e739336b97d3b5a105a8596e00d0581bcc1d1258cef7feec906a4b62431ba1b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\07-VALIDATION-AND-DEMO-PLAN.md",
+      "bytes": 9556,
+      "sha256": "567b9216e01e95fc91bcc3d128a285636fb894fef0bcf73baec5275bfe9a76cc"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\08-CLIENT-FOLLOW-UP-DRAFT.md",
+      "bytes": 3881,
+      "sha256": "bd4fbc8c784b8b36cf07dabe7d10f0c5fe0fcb0d23176fb0e4896ce908d4392d"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\09-SOURCES-AND-TRANSCRIPT-QUALITY.md",
+      "bytes": 7642,
+      "sha256": "780ac773165f26bda8ec67387955ecb7efc27c67f08af752dcf438cb5db37540"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\10-DOCUMENT-REVIEW.md",
+      "bytes": 2851,
+      "sha256": "da043a825df73b8da698fb3e03034fa86115ba5bc358f896c088dba6a889081d"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\11-CLIENT-IMAGE-FACTORY-SUMMARY.md",
+      "bytes": 7718,
+      "sha256": "ba549481d0bc15264cb484ad18f5b006e9d71fcb20e94b05562b2bd53d0a1f7d"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\MASTER-ACTION-TRACKER.md",
+      "bytes": 25921,
+      "sha256": "6990f24afdc35665a5b5a8203f87c2a8b7367b2b73adb7c09ba213623b05a1ec"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\PAVITRA-PSER-REVIEW.md",
+      "bytes": 8928,
+      "sha256": "99b577f435874641c94d79569cf67921a4402a61b453e381e70d9a8e1945d3cc"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\README.md",
+      "bytes": 5159,
+      "sha256": "1eba079daab4a81d126ba82115ff5912e7c2b104aec9cf8781f327e1e5ffae0b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\actions\\ARC-01-ARCHITECTURE-DECISION.md",
+      "bytes": 5440,
+      "sha256": "fe8eb41fe20b3020766c4afe91f12724f863ef913419388bf33557f269c8bc2a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\actions\\ARC-02-CAPACITY-AND-CONCURRENCY.md",
+      "bytes": 5510,
+      "sha256": "a737aabc4b41c5fe3944120460bb22c94395dc089acfa4d2b907a438764e2a90"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\actions\\ARC-03-SCALING-OWNERSHIP.md",
+      "bytes": 5484,
+      "sha256": "23735af3942110b4bdb0cef6055c474e8ec7abf95fc7883af0b557c947047cb1"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\actions\\ARC-04-DEBUGGING-AND-RECOVERY.md",
+      "bytes": 5523,
+      "sha256": "8441e443560a9526b1471b4c276389bf3ca7d93ffd7d04fab1d844852c012e3b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\actions\\ARC-05-ARTIFACT-PERSISTENCE-AND-RERUN.md",
+      "bytes": 5640,
+      "sha256": "76705994b5eff724895d7b564487c2538366f5267af59412e1d9bb07dcaa0736"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\actions\\ARC-06-GITHUB-AUTHENTICATION.md",
+      "bytes": 5518,
+      "sha256": "12b736debeb2706b5683b46cba4cd11540112ef9c1e587ba20d9c9082faaccf8"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\actions\\ARC-07-AUTOMATED-ONBOARDING.md",
+      "bytes": 5668,
+      "sha256": "529bdea18ef40b8d4098f80b37f1d66e1bb6e275747fbe6abb3131b881552c30"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\actions\\ARC-08-SECURITY-AND-ISOLATION.md",
+      "bytes": 5516,
+      "sha256": "976e6e28131890bc8907701791ed8934e9659d56a70f35d599ebec23422f0075"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\actions\\ARC-09-IMAGE-FACTORY.md",
+      "bytes": 6309,
+      "sha256": "19ee0c7d4fc104a1ca6224d05aed916bef46ea0d641ba3ed7ec9766a3d4720ab"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\actions\\ARC-10-DASHBOARD-INTEGRATION.md",
+      "bytes": 5493,
+      "sha256": "84293f8383855448bc73e4f48d1d730b6720847ce285e8fc1688ea5bfb772a06"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\actions\\ARC-11-MIGRATION-RUNBOOK.md",
+      "bytes": 5323,
+      "sha256": "a6f52968c73fe7f6d98da703b6eeb792b1dec0abf7cd3ac6c921d77d4df72b9d"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\actions\\ARC-12-SOLUTION-DESIGN-TRACEABILITY.md",
+      "bytes": 5718,
+      "sha256": "7a63138bc628cc91eae590097db84428a85453d1517c1052daac3b5b3a9481f6"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\references\\SUPPLIED-PAVITRA-ACTION-TRACKER.md",
+      "bytes": 28166,
+      "sha256": "0d63606f9c475a4e9b37f22bfaa2e26010795590c60c8195e2423cbd50fb54f5"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\meeting1-2026-10-15\\references\\SUPPLIED-PSER-COMMUNICATION.md",
+      "bytes": 8637,
+      "sha256": "14418fad6be6e3c84219f5ed15f0088b7a336f356a67e0497360d80e8cc1e8c1"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\_templates\\ACTION-ITEM.template.md",
+      "bytes": 1945,
+      "sha256": "3862c354173acc4804d3b33b958db2bb7f184594c1b31a57e81958edbe820625"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\_templates\\MASTER-ACTION-TRACKER.template.md",
+      "bytes": 1860,
+      "sha256": "2749eebddc37b63ad980cfde76ea658e17d220bbccd19513b3325bc5158565de"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\_templates\\PAVITRA-PSER-REVIEW.template.md",
+      "bytes": 1157,
+      "sha256": "76241b76197cc1e8305d6bd186890024972ca58a36a39cd38ee8eb5ac0996d5d"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\meetings\\_templates\\README.md",
+      "bytes": 1437,
+      "sha256": "0d7267c3d7cc328567209c1f5ad2ecfba3701246c31ee0d3c9bee3d0aec9527a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\README.md",
+      "bytes": 775,
+      "sha256": "e4d11f939dc54b7475a274431194215ef9d905270bcc8b08ac07a532ddfe70bb"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-004-IMAGE-BUILD-TO-ARC-FLOW.md",
+      "bytes": 58288,
+      "sha256": "8e670bd14d31e616155c78cbe05f027e2dc449367c326c4ab89f9ffaf7891025"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-073-ADD-JAVA-JDK-AND-KUSTOMIZE-TO-RUNNER.md",
+      "bytes": 17421,
+      "sha256": "fd402d1cd4b80a5713ea19a00c05a10ddf7a4b231fdb526e91e175f2efba1609"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-074-RUN-PRIVATE-GITHUB-FACTORY-INSPECTION.md",
+      "bytes": 7250,
+      "sha256": "3eca1199e1971e782de7efe82fc60316444cc0417466ffc9e3e0bd9e4fd4355d"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-075-STANDARDIZE-BUILD-AND-SCANNER-FILENAMES.md",
+      "bytes": 8463,
+      "sha256": "f6281aad23ab2180e48c6c6f001950c1c42409827e8a5e51949459819c71fdf7"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-076-CHECK-VENDOR-PATCHES-FOR-RUNNER-GO-COMPONENTS.md",
+      "bytes": 10657,
+      "sha256": "b8417ec97049dcf47e50ea676bcff9a49838a11a2a678ef34066b263d92259ee"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-077-SET-PROJECT-DOCUMENTATION-LOCATION.md",
+      "bytes": 4361,
+      "sha256": "d28e9603cd15dcce7629b5522b367a620ebb4dc3410c10acdd6f8366bfc8e645"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-078-REVIEW-HONEYWELL-UBUNTU26-SECURITY-GATE-FAILURES.md",
+      "bytes": 17700,
+      "sha256": "a5c85b5cd4c894b5a6ef5e74a9a51a653607df9f27797fd5bfd6e0ad7bf5f41e"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-079-UPDATE-DOCKER-CLI-TO-PATCHED-GO-BUILD.md",
+      "bytes": 11363,
+      "sha256": "ce4ddc3dc2c316ad6b4bfaa50d38a47cfc7f8bb54e421f87a5753a20c55057f5"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-080-REVIEW-COMPOSE-REMOVAL-FROM-DEFAULT-RUNNER.md",
+      "bytes": 6215,
+      "sha256": "b5d197ef31608c12576ac582c68ab45ef4730e9fbe2d06b3a0e360b5c7863a25"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-081-REMOVE-COMPOSE-FROM-DEFAULT-RUNNER.md",
+      "bytes": 10015,
+      "sha256": "adf314d19c71b647d1e2b95bc5d10a0a83451a73edcaba75cd0b307a7590a6a8"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-082-REBUILD-KUSTOMIZE-WITH-PATCHED-GO.md",
+      "bytes": 8562,
+      "sha256": "3c28748d770bf242c7ad7b9b628c319b73a11b2c73ee59926721f624edc3b5bd"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-083-REMOVE-PEBBLE-FROM-HARDENED-IMAGES.md",
+      "bytes": 9618,
+      "sha256": "b25a76bb245d7a5a06b2bf8bbafb363c5e9a7c5fa5cf8cc0a01fb619159a92e2"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-084-DIAGNOSE-DOCKER-CLI-VALIDATOR-COPY-ERROR.md",
+      "bytes": 9031,
+      "sha256": "b14fa6e771e80e652ab4dbf2456d5015f17b4d6a75a4cbebbefd64ba4ffbbddc"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-085-DIAGNOSE-ACR-PROTECTION-READBACK.md",
+      "bytes": 10182,
+      "sha256": "dd3c89216984d88e9175d746ea650a80bc45b23a10def08f9fac35df9d2d6ec9"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-086-DISPLAY-FINAL-ACR-CHECKS-IN-CONSOLE.md",
+      "bytes": 7790,
+      "sha256": "f5c27c675355d8b7bfd42546a06152de0317ccfedd89c186b81ecd6de4af2f8f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-087-DIAGNOSE-GRYPE-RUNNER-SCAN-STORAGE-FAILURE.md",
+      "bytes": 8710,
+      "sha256": "6da19fa3119784ad6df023b8163e3358d776306237d0e86ff04cf6629e03c7bd"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-088-RECLAIM-FACTORY-STORAGE-AFTER-EVIDENCE-UPLOAD.md",
+      "bytes": 11877,
+      "sha256": "6236f748b085ba07aa7cd106e656765328fde273782c7f9e87394e0e8f6fce47"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-089-FIX-ORDERED-ACR-RECEIPT-CONSOLE-CHECK.md",
+      "bytes": 6382,
+      "sha256": "5a5d4314e66208c9ba05dce105f6877ad3f92b16521a4ae9e3ee61bf1a9eac4f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-090-VERIFY-ACR-PUBLICATION-BY-REGISTRY-IDENTITY.md",
+      "bytes": 7007,
+      "sha256": "6ab990b005d21c809f81656de73b9195e3dd3759fef572a46e69fa1b978b12c6"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-091-UPDATE-RELEASE-VERSION-AFTER-ACR-TAG-COLLISION.md",
+      "bytes": 9773,
+      "sha256": "21c1e6400488f434b199f490a7ec5702ffc41e22cde8aeaa975af97b98c49035"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-092-GENERATE-PUBLICATION-VERSIONS-FROM-RUN-AND-ATTEMPT.md",
+      "bytes": 6697,
+      "sha256": "81f4438f619014ef7162ee2c2cc6a182a680e53f050cf909337f4f3ff3f93ae5"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-093-EXPLAIN-IMAGE-PROPAGATION-TO-ARC-EPHEMERAL-PODS.md",
+      "bytes": 14285,
+      "sha256": "97a12dd377dd98a7983cb9785aeb978cf44f396e72ed6116f41c7d21189f3591"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-094-PUBLISH-RUNNER-WITH-BUILD-AND-RELEASE-TAGS.md",
+      "bytes": 12852,
+      "sha256": "5efe203ae2da4f3b7dd331b6e211374626417fb7a7219dba1515526f2bde268e"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-095-REVIEW-TAGS-FOR-THREE-UBUNTU-RUNNER-FAMILIES.md",
+      "bytes": 5357,
+      "sha256": "c6a98370387e2977569ef655a7832fb035433b02990e77c2b0f8f4ca74d8c459"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-096-PUBLISH-FAMILY-LATEST-AND-DATED-RUNNER-BUILD-TAGS.md",
+      "bytes": 11875,
+      "sha256": "65c96b1d3e126cb5b9b38087184cf4913cef5d55cc60892d210b5bb790e604cc"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-097-DRAFT-ARC-RUNNER-PROGRESS-UPDATE.md",
+      "bytes": 4179,
+      "sha256": "60af4608b3671182b1ec83acd1027f64d8a0b417b64e77cd6e930811948ec5fd"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-098-RESEARCH-PROJECT-DRIVEN-RUNNER-TOOL-INSTALLATION.md",
+      "bytes": 20281,
+      "sha256": "5784ad45fe8a1f489b129fa6e7a92c3725459b1c13c81cedf0519bd6aa87466f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-099-FIX-JSON-HANDOFF-TIMESTAMP-FOR-ACR-TAGS.md",
+      "bytes": 6653,
+      "sha256": "dbe04b847676d91c23a5cdb38e0e629de85759252dff1e4f6b601bafa8673952"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-100-CREATE-COMPREHENSIVE-ARC-FACTORY-DEMO-GUIDE.md",
+      "bytes": 6474,
+      "sha256": "ee20c5357e90edc3a5732ddd267ad0ee9a1eb7c8865d0faf7889ea1d8ffc795c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-101-SAVE-GLOBAL-ASD-STE100-AND-NUMBERED-MERMAID-PREFERENCE.md",
+      "bytes": 3854,
+      "sha256": "436f8ea04a4face89fe32842fa1471882b1539dc52841cac27828e264f4fd8aa"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-102-EXPLAIN-IMAGE-VERSION-EXECUTION-IDENTITY.md",
+      "bytes": 3368,
+      "sha256": "113e51a93da5749c750e9b68eeee30e8a7a53f33249a3b797761da7924db3323"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-103-COMMIT-AND-PUSH-CLIENT-DEMO-DOCUMENTATION.md",
+      "bytes": 3946,
+      "sha256": "4dff1797e7bb85dc1a749d285e4a5be214b2a125e5164793907701e2bcdb92f7"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-104-DRAFT-DAILY-PLAN-FOR-TAGGING-AND-VULNERABILITY-FIXES.md",
+      "bytes": 5496,
+      "sha256": "18674fa3e262c9bf73e1a2dad6fbf482e397ae5f04c797c7691852bd01dfdf2f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-105-DIAGNOSE-UBUNTU24-RUNNER-DOTNET-SECURITY-FAILURE.md",
+      "bytes": 14141,
+      "sha256": "2a6d71f679549877f4c4ce8bbc13f9e8df00e45ba47017ba7acd5410943e42e1"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-106-REBUILD-RUNNER-WITH-PATCHED-DOTNET-AND-CRYPTOGRAPHY.md",
+      "bytes": 28214,
+      "sha256": "be42c1896e20a2e17512dcad97cd3b8b473f039b971df7dde77de48c23095f10"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-107-REPORT-MEASURED-RUNNER-IMAGE-SIZE.md",
+      "bytes": 2352,
+      "sha256": "6e7c5c407cb6708198e1c0be1bdf4c4da00aa7d28762d1e7a111f19a9cef8f41"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-108-VALIDATE-OFFICIAL-RUNNER-2338-SECURITY-REPLACEMENT.md",
+      "bytes": 19787,
+      "sha256": "e59f727ea7debf676c7d55d8538187d55a64d91825b308f81df04a6d39e6d12f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-109-CREATE-CLEAR-ENGLISH-CLIENT-DEMO-GUIDE.md",
+      "bytes": 6767,
+      "sha256": "4eb90132fe32707cbe5b6defc1126bcaf2fd0c6424f9b2219bcb6ac359a3b8e1"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-110-COMMIT-VALIDATED-REPAIR-AND-VENDOR-COMPARISON.md",
+      "bytes": 3925,
+      "sha256": "a2f123304dd81ea609ea7c491556d4e58f57d6cc024af7714843aeb9757d57ab"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-111-PREPARE-CLIENT-ANSWERS-ON-TOOLS-AND-IMAGE-FAMILIES.md",
+      "bytes": 3181,
+      "sha256": "b00b15036f8bda1391972d050cb32ebc854143817b5ddb08584d661aab630554"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-112-CREATE-WORKFLOW-AND-SHA-TRACEABILITY-FLOWCHARTS.md",
+      "bytes": 5788,
+      "sha256": "36e88e90746cd5f8c2b21042608ffbb3df6f7c7bfb8469609bcb99fde2b0fce6"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-113-PREPARE-SECURITY-HARDENING-AND-ACR-CONTROL-MATRIX.md",
+      "bytes": 5523,
+      "sha256": "e3c126238200e0368f932f536d8ae596e757a9ee989ee172ff57caa8b9b033be"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-114-DOCUMENT-CLIENT-ARCHITECTURE-REVIEW-MEETING.md",
+      "bytes": 7528,
+      "sha256": "aeb81b2bfac8cc2644623333ee8f2deddf736b1f1dad23896d99328ce5b8cd7e"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-115-ADOPT-MEETING-MASTER-TRACKERS-AND-PSER-REVIEWS.md",
+      "bytes": 5826,
+      "sha256": "e16e0c5ff19c9408020ddd2675503df3b24c56e0a79ec886c7ca63adb045e6ea"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-116-ORGANIZE-TASKS-CLIENT-DEMO-AND-MEETINGS.md",
+      "bytes": 4543,
+      "sha256": "fb570ec8c3f51fe84a1f37f0150f9c693f95d05892df39774968b9653e4fc8d2"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\docs\\charan-doc\\tasks\\TASK-117-CONSOLIDATE-CLIENT-ARCHITECTURE-DECISIONS.md",
+      "bytes": 4659,
+      "sha256": "668df87f6cabdc5be5fdc184049fef8384185776833cdc4cbad6130a0667690e"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\build-images.ps1",
+      "bytes": 11772,
+      "sha256": "8411c31dcccd1ee1eecf69a56232ed9a57eafc38424327a30aed90bd51a2aa76"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\ci-scan-evidence.ps1",
+      "bytes": 10181,
+      "sha256": "b4120708c80459c4fee4fe90127da4a9d06b7e9e9a75e11476b139b5ee0f4185"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\cleanup-factory-storage.ps1",
+      "bytes": 679,
+      "sha256": "d2c4324d7e531afd44b3e8c7eeb4fbb36ccb330246e788305f29d37447612e1b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\dockerhub-publication-policy.ps1",
+      "bytes": 3870,
+      "sha256": "0519f77d9517e2c0c806e0ffa1d56caa85b142ac50670369d74908d0285332b7"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\dockerhub-registry.ps1",
+      "bytes": 4876,
+      "sha256": "63f1027b2ec972a24da66a45e7d94ea0b7e663b9692b8d487f37565d042c58d9"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\export-ci-images.ps1",
+      "bytes": 4518,
+      "sha256": "7c0ae66120349a480c6dff500091ed87922869a299c0e9aa1d5d76d796b9d515"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\factory-storage.ps1",
+      "bytes": 8187,
+      "sha256": "2a10bdc601ace9c0e3979977b7ee047eed39865d560061db8b5afc2cf2103470"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\grype-policy.ps1",
+      "bytes": 6844,
+      "sha256": "b4f75743e4f805990b4f51ca427d46f7e1325967a663e0ce0ec8c91affaa6b6d"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\image-handoff.ps1",
+      "bytes": 6150,
+      "sha256": "d93f2e3bea37d3658828c464367dc5c94240f37a19f852803967ec520f35d2ed"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\import-ci-images.ps1",
+      "bytes": 1260,
+      "sha256": "287bca4df6f7654430825e4875cbfb2564cb835698c9fbff4c9b70e3ebd0d52c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\install-grype.ps1",
+      "bytes": 3609,
+      "sha256": "2dba9f7bb34199c5b1a1f613c823c9108b187fca7e040cba093d4605ba90b82a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\publish-dockerhub.ps1",
+      "bytes": 7955,
+      "sha256": "ac1e36189386934b9854de359baffc9acace07bebc377ca0e9be83fc123cea49"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\resolve-profile.ps1",
+      "bytes": 11462,
+      "sha256": "2d44b86a63772877a1d2fbd8c3232461ae8a385b9d5ac2302ac68743fca379d1"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\scan-ci-images.ps1",
+      "bytes": 5045,
+      "sha256": "eabefa5cfe9533636b28d218f4ea81b70e4b75cc5263855951eba53d5aa13eee"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\scan-grype.ps1",
+      "bytes": 5702,
+      "sha256": "73002cc16c679a322c05de65bcd873d0e091f08ff9e553fcfc000ac61ea1a651"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\scan-output-format.ps1",
+      "bytes": 7534,
+      "sha256": "d079607c8620c4ce8252109c9447b1d8e4fd968e7a7448ee98230ce21bba3e3f"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\scan-paths.ps1",
+      "bytes": 1757,
+      "sha256": "f7a6c9ef7ea7f8e8bbf984024bd629543242c577ecb42def9f2632be3a25b43a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\scan-trivy.ps1",
+      "bytes": 11099,
+      "sha256": "d89888655e2aa49508c311bdcbac4136324f6ef1780bd27deae59920352db9e3"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\security-report.ps1",
+      "bytes": 13271,
+      "sha256": "86f78c0acc1e79f103de1da817c2be6483d1f9f97a69b3437a27d158c0223072"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\security-verdict.ps1",
+      "bytes": 8825,
+      "sha256": "633485ed17cbae3f551e70fa1330e1feba50a339592ac8cab9b7028ec2fb1f01"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\build-kustomize.sh",
+      "bytes": 3881,
+      "sha256": "0fd9b058d790bf59afe5c9b83d4a31c9a2eed586781a083c8b849be24d66dbcb"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\build-runner-dotnet.sh",
+      "bytes": 9809,
+      "sha256": "359675da660a2848ad85c34d940a12d4c46340432dadbebb6b08abdc9d2300be"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\configure-runner-node24.sh",
+      "bytes": 2893,
+      "sha256": "d590c014a722deb826f257cca34f76bb6615b59cb56a73ff16a5e00911eade0d"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\harden-ubuntu.sh",
+      "bytes": 3261,
+      "sha256": "faf9908c58db08b708a426f9fde9aa38bda747189c34646880b9061792a139c2"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\install-docker-client.sh",
+      "bytes": 3943,
+      "sha256": "dce10f2fdd22382db3cecbc73d292986ec61d95b2cb875e823d545167d3ad8bc"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\install-runner-tools.sh",
+      "bytes": 2197,
+      "sha256": "7f965dea9ceeb2a8384ce6d36abaf78bada266f064e8153fc73e83fc70f6e283"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\install-runner.sh",
+      "bytes": 2639,
+      "sha256": "15d81b0046d5f63d9b0cf2efc860cd421286ceb4cd00a1930cdf71ad340d04e4"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\patch-runner-npm-deps.sh",
+      "bytes": 6177,
+      "sha256": "554c63c5682f6e7658e04b5143197a8e8abc339367493d069f96f9ec3f4a119b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\runner-entrypoint.sh",
+      "bytes": 675,
+      "sha256": "4933d61e9ff8dbcdba64df158d3cfbecbdf81f1cc23e3b95a81946cc3c168757"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\update-runner-http-cache.sh",
+      "bytes": 3831,
+      "sha256": "fba562f1f90ad7323fb180bb9bc58ff1a8c0028b86221c2496c73511624a12d2"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\update-runner-npm.sh",
+      "bytes": 3251,
+      "sha256": "6e8f37ce01ec6a051e71a917400817075a4a43b0557b0ffa2416f348d078e828"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\validate-docker-client.sh",
+      "bytes": 2967,
+      "sha256": "f903410c08697371e091c441928a6fd9b6355a293f79aab4933fb83ac0caeeb0"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\validate-image.sh",
+      "bytes": 652,
+      "sha256": "ea30cba4771f381a71495819fad7115afd8c549bd431b3c80707e2d73e299bf7"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\validate-runner-dotnet.sh",
+      "bytes": 3794,
+      "sha256": "1fb3fecadcb06f7c46429e4380eec2102c8eee87ed0d9ee37ef5c1854bdd672c"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\validate-runner-listener.sh",
+      "bytes": 1323,
+      "sha256": "c96542471d35bb8c15e13ec77bd95cc936058c3c4ae9c45567b0ec8f18bed493"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\validate-runner-node24.sh",
+      "bytes": 2532,
+      "sha256": "ead5b6772ac6415cf9b1eb34783666b4ee8bcb1502eb32f21ad8edd5efb1ab37"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\validate-runner-tools.sh",
+      "bytes": 3830,
+      "sha256": "8035662482244c3bcdb6c2caf95f63c947d5eafb2aac66c2d812ede93724b512"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\validate-ubuntu-os.sh",
+      "bytes": 3306,
+      "sha256": "245d656c0a7436c4dff903b42ee9de3b26224b081dd10f93a98f0a144b7a007b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\scripts\\linux\\verify-runner-runtime-assets.sh",
+      "bytes": 3150,
+      "sha256": "055f2f321744b72dff21a1fa6d085799ed0b47c958d743c9d46843990dc7db65"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\tests\\http-cache-compatibility.cjs",
+      "bytes": 3450,
+      "sha256": "1991e50ba6def08cc5d6c4eb2f93208318ab0357cc603ac795046546b5903119"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\tests\\runner-cryptography-probe.cs",
+      "bytes": 2379,
+      "sha256": "5f568eb3b6229f475650edab65fdde55750c156f615abcc26fb5f52cbfbbfe55"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\tests\\runner-cryptography-probe.csproj",
+      "bytes": 1041,
+      "sha256": "92b3329ccae051de42f0c7c92ccdca855100e983adf9650e63f6ffe024ee40ff"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\tests\\test-acr-dual-tags.ps1",
+      "bytes": 32723,
+      "sha256": "e45a3073c2dfc580e4188aa8892280d997722203dfac8b4e70f131775204228a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\tests\\test-docker-client-profile.ps1",
+      "bytes": 3807,
+      "sha256": "0a21d2dde5d4a4ef0106b334b3c0a138abfcbcdee7599c24c624993a85cb0374"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\tests\\test-dockerhub-publication.ps1",
+      "bytes": 8891,
+      "sha256": "211bb79f6f2fc00509ef6ec84bd28809324ff9af7c2733ddb891bdaf53d64bf2"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\tests\\test-factory-storage.ps1",
+      "bytes": 11244,
+      "sha256": "68d9e1cdf56057b34da8ae58daa7fac0f6ca1c9a8c0a45c9982648e310a43681"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\tests\\test-runner-cryptography.ps1",
+      "bytes": 1585,
+      "sha256": "84b1340a3062d123b6f08d622abbd1717b233251d93b89e33c375b8206aa82f0"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\tests\\test-runner-dotnet-profile.ps1",
+      "bytes": 2668,
+      "sha256": "1d64ff48b3c1ff01ff96a15268865844027f7ef9e90ccfb9b768e22f83f333f0"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\tests\\test-runner-node24-step-exit.ps1",
+      "bytes": 3572,
+      "sha256": "81c3b7401648738e367fe840c968596599b059cf85713f1e8955904633887a74"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\tests\\test-runner-node24.ps1",
+      "bytes": 4266,
+      "sha256": "4e815257cf2d85ab909da5f0dc80754a1c487439a996916c675b586691e03773"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\tests\\test-runner-tools-profile.ps1",
+      "bytes": 3597,
+      "sha256": "cd683303579fd6cd940a9d84b5b93631fd3ba322ad1cca21162d8eb6610aa34e"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\tests\\test-security-report.ps1",
+      "bytes": 10122,
+      "sha256": "e53d17a06112d6688eaa8c38a16c4b0f7365b23cf8de2d0d0742761cd7baf76b"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\tests\\test-supported-profiles.ps1",
+      "bytes": 1597,
+      "sha256": "00d424cd2330883b65b077e6ff41972fa9f95efb0d105b18fc89d06da6b1c450"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\tests\\test-ubuntu24-profile.ps1",
+      "bytes": 4183,
+      "sha256": "1f8b410795b7e440cde1203276be70c19b19bee8c199c99296b70ed10b158112"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\tests\\test-ubuntu26-profile.ps1",
+      "bytes": 4185,
+      "sha256": "9e672bc0a93a9b486cacab7d26b48e7bf556fc9bd8d723937ad38f7a5ce994da"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\.dockerignore",
+      "bytes": 200,
+      "sha256": "70b49997de6b1272d1ceba764e2fad9fee9b1174fbf59f63bc2d0c0edfded72a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\.gitattributes",
+      "bytes": 241,
+      "sha256": "4ed5bf8035c21d870aade63892ed55c0fc2b35fa57f4491b9e8d89af09505500"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\.gitignore",
+      "bytes": 189,
+      "sha256": "e66a2229abd9b1b491ac86b2e22c669555e700e7e59c123d149a50a3ba11997a"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\knackforge docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\arc-honeywell-factory\\README.md",
+      "bytes": 20169,
+      "sha256": "4ae25e2d581ecdb4f49a440dfae7fd1d7e0d09ded6fbae478e96b3d643d73bf7"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\.codex\\config.toml",
+      "bytes": 3588,
+      "sha256": "e3ae28eac203c4aadd7fc4b3378ee409e749c6177730cf37c81e5f907b48a357"
+    },
+    {
+      "path": "C:\\Users\\CharanSaiM\\OneDrive - KnackForge Soft Solutions Pvt Ltd\\Documents\\KnackForge Docs\\SOW2\\Project-3- Elastic Runner\\arc-runner-workspace\\AGENTS.md",
+      "bytes": 11374,
+      "sha256": "acd1bb8313c526593723d2122ca7fd375b5706786e0063d29c28978af79ff977"
+    }
+  ],
+  "phase0Sha256": "3ac7ee5882512a4fb748d3a8b150788fc31c460eef3aa2056714a844e00e1603",
+  "excludes": [
+    "pilot .git internals",
+    "pilot .out temporary build tree; no operations target it"
+  ]
+}

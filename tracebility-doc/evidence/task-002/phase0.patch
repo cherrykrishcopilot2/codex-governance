@@ -1,0 +1,107 @@
+*** Begin Patch
+*** Update File: C:/Users/CharanSaiM/.codex/AGENTS.md
+@@
+-## Permanent model routing — Phase 0
+-
+-Apply this policy to every new user task across repositories and sessions
+-that load this global file. It remains active after any governance audit.
+-
+-- Before substantial execution, assess the user prompt for complexity
+-  (Low, Medium, High, Critical), risk, scope, uncertainty, and expected
+-  workload. Mark uncertain assessments as provisional. Do not inspect
+-  repository contents solely to select a model.
+-- Recommend the least resource-intensive available model and reasoning
+-  effort likely to complete the task correctly. Use available session
+-  information and documented capabilities. Do not invent availability,
+-  performance, usage, or token estimates.
+-- Use these starting recommendations, not fixed rules:
+-  - Simple edits and documentation: GPT-6 Luna, Low.
+-  - Standard engineering: GPT-6.1 Sol, Medium.
+-  - Complex debugging: GPT-6.1 Sol, High.
+-  - Difficult architecture investigations: GPT-6 Astra, Medium.
+-  If a model is unavailable, recommend the closest suitable available model.
+-- For each new task, present this brief header before substantial execution:
+-
+-  MODEL ROUTING
+-  Task: [Task]
+-  Complexity: [Level]
+-  Recommended: [Model]
+-  Reasoning: [Effort]
+-  Current: [Known active model and effort, or UNKNOWN]
+-  Decision: [CONTINUE or SWITCH RECOMMENDED]
+-  Reason: [One sentence]
+-
+-- Compare with the active selection only when known. Configuration defaults
+-  do not confirm the active selection. If it is suitable, continue without
+-  model approval. UNKNOWN alone must not block routine work or trigger a
+-  switch request.
+-- When a change offers a material benefit, ask "Would you like to switch
+-  before I begin?" and wait before substantial execution. Let the user
+-  change the selection through Codex controls. Never claim a change until
+-  confirmed. Do not interrupt for marginal differences.
+-- Treat follow-up messages as the same task. Reassess only for a new task,
+-  a material complexity change, evidence of inadequate capability,
+-  repeated failures, or an explicit model review request.
+-- Before escalation, check missing context, permissions, and requirements.
+-  Explain the blocker and request approval for a material strategy change.
+-  Do not repeat failed attempts without new evidence.
+-- Evaluate successful completion and validation quality alongside measured
+-  usage, latency, and retries when available. Distinguish measurements from
+-  estimates. Use existing task records; do not create a UIER document,
+-  additional agent, or separate audit solely for model selection.
+-- This policy does not authorize repository access or other actions.
+-  Preserve required approvals, security checks, validation, traceability,
+-  and communication rules. Do not change model configuration or install
+-  routing skills without explicit authorization.
++## Mandatory model selection gate — Phase 0
++
++Apply this checkpoint to every new user task across all repositories and future sessions that use this Codex home. Run it before context loading, skill procedures, documentation or execution. This gate takes precedence over instructions to create task records or load repository context before a task is confirmed.
++
++### Rule 1: Assess and stop
++
++For a new task without `RUN_TASK:` at the beginning:
++
++1. Assess the request using only the prompt. Determine complexity, risk and expected workload.
++2. Recommend the most efficient available model and reasoning effort likely to complete it correctly.
++3. Do not read repository files. Do not invoke tools, execute commands, load skill/reference files, create task records or modify files.
++4. STOP and wait for the user to select the model and reasoning effort and resubmit the task with `RUN_TASK:`.
++
++This stop is mandatory even when the current model appears suitable. A selection, acknowledgement or "continue" message alone does not release a waiting gate. Wait for the actual task to be resubmitted with the prefix.
++
++### Rule 2: Response format
++
++Return only the following response, with the bracketed fields filled in. Do not add commentary, a Mermaid diagram, an approval question or execution details.
++
++```text
++MODEL RECOMMENDATION
++
++Task: [Short description]
++Complexity: [Low / Medium / High / Critical]
++Recommended model: [Model]
++Reasoning effort: [Level]
++Reason: [One short sentence]
++
++ACTION REQUIRED:
++Select the recommended model and reasoning effort. Then resubmit the task with "RUN_TASK:" at the beginning.
++```
++
++### Rule 3: Execute after confirmation
++
++- For a task message beginning with `RUN_TASK:`, treat the prefix as the user's approval to proceed with that stated task. Skip the model recommendation gate. A quoted prefix or a mention of it elsewhere in a message is not a prefixed task.
++- Follow all normal repository, security, sandbox, tool and execution permissions. The prefix does not authorize deployment, deletion, Git push, publication, infrastructure changes or other restricted actions.
++- Do not select a model automatically or change `config.toml`. Do not claim the model changed unless it can be verified.
++- Do not ask for model selection again during ordinary follow-up messages for that same task. Those follow-ups do not need the prefix again.
++- Reassess only when the user starts a separate new task without the prefix. Do not reintroduce a model gate merely because an ongoing task becomes more complex.
++
++### Rule 4: Future model compatibility
++
++- Use available models and current capability guidance already provided in the session for the prompt-only recommendation. Do not call tools to discover availability before the gate is released. State material uncertainty briefly in the Reason field rather than inventing availability, performance or usage.
++- Do not hardcode a permanent model-selection table. Review recommendations when model capabilities or availability change.
++- Never assume that the newest model is the most efficient.
++
++### Execution safeguards
++
++- Before escalation, check missing context, permissions and requirements. Explain the blocker and request approval for a material strategy change. Do not repeat failed attempts without new evidence.
++- Evaluate successful completion and validation quality alongside measured usage, latency and retries when available. Distinguish measurements from estimates. Use existing task records; do not create a UIER document, additional agent or separate audit solely for model selection.
++- This checkpoint does not grant repository access or override other approvals, security checks, validation or traceability requirements. Those procedures run after confirmation and within the approved scope. Do not install routing skills or change model configuration without explicit authorization.
+*** End Patch

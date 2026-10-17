@@ -1,0 +1,56 @@
+{
+  "recordedUtc": "2026-10-17T08:14:55.6162277Z",
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "All sections before Phase 0 unchanged",
+      "passed": true
+    },
+    {
+      "name": "Current config.toml unchanged",
+      "passed": true
+    },
+    {
+      "name": "Exact rollback copy preserved",
+      "passed": true
+    },
+    {
+      "name": "One Phase 0 section",
+      "passed": true
+    },
+    {
+      "name": "Old conditional routing and model table removed",
+      "passed": true
+    },
+    {
+      "name": "Mandatory prompt-only stop and tool ban present",
+      "passed": true
+    },
+    {
+      "name": "RUN_TASK gate and ordinary follow-up handling present",
+      "passed": true
+    },
+    {
+      "name": "Model choice is not changed automatically",
+      "passed": true
+    },
+    {
+      "name": "Availability guidance avoids a permanent selection table",
+      "passed": true
+    },
+    {
+      "name": "No global override replaces this file",
+      "passed": true
+    },
+    {
+      "name": "Required recommendation response template preserved",
+      "passed": true
+    }
+  ],
+  "globalSha256": "11c91a69c695e7c182dc8a2814c77f185b76220883ad7ccd1c86181ec5afb328",
+  "configSha256": "1786f09997b5a0aa7a3e368f3fd0e3c7aae886917243978a38628f09a6ad0dfe",
+  "limits": [
+    "Static file verification only; no separate fresh session or model selection performed",
+    "The current configuration-update request is explicitly exempt from the new preflight"
+  ]
+}

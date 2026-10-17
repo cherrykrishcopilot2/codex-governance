@@ -1,0 +1,15 @@
+.codex-remote-attachments/
+.codex/
+config.toml
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.cer
+*.log
+*.tmp
+Thumbs.db
+.DS_Store

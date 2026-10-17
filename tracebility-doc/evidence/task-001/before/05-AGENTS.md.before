@@ -1,0 +1,27 @@
+# Repository artifact location
+
+User instruction reaffirmed on 15 October 2026:
+
+- Store all work artifacts for this repository inside this repository. This includes meeting records, Markdown documents, diagrams, reports, evidence and temporary authoring files.
+- Use `docs/charan-doc/meetings/meeting<N>-<record-date>/` for meeting packs and `docs/charan-doc/meetings/README.md` for their index. Distinguish a record date from an unconfirmed meeting date.
+- Keep numbered task audit records under `docs/charan-doc/tasks/`, with their index at `docs/charan-doc/tasks/tasks.md`.
+- Keep client preparation, demo guides, workflow/SHA diagrams and client security matrices under `docs/charan-doc/client-demo/`.
+- Use `docs/charan-doc/README.md` as the document entry point. Keep raw evidence under `docs/charan-doc/evidence/` and the collection-level implementation plan under `docs/charan-doc/`. Use `.out/` for ignored temporary authoring files.
+- Do not place artifacts at the parent workspace level. Cross-repository subject matter is not an exception. Link to relevant sibling sources when needed.
+- Preserve existing user changes. Creating or moving files does not authorize a commit, push, message, publication or deployment.
+
+Follow the inherited project instructions and the user's ASD-STE100 writing preference. Updated user instruction, 16 October 2026: use plain words for replies and new explanations here. Do not add Mermaid diagrams unless the user asks for one. This supersedes the earlier automatic-chart preference in this project. Preserve existing diagrams unless the user requests their removal.
+
+## Meeting tracking and Pavitra communication
+
+User instruction adopted on 15 October 2026:
+
+- For each substantive meeting folder, maintain one `MASTER-ACTION-TRACKER.md` and separate child records under `actions/`. Use the supplied Pavitra tracker as the structural reference.
+- Each master item must include its stable ID, suggested/confirmed priority, deliverable, client expectation, current state, research/decision needs, acceptance/evidence criteria, source timestamp and child link. Maintain owner, reviewer, due date, status, next action and last update without inventing assignments or commitments.
+- Children hold detailed research, changes, tests, evidence, decisions and dated progress. Update the same child and synchronize its master row after meaningful follow-up. Preserve original observations and append corrections. File creation alone does not complete a workstream.
+- Use `docs/charan-doc/meetings/_templates/` for new masters, child records and client review briefs. Preserve existing action IDs. Link older action registers through a crosswalk instead of maintaining competing status lists.
+- For communications and reviews with Pavitra, use **PSER: Problem → Solution Options → Evidence → Recommendation**. First state the problem and desired outcome. Compare realistic options and trade-offs in cost, scale, security and operations. Then show measured evidence and its limits. Finish with a justified recommendation and the decision, owner and acceptance criteria needed next.
+- Present design choices and evidence before configuration details. Put implementation excerpts in a later section or appendix. Use a numbered flow of Problem → Options → Compare → Evidence → Recommendation → Next where useful.
+- Keep client-facing PSER separate from internal UIER task audit sections. Keep ASD-STE100 writing principles for both. Use words and numbered lists by default; diagrams require a current user request.
+- Distinguish reported POC claims, prototype, proposed, configured, retained Local evidence and actual destination verification. Obtain explicit confirmation before presenting a proposed action as assigned or approved.
+- This tracking/communication preference does not authorize technical implementation, testing, infrastructure queries, credential access, client messages, commits or publication.

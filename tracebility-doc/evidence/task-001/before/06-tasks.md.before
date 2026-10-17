@@ -1,0 +1,58 @@
+# Factory branch task index
+
+Branch: release/honeywell-factory. Worktree: arc-honeywell-factory.
+Updated: 2026-10-16, Asia/Calcutta.
+All documentation related to elasticrunnerproject-project3 belongs in release/honeywell-factory under docs/charan-doc. Task records and this index are in tasks/; client/demo documents are in client-demo/; meeting records and templates are in meetings/. Record the implementation checkout separately. This overrides the generic tracebility-doc default. Verify the destination branch before writing and identify actual source revisions separately. Pending local changes do not prove Honeywell synchronization.
+
+Demo and learning entry point: [Comprehensive ARC factory guide](../client-demo/CLIENT-DEMO-PREPARATION.md), prepared for Thursday, 15 October 2026.
+
+| ID | Topic | Status | Last updated | Record |
+| --- | --- | --- | --- | --- |
+| 004 | Cumulative factory flow/history and current branch state | Current publication: runner with both tags; destination validation pending | 2026-10-13 | [Task004](TASK-004-IMAGE-BUILD-TO-ARC-FLOW.md) |
+| 073 | Java JDK/runtime and Kustomize | User reports ten source files copied; Local scans FAIL; corporate execution pending | 2026-10-12 | [Task073](TASK-073-ADD-JAVA-JDK-AND-KUSTOMIZE-TO-RUNNER.md) |
+| 074 | Private GitHub factory inspection | Build/probes passed; run failed on artifact quota; scans skipped | 2026-10-12 | [Task074](TASK-074-RUN-PRIVATE-GITHUB-FACTORY-INSPECTION.md) |
+| 075 | Standardize script and workflow names | Pre-CLI checkpoint committed27d5484; destination pending | 2026-10-12 | [Task075](TASK-075-STANDARDIZE-BUILD-AND-SCANNER-FILENAMES.md) |
+| 076 | Check vendor patches for runner Go components | Investigation complete; CLI candidate available; Compose/Kustomize fixes pending | 2026-10-12 | [Task076](TASK-076-CHECK-VENDOR-PATCHES-FOR-RUNNER-GO-COMPONENTS.md) |
+| 077 | Set the project documentation location | Rule recorded; designated branch/path verified | 2026-10-12 | [Task077](TASK-077-SET-PROJECT-DOCUMENTATION-LOCATION.md) |
+| 078 | Review Honeywell Ubuntu26 security gates | Supplied run FAIL; Pebble and runner tools block release | 2026-10-12 | [Task078](TASK-078-REVIEW-HONEYWELL-UBUNTU26-SECURITY-GATE-FAILURES.md) |
+| 079 | Update Docker CLI to patched Go build | Committed2450812; CLI verified; other blockers remain | 2026-10-12 | [Task079](TASK-079-UPDATE-DOCKER-CLI-TO-PATCHED-GO-BUILD.md) |
+| 080 | Review Compose removal from default runner | Recommend removal if unused; consumer confirmation pending; no source change | 2026-10-12 | [Task080](TASK-080-REVIEW-COMPOSE-REMOVAL-FROM-DEFAULT-RUNNER.md) |
+| 081 | Remove Compose from default runner | Separate local removal checkpoint; runtime/scan verified; other blockers remain | 2026-10-12 | [Task081](TASK-081-REMOVE-COMPOSE-FROM-DEFAULT-RUNNER.md) |
+| 082 | Rebuild Kustomize with patched Go | Committed6e552a3; Ubuntu26 runtime PASS; zero Kustomize findings; Pebble blocker remains | 2026-10-12 | [Task082](TASK-082-REBUILD-KUSTOMIZE-WITH-PATCHED-GO.md) |
+| 083 | Remove Pebble from hardened images | Committed d62dbff; Ubuntu26 runtime and four Local gates PASS; destination pending | 2026-10-12 | [Task083](TASK-083-REMOVE-PEBBLE-FROM-HARDENED-IMAGES.md) |
+| 084 | Diagnose Docker CLI validator copy error | Destination screenshots confirm installer body in validator; correct file delivered; replacement/rerun pending | 2026-10-12 | [Task084](TASK-084-DIAGNOSE-DOCKER-CLI-VALIDATOR-COPY-ERROR.md) |
+| 085 | Diagnose ACR protection readback | New Ubuntu24 run: earlier locks VERIFIED; final tag check FAIL; purpose explained; cause pending | 2026-10-13 | [Task085](TASK-085-DIAGNOSE-ACR-PROTECTION-READBACK.md) |
+| 086 | Display final ACR checks in console | Committed f823fd2; six-reference table; 144 offline assertions PASS; destination pending | 2026-10-13 | [Task086](TASK-086-DISPLAY-FINAL-ACR-CHECKS-IN-CONSOLE.md) |
+| 087 | Diagnose Grype runner scan storage failure | Runner Grype ERROR; root disk 93% used, 2.1 GB free; inodes 9%; usage/remediation pending | 2026-10-13 | [Task087](TASK-087-DIAGNOSE-GRYPE-RUNNER-SCAN-STORAGE-FAILURE.md) |
+| 088 | Reclaim factory storage after evidence upload | Cleanup e0e8fcc; README 00ccab1; 74 storage checks PASS; destination storage result pending | 2026-10-13 | [Task088](TASK-088-RECLAIM-FACTORY-STORAGE-AFTER-EVIDENCE-UPLOAD.md) |
+| 089 | Fix ordered ACR receipt console check | Committed 1e5af9c; exception reproduced/fixed; 260 offline assertions PASS; later policy in Task090 | 2026-10-13 | [Task089](TASK-089-FIX-ORDERED-ACR-RECEIPT-CONSOLE-CHECK.md) |
+| 090 | Verify ACR publication by registry identity | Committed 184bf06; identity verification; 285 assertions PASS; supplied destination tag collision in Task091 | 2026-10-13 | [Task090](TASK-090-VERIFY-ACR-PUBLICATION-BY-REGISTRY-IDENTITY.md) |
+| 091 | Update release version after ACR tag collision | Committed ef1f390; manual1.1.1 candidate; 287 assertions PASS; superseded by automatic versioning in Task092 | 2026-10-13 | [Task091](TASK-091-UPDATE-RELEASE-VERSION-AFTER-ACR-TAG-COLLISION.md) |
+| 092 | Generate publication versions from run and attempt | Automatic identity and full-retry notes implemented; 344 offline assertions PASS; destination pending | 2026-10-13 | [Task092](TASK-092-GENERATE-PUBLICATION-VERSIONS-FROM-RUN-AND-ATTEMPT.md) |
+| 093 | Explain image propagation to ARC ephemeral pods | Explanation and Mermaid flow complete; promotion and live rollout not performed | 2026-10-13 | [Task093](TASK-093-EXPLAIN-IMAGE-PROPAGATION-TO-ARC-EPHEMERAL-PODS.md) |
+| 094 | Publish runner with build and release tags | Historical checkpoint5f91047;468 assertions PASS; tagging superseded by Task096 | 2026-10-13 | [Task094](TASK-094-PUBLISH-RUNNER-WITH-BUILD-AND-RELEASE-TAGS.md) |
+| 095 | Review tags for three Ubuntu runner families | Historical recommendation; superseded by owner latest/build decision in Task096 | 2026-10-13 | [Task095](TASK-095-REVIEW-TAGS-FOR-THREE-UBUNTU-RUNNER-FAMILIES.md) |
+| 096 | Publish family latest and dated runner build tags | Implemented;718 offline assertions PASS; destination publication/adoption pending | 2026-10-13 | [Task096](TASK-096-PUBLISH-FAMILY-LATEST-AND-DATED-RUNNER-BUILD-TAGS.md) |
+| 097 | Draft ARC runner progress update | Six areas with two points each; draft complete; not posted | 2026-10-13 | [Task097](TASK-097-DRAFT-ARC-RUNNER-PROGRESS-UPDATE.md) |
+| 098 | Research project driven runner tool installation | Research complete; recommend manifests plus approved tool catalog/toolsets; implementation not started | 2026-10-13 | [Task098](TASK-098-RESEARCH-PROJECT-DRIVEN-RUNNER-TOOL-INSTALLATION.md) |
+| 099 | Fix JSON handoff timestamp for ACR tags | Exact failure reproduced/fixed;749 offline assertions PASS; destination pending | 2026-10-13 | [Task099](TASK-099-FIX-JSON-HANDOFF-TIMESTAMP-FOR-ACR-TAGS.md) |
+| 100 | Create comprehensive ARC factory demo guide | Guide complete; 36 scripts and 12 tests covered; six numbered flows; documentation reviewed | 2026-10-13 | [Task100](TASK-100-CREATE-COMPREHENSIVE-ARC-FACTORY-DEMO-GUIDE.md) |
+| 101 | Save global ASD-STE100 and numbered Mermaid preference | Global instructions and skill installed; file hashes match; rules visible in this chat | 2026-10-13 | [Task101](TASK-101-SAVE-GLOBAL-ASD-STE100-AND-NUMBERED-MERMAID-PREFERENCE.md) |
+| 102 | Explain IMAGE_VERSION execution identity | Active handoff/approval/receipt metadata; redundant with explicit run/attempt; explanation only | 2026-10-13 | [Task102](TASK-102-EXPLAIN-IMAGE-VERSION-EXECUTION-IDENTITY.md) |
+| 103 | Commit and push client demo documentation | Research143257f and demo/task records c6ab6b9 pushed to configured origin; source unchanged | 2026-10-13 | [Task103](TASK-103-COMMIT-AND-PUSH-CLIENT-DEMO-DOCUMENTATION.md) |
+| 104 | Draft daily plan for tagging and vulnerability fixes | 15October plan drafted: Honeywell repair implementation/validation and client demo preparation; no posting or destination execution | 2026-10-15 | [Task104](TASK-104-DRAFT-DAILY-PLAN-FOR-TAGGING-AND-VULNERABILITY-FIXES.md) |
+| 105 | Diagnose Ubuntu24 runner .NET security failure | Corporate diagnosis preserved; scanner difference unproven; Local repair passed in Task106 | 2026-10-14 | [Task105](TASK-105-DIAGNOSE-UBUNTU24-RUNNER-DOTNET-SECURITY-FAILURE.md) |
+| 106 | Rebuild runner with patched .NET and cryptography | Local Ubuntu24 repair PASS; source6199f4f committed; vendor rejected in Task108; destination pending | 2026-10-14 | [Task106](TASK-106-REBUILD-RUNNER-WITH-PATCHED-DOTNET-AND-CRYPTOGRAPHY.md) |
+| 107 | Report measured runner image size | Latest local Ubuntu24 runner1.53GB; earlier Ubuntu26 runner1.59GB; registry size unverified | 2026-10-14 | [Task107](TASK-107-REPORT-MEASURED-RUNNER-IMAGE-SIZE.md) |
+| 108 | Validate official runner 2.338.0 security replacement | Rechecked15October: latest archive unchanged; main has crypto10.0.13; no complete patched release found; Task106 retained | 2026-10-15 | [Task108](TASK-108-VALIDATE-OFFICIAL-RUNNER-2338-SECURITY-REPLACEMENT.md) |
+| 109 | Create clear-English client demo guide | Complete clear-English edition; 20 sections, 6 flows, 83 Dockerfile instructions, all39 scripts/16 test files; document review PASS | 2026-10-14 | [Task109](TASK-109-CREATE-CLEAR-ENGLISH-CLIENT-DEMO-GUIDE.md) |
+| 110 | Commit validated repair and vendor comparison | Repair source6199f4f committed locally; documentation included in this commit; no push | 2026-10-14 | [Task110](TASK-110-COMMIT-VALIDATED-REPAIR-AND-VENDOR-COMPARISON.md) |
+| 111 | Prepare client answers on tools and image families | Answers prepared: approved pre-installed tools, pending Cosign/NFS scope, one workflow and three Ubuntu versions; no implementation | 2026-10-15 | [Task111](TASK-111-PREPARE-CLIENT-ANSWERS-ON-TOOLS-AND-IMAGE-FAMILIES.md) |
+| 112 | Create workflow and SHA traceability flowcharts | Chart-only guide complete:27 diagrams,6 jobs,52 steps,39 script names/scope notes; static coverage review PASS | 2026-10-15 | [Task112](TASK-112-CREATE-WORKFLOW-AND-SHA-TRACEABILITY-FLOWCHARTS.md) |
+| 113 | Prepare security hardening and ACR control matrix | Complete:18 tables,140 indexed rows,2 flows; source/evidence/link review PASS; fresh Honeywell acceptance pending | 2026-10-15 | [Task113](TASK-113-PREPARE-SECURITY-HARDENING-AND-ACR-CONTROL-MATRIX.md) |
+| 114 | Document client architecture review meeting | Complete:repo-local meeting pack and client factory summary; review PASS;22 proposed actions,3 options,17 planned tests; no sending | 2026-10-15 | [Task114](TASK-114-DOCUMENT-CLIENT-ARCHITECTURE-REVIEW-MEETING.md) |
+| 115 | Adopt meeting master trackers and PSER reviews | Complete:canonical master,12 Open child workstreams,22-action crosswalk,templates and persistent PSER rules; document review PASS | 2026-10-15 | [Task115](TASK-115-ADOPT-MEETING-MASTER-TRACKERS-AND-PSER-REVIEWS.md) |
+| 116 | Organize tasks, client demo and meetings | Complete:84 files relocated,829 local links resolve,254 existing evidence files unchanged; plain-word preference recorded | 2026-10-16 | [Task116](TASK-116-ORGANIZE-TASKS-CLIENT-DEMO-AND-MEETINGS.md) |
+| 117 | Consolidate client architecture decisions | Complete:five PDF-researched topics,12-page report,one tracker,two pages per topic;52 document checks PASS;original PDFs not copied | 2026-10-16 | [Task117](TASK-117-CONSOLIDATE-CLIENT-ARCHITECTURE-DECISIONS.md) |
+
+[Implementation plan](../implementation-plan.md)

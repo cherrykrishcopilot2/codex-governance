@@ -1,0 +1,279 @@
+# Factory branch implementation plan
+
+Updated: 2026-10-12, Asia/Calcutta.
+Branch: release/honeywell-factory. Worktree: arc-honeywell-factory.
+Committed baseline: 36a6f55. Current candidate: [Task073](tasks/TASK-073-ADD-JAVA-JDK-AND-KUSTOMIZE-TO-RUNNER.md).
+Read the [build flow](tasks/TASK-004-IMAGE-BUILD-TO-ARC-FLOW.md) and [task index](tasks/tasks.md).
+
+## Recorded progress
+
+- [x] Identify the Ubuntu20 removal commit and selected mirror worktree.
+- [x] Add checksum-pinned Java21 JDK/runtime and Kustomize to the runner-only layer.
+- [x] Validate catalog boundaries and Ubuntu22 UID1001 tool execution.
+- [x] Run fresh Local scans and retain failing results without weakening gates.
+- [x] Include the observed cold Java DB timeout fix in the ten-file candidate-v2 copy bundle.
+- [x] Record the user's report that all ten candidate source files were copied into Honeywell on 2026-10-12; destination commit/checksums remain unverified.
+- [x] Record [Task078](tasks/TASK-078-REVIEW-HONEYWELL-UBUNTU26-SECURITY-GATE-FAILURES.md): supplied Honeywell Ubuntu26 build success; all four scanner gates FAIL and ACR BLOCKED. Pebble is an additional OS/runner blocker; private quota state remains separate.
+- [x] Configure [Task079](tasks/TASK-079-UPDATE-DOCKER-CLI-TO-PATCHED-GO-BUILD.md) CLI29.9.0 for Ubuntu22/24/26; verify all three DEBs and Go1.26.9. Ubuntu26 build/runtime passed; both fresh Local engines show zero Docker CLI records and failing whole-runner gates on the other components. Destination evidence and Ubuntu22/24 runtime remain pending.
+- [ ] Establish a passing release gate and verified ARC rollout.
+
+## Remaining dependency order
+
+1. Identify Pebble provenance and runtime requirements for Ubuntu26, then review a patched vendor/base replacement or justified removal. Review official patched replacements for Docker, Compose and Kustomize. A separately maintained source rebuild requires a deliberate selection; scanner output does not authorize it automatically.
+2. Rebuild after reviewed source changes. Preserve exact input pins and run nonroot probes plus fresh whole-image security gates.
+3. Verify Ubuntu24/26 runtime if those profiles will be used. An Ubuntu22 pass does not establish another profile's runtime result.
+4. Transfer the complete reviewed source changes. Record the user's destination confirmation and any destination commit evidence in the same branch's task record.
+5. Select a new reviewed IMAGE_VERSION when the existing release names already identify different content. Dispatch publish=false first and retain the corporate run evidence.
+6. Request publication only after the required gates pass. Verify the registry receipt, then update the separate ARC deployment source to the approved runner digest.
+7. Rerun the affected real jobs and verify java, javac and kustomize in their actual job container.
+
+This plan records pending work. It does not execute any source change, publication or deployment.
+Keep candidate results distinct from the confirmed mirror baseline and actual deployed state.
+
+## Current filename update, 2026-10-12
+
+Workflow display name: Image Factory - Build, Scan and Publish. Run titles use Image Factory plus the selected profile and gated ACR push intent. Workflow path and behavior are unchanged by this display-name update.
+
+[Task075](tasks/TASK-075-STANDARDIZE-BUILD-AND-SCANNER-FILENAMES.md) is an uncommitted update based on401bb7e6b0e1552b7355e83857e954059336ec0e. The workflow builder is scripts/build-images.ps1. The CI Trivy adapter calls scripts/scan-trivy.ps1; scripts/scan-grype.ps1 retains its name. Only filenames/references and comments changed; parameters, pins, gates, tags and output paths remain. Task073 source is committed at4de1073 and user-reported copied; destination revision remains unverified. Apply the Task075 files together and delete the two retired entry points. No fresh scan or publication was performed. The historical cumulative record below remains unchanged.
+
+## Current toolset change, 2026-10-12
+
+CLI repair is locally committed at2450812ce9269767e8692ca940c92ac2a8138a7d. [Task081](tasks/TASK-081-REMOVE-COMPOSE-FROM-DEFAULT-RUNNER.md) removes Compose from the default runner as a separate uncommitted source change. CLI29.9.0/GID123 and strict gates remain. The catalog now rejects retired plugin pins; installer/runtime validation require CLI-only packages and Compose absence. Ubuntu26 build/runtime and four exclusion-rejection probes passed. Fresh Local OS gates FAIL (Trivy3HIGH/0CRITICAL, Grype7HIGH/1CRITICAL), and runner gates FAIL (Trivy6HIGH/0CRITICAL, Grype14HIGH/1CRITICAL). Docker/Compose records are0; Pebble/Kustomize remain blockers. Destination and Ubuntu22/24 runtime evidence remain pending. The frozen Task079 ZIP remains the CLI-only copy artifact.
+
+## Historical cumulative record
+
+Copied in full from the existing arc-honeywell-delivery record on 2026-10-12, at the user's request.
+The dated observations below describe their original revisions and execution results.
+Older Ubuntu20/RHEL support and prior passing scans are history, not the current factory policy or approval for Task073.
+The current branch state and Task073 result are described above.
+Detailed historical task links point to their original sibling worktree. Those links require that local checkout and are not included in a standalone clone of this branch.
+The full copied overview is retained here; detailed task records and evidence remain at their original locations.
+**Final cumulative delivery, Task 068 (2026-10-09):** [Dynamic run titles and final package](../../../arc-honeywell-delivery/docs/charan-doc/TASK-068-ADD-RUN-TITLES-AND-FINAL-HONEYWELL-UPDATE.md) provides one ZIP for Tasks066–068 with complete source blocks for manual copying. Titles identify Ubuntu22/24/26 selection and gated ACR request versus inspect-only. Existing VM variable, one-profile selection, package pins and strict gates remain. Static/offline checks PASS; no new live scan/publication or proven VM readiness. Owner has not applied previous changes; earlier ZIP need not be applied first. Next task069 applies this reviewed update and verifies actual titles/routing/gates.
+
+**Current configured scope, Task 067 (2026-10-09):** [Remove Ubuntu20](../../../arc-honeywell-delivery/docs/charan-doc/TASK-067-REMOVE-UBUNTU20-FACTORY-PROFILE.md) leaves exactly Ubuntu22/24/26 in clean factory catalog, workflow and Linux build/validation paths. Removed inputs reject before construction and in publication/tag functions. Task066's six-job `FACTORY_VM_RUNNER_LABEL`, per-profile ACR eligibility and strict gates remain. Offline/static checks pass; changed-file ZIP and deletion manifest are ready for Honeywell copying. No fresh build/scan/publication; known full-image FAIL remains. This supersedes earlier four-profile support checkpoints. Next task068 verifies remaining profiles on the VM and patched Compose before publication.
+
+**Configured owner-requested update, Task 066 (2026-10-09):** [Factory VM routing and publication profiles](../../../arc-honeywell-delivery/docs/charan-doc/TASK-066-ENABLE-ALL-UBUNTU-PROFILE-PUBLICATION-AND-VM-LABEL.md) configures `FACTORY_VM_RUNNER_LABEL` in all six jobs and selected-profile ACR eligibility for Ubuntu20/22/24/26. Input descriptions and all inline approval/tag checks agree; one profile per run, no batch execution. Local lint/parse and 73 ACR/30 separate Docker Hub synthetic assertions pass. Real runner readiness, Honeywell scans and registry publication are pending. No image/package/scanner changes; current full-image failure remains. Next task067 verifies routing/inspection and patched Compose before publication. Previous Task065 planned successor is superseded by this requested configuration task.
+
+**Candidate review, Task 065 (2026-10-09):** [Patched CLI and Compose options](../../../arc-honeywell-delivery/docs/charan-doc/TASK-065-REVIEW-PATCHED-DOCKER-CLI-AND-COMPOSE-OPTIONS.md) recommends official vendor packages and deferring the complete release update until a verified Compose replacement exists. CLI29.9.0's extracted binary has detected Go1.26.9 and zero findings in a limited Local rootfs scan; this does not approve an image. Latest queried Jammy stable Compose5.6.0 remains the current vulnerable pin. No source/policy/publication changes occur. Source rebuild is a documented contingency requiring team ownership, not an owner-approved choice. Task064 complete Local scan FAIL and supplied Honeywell FAIL remain current. Next task066 verifies Compose, updates reviewed pins and runs full local/Honeywell inspections.
+
+**Local inspection, Task 064 (2026-10-09):** [Local baseline](../../../arc-honeywell-delivery/docs/charan-doc/TASK-064-RUN-LOCAL-UBUNTU22-VULNERABILITY-INSPECTION.md) replaces the planned quota-recovery successor with owner-requested local execution. Fresh clean-factory Ubuntu22 build/runtime checks PASS; native Local scans reproduce four Trivy HIGH records in runner Docker/Compose stdlib1.26.8, with both OS gates and runner Grype PASS. Exact local identities, counts/dates/DB provenance and report hashes are retained; current supplied corporate failure pattern matches, with matching Trivy update/next-update and Grype build/archive-checksum metadata; local download/cache metadata differs and corporate previous-hour cause remains unproven. No workflow/pin/policy changes or publication. Next task: 065 - Review patched Docker CLI and Compose candidates, rebuild and rescan affected profiles.
+
+**Private comparison and authorized cleanup, Tasks 062–063 (2026-10-09):** [Private run](../../../arc-honeywell-delivery/docs/charan-doc/TASK-062-RUN-PRIVATE-GITHUB-UBUNTU22-SCAN-COMPARISON.md) uses matching package pins/Linux scanner rules on existing feature/teamleadrequirement with publish=false; metadata/permission/host differences remain explicit. The first run failed artifact quota. [Task 063](../../../arc-honeywell-delivery/docs/charan-doc/TASK-063-DELETE-PRIVATE-ACTIONS-ARTIFACTS-AND-RETRY-INSPECTION.md) records owner-authorized deletion of all 122 private artifacts, HTTP 204 receipts and zero-remaining readback. Retry 37917134817 at 70dbf09fc74d8a1ff76488573b81828f433e9200 passed build/smoke/export but failed the same quota at transfer; scanners/publication skipped. Post-retry listing still has zero artifacts. Effective quota recovery and native scans remain external dependencies; no diagnostic workflow/source push or image publication occurs. Next task: 064 - Resume private inspection after quota recovery, compare prior evidence and review remediation candidates.
+
+**Task 061 failed release evidence (2026-10-09):** [Ubuntu22 Trivy blockers and workflow review](../../../arc-honeywell-delivery/docs/charan-doc/TASK-061-REVIEW-UBUNTU22-TRIVY-BLOCKED-PUBLICATION.md) documents run 37913612081/attempt 1, tested commit 586e544f5c18ceb63393eb905dc7223e3e7f2cae: OS gates pass; runner Trivy has 4 HIGH records in Docker/Compose compiled with Go1.26.8; Grype passes. Verdict FAIL and ACR publication BLOCKED agree with reviewed source gates. No publication/lock acceptance is established and no pins or policies are changed. Prior scan comparison remains pending; any candidate fix requires reviewed Docker/Compose package bytes and fresh full inspection, not installing a standalone Go compiler. Next task: 062 - Compare prior scan/database evidence and review fixed Docker CLI/Compose build candidates.
+
+**Task 060 decision/evidence (2026-10-09):** [Bootstrap and tag evidence locations](../../../arc-honeywell-delivery/docs/charan-doc/TASK-060-RECORD-FACTORY-POWERSHELL-BOOTSTRAP-AND-TAG-VISIBILITY.md) keeps the current bootstrap during the owner's reported publish=false run. The export screenshot identifies run 37898678499/attempt 1, source commit 586e544f5c18ceb63393eb905dc7223e3e7f2cae and successful image export with version 1.1.0; final scan/verdict results remain unknown. A dedicated Ubuntu target does not prove persistent execution or service-installed pwsh; confirm those before a reviewed install-once/verify-each-job change. Job 2 provides source tags, and Job 6 only supplies registry release/build tag mappings when publication is requested. Actual host migration is not verified. Next task: 061 - Verify Honeywell inspection evidence, runner-service PowerShell and approved dual-tag publication. Task 059's earlier planned validation successor is deferred to Task 061 by this owner-requested documentation task.
+
+**Task 059 configured locally (2026-10-09):** [Dual-tag implementation](../../../arc-honeywell-delivery/docs/charan-doc/TASK-059-IMPLEMENT-ACR-DUAL-TAGS-WITH-FULL-COMMIT-TRACEABILITY.md) sets the owner-selected release 1.1.0 in source, authenticates it through the handoff and publishes planned readable tags alongside unchanged full-commit/run/attempt build tags. Both roles verify before alias creation; exact manifest bytes/digests and tag/manifest protection readbacks gate PASS. New offline fixtures and workflow lint/parsing pass. Copy workflow + exporter + new test (README instructions included); actual Honeywell credential metadata access, native scan/upload/lock enforcement and long-term receipt retention remain external gates. Next task: 060 - Verify Honeywell dual-tag inspection, publication permissions and protected release evidence.
+
+**Agreed next naming implementation, Task 058 (2026-10-09):** [Dual-tag decision](../../../arc-honeywell-delivery/docs/charan-doc/TASK-058-DEFINE-IMAGE-NAMING-AND-DUAL-TAG-STANDARD.md) preserves unique tags with full source commit/run/attempt and introduces planned permanent release tags carrying role, canonical OS profile and reviewed image version, in the existing `arc-runner-base` repository. Implement both tags against the same verified registry manifest for each role, retain full mapping/partial receipts and verify approved ACR protection. Current factory source is unchanged; a release version is not yet assigned. Planned Task 059 is implementation/verification, while VM provisioning and native scan provenance remain pending.
+
+**Planned dedicated factory host, Task 057 (2026-10-09):** [VM sizing decision](../../../arc-honeywell-delivery/docs/charan-doc/TASK-057-RECORD-DEDICATED-FACTORY-VM-SIZING-DECISION.md) records Ubuntu 24.04 LTS x86_64, Medium (4 vCPUs / 16 GiB), one VM/runner, OS disk at least 64 GiB and a separate 256 GiB persistent SSD. Disk sizing is a recommendation and approval/performance are unverified. Confirm provisioning, heavy-write storage paths and repository runner access before a later RUNNER_LABEL switch and fresh inspect-only acceptance. Current ARC routing and factory source/gates remain unchanged; Task 056 native provenance/ACR readiness and the old VM storage investigation retain their prior pending/on-hold status. The owner subsequently requested Task 058's naming decision; VM approval/onboarding remains pending.
+
+**Latest Honeywell status, Task 056 (evidence recorded 2026-10-08):** [Run 37788439430](https://github.com/HON-IA/arc-runner-images-factory/actions/runs/37788439430), tested `a982d7bba70ed8004bd5beab1e14ec04e0b5891c`, ubuntu-22.04, passes Prepare/Build/Trivy/Grype/verdict according to owner screenshots. The displayed GitHub Actions scan verdict is PASS; HIGH/CRITICAL 0 in all four rows. Job-local PowerShell bootstrap and validator mode 0644 are recorded with exact local snapshots in [Task 056](../../../arc-honeywell-delivery/docs/charan-doc/TASK-056-RECORD-SUCCESSFUL-HONEYWELL-EPHEMERAL-INSPECTION.md). Publication was NOT REQUESTED; Job 6 skipped. Built image identities, scanner timestamps and native artifact review remain pending. Task 056 performs no Local scan. Earlier pending/failure paragraphs below record their original checkpoints; the persistent VM storage investigation stays on hold.
+
+## Current implementation
+
+Task 040 narrows active support to Ubuntu 20.04/22.04/26.04. Both RHEL/UBI catalog entries, the dedicated Dockerfile/hardening/validator/test and workflow routing are removed locally. Shared runner, scan/evidence, report/verdict and private publication controls remain. Cleanup push and fresh hosted execution require user approval; the historical UBI section below records previous work only.
+
+The feature branch `feature/teamleadrequirement` starts at `master` commit `5319f6d6961d9a3ca2e9db7582b1e3351ea96209`. It retains the five build/inspection jobs and immutable handoff/native-evidence checks, and adds opt-in Job 6 for private Docker Hub publication in Task 038. Reporting includes verified blocker details, profile/runner/base digest metadata, console/TXT and Markdown/job-summary views, and artifact links.
+
+No self-remediation planner/executor is added. Existing reviewed build inputs implement hardening; scanner output does not select versions or alter those inputs. Platform owns build/scan/evidence/policy. Source owners choose reviewed fixes and rerun externally.
+
+Implementation source commit: 82c1c9d45df63fcf5253de01ded0d63eaa091b0e. Read-only validator review completed with no outstanding findings.
+
+## Verification
+
+Historically, Task 033 opened `rhel-8` using standard UBI 8.10's exact Linux amd64 manifest. Both targets used family-specific RPM/account controls plus shared pinned runner/runtime/npm inputs, and executed the .NET listener offline as UID 1001. Task 040 now removes that route and the gated UBI 9 candidate; Task 033/034 records and evidence remain intact for audit.
+
+Task 033 source commit: `6d97fedb1aa63190b6013eaa2b91e75f5fc84fb0` (pushed under Task 034 authorization); final read-only Task 033 validator review found no outstanding material finding. This is implementation consistency, not release approval.
+
+Local UBI builds and runtime/negative checks are verified. Local scan gates for both OS and runner fail: Trivy has 32 HIGH each, Grype 28 HIGH each, all CRITICAL 0. Task 033 records exact tags/IDs/date and every severity count. Separately, [Task 034](../../../arc-honeywell-delivery/docs/charan-doc/TASK-034-VERIFY-RHEL-8-UBI-GITHUB-CI.md) verifies fresh GitHub Actions run 37290643054 at `ca34d5a12d7f6468af2aea78f75ae762ee6a3e24` on 2026-10-05: preparation/build/runtime/handoff PASS, all four scan gates FAIL (Trivy HIGH 32 per role, Grype HIGH 28 per role, CRITICAL 0), final verdict FAIL with no evidence errors, publication HOLD. Native reports, hosted identities and every severity count are retained separately from local evidence. Registered UBI ARC acceptance remains unverified. Finding a base digest or passing smoke tests is insufficient release approval.
+
+Pure synthetic report/gate tests run in prepare without writing fixture findings to the real job summary. Local saved-evidence replay covers real blockers, absent scanner files, tampered counts and failed build prerequisites. These checks validate reporting and fail-closed behavior; they do not scan a new image.
+
+[Task 030](../../../arc-honeywell-delivery/docs/charan-doc/TASK-030-TEAM-LEAD-REPORT-AND-BLOCK-WORKFLOW.md) records observed results, source commits and limits. [Task 004](tasks/TASK-004-IMAGE-BUILD-TO-ARC-FLOW.md) is the living flow.
+
+## Next steps
+
+1. Completed under user authorization: pushed the reporting feature and ran the unchanged 4.2.0 baseline with `publish=false` (37277590788, 9b8f149). Task 031 verifies native identities/counts/gates, actual artifact links and console/TXT parity. OS gates passed; runner gates and final verdict failed.
+2. Completed Task 032: source commit 6c471f7 manually updates to 4.3.0. Exact-source local npm/cache runtime checks PASS; fresh hosted run 37280022460 at 24c05fb PASS for all five jobs and four image/scanner gates. It retains failing baseline and candidate reports separately. The advisory still names no patched version; scanner PASS is not proven CVE-2026-93748 repair. User authorized both runs/source pushes; no remediation job is added. The isolated checkout preserves the other chat's concurrent Red Hat edits.
+3. After user review, create a PR to `master` when requested. No PR or merge is performed by this task.
+4. Source owners address scanner findings outside the factory and rerun. ACR remains on hold. Task 038 configures private Docker Hub publication of both Ubuntu 22.04 images only after a same-run PASS, with a verified archive/verdict and no post-scan rebuild.
+5. Historical Task 033 UBI implementation and Task 034 inspection are preserved. Their failed gates were never overridden. Task 040 supersedes further UBI work by removing active support; retained audits remain separate from Ubuntu's results.
+6. Task 038: preserve the owner's completed manual publication of exact run 36849314003/source 8f6e905; record its archive/config/registry identities and inspect existing private manifests using fresh CLI authentication. Do not rebuild, republish or dispatch CI during reconciliation. Finish future Job 6, private authenticated metadata lookup and fresh GitHub repository token/variables. Local tests are not hosted publication proof.
+7. Task 039 (owner-requested next scope): implement Ubuntu 26.04 on `feature/teamleadrequirement`, pin the amd64 manifest matching the supplied Launchpad revision, use Resolute's deb822 source format and native ICU78/OpenSSL3 time64 libraries, and execute the real pinned listener/runtime checks. Push reviewed source and run with `profile=ubuntu-26.04`, `publish=true`. All four scan/evidence gates and prerequisite jobs must pass before private Docker Hub receives the exact scanned archive. Scanner failures remain blockers; no source remediation is triggered. Current observations and commit/run identities are in the Task 039 UIER audit.
+8. Task 040: remove active RHEL/UBI support, keep historical audit/evidence, verify unchanged Ubuntu inputs and the narrowed workflow, and request approval before pushing. The removal audit inventories all deletions and checks.
+9. Task 041: respond to the reported Honeywell DinD failure with pinned client/plugins and GID123. Local runtime checks PASS, but fresh Local runner scans FAIL (Trivy HIGH3, Grype HIGH4, both CRITICAL0). Task 042 reviews blockers/tool needs before hosted inspection and gated promotion. No cluster deployment is authorized by this cleanup.
+
+Task 039 verification completed: implementation `f7395b71d7450f7c2f64f385755fc1e315868995`, tested audit/source checkout `3c146a96ffb0a2a1c9af6fc834de0ab1d6a5caa9`. Local build/runtime, 17 Resolute boundaries, 30 publication and 53 report assertions PASS; Local scan has zero HIGH/CRITICAL for both images in both engines. Separate [GitHub Actions run 37343834264](https://github.com/cherrykrishcopilot2/arc-runner-image-poc/actions/runs/37343834264) passed all six jobs and published both inspected Ubuntu 26.04 outputs to private Docker Hub. Independent native-evidence replay and immutable registry readback PASS. Those identities remain in Task 039; its next scope changed to Ubuntu-only cleanup under Task 040. Task 041 scope changed to the reported DinD client failure; registered acceptance remains unverified.
+
+## Task 041 scope change: Docker client for Honeywell DinD
+
+Task 040 was pushed with owner approval at d29417b. The next scope changed when Honeywell's p1 job reportedly accepted the Ubuntu 26.04 runner but failed with `docker: command not found`. Task 041 prepares Docker CLI, Buildx, Compose and numeric socket GID 123 on maintained Ubuntu runner targets. It leaves the OS target and scanner/publication policy unchanged. The owner explicitly excluded extra zip/sudo/scanner tools; existing OS tools remain. Plain offline checks, local daemon access, fresh Local scans, GitHub Actions scans and Honeywell job acceptance are separate evidence levels.
+
+Task 042 will obtain the approved source push, perform fresh hosted inspection and gated publication, then let Honeywell mirror the newly inspected runner into its approved registry and update the complete ARC template. Select `/usr/local/bin/runner-entrypoint.sh`, retain DOCKER_HOST/socket mounts, and explicitly supply supplemental GID 123. No rollout or registry upload is performed merely by documenting this plan.
+Task 041 conclusion: runtime compatibility PASS is separate from both Local scan gate FAIL results. No suppression or source self-remediation is introduced. Review compiled-in Buildx dependency blockers before treating a new image as promotable. Tell Rajesh the approved new image and wrapper command only after fresh workflow PASS, per owner instruction.
+
+## Task 042: owner-approved removal of Buildx
+
+The owner chose to remove Buildx and authorized source push plus Docker Hub publication. Active Ubuntu22/26 runner recipes now retain only pinned Docker CLI/Compose and GID123. Installer/validator reject unintended Buildx; no severity policy or evidence gate is weakened. Docker CLI container operations remain supported; build workflows requiring Buildx need another approved build environment. The factory host still uses its own builder. Task 041 Local failures remain historical evidence. Source/configuration checks and read-only review PASS. Fresh **GitHub Actions scan** run 37466524062 at 2a1840f on 2026-10-06 passes all six jobs; each of the four scanner/image pairs has HIGH0/CRITICAL0. Both Ubuntu26 outputs are published to private Hub from the inspected archive, with registry/config identities verified. Task 042 and its verbatim receipt record full counts/digests and replay. Ubuntu22 remains configuration-only for this task. No new Local scan, Honeywell rollout or colleague message is claimed. Next Task 043 is owner-controlled ARC acceptance using the approved runner digest and wrapper command.
+
+## Task 043: team runbook before ARC acceptance
+
+The owner requested a specific step-by-step document for future team use. [Task043 runbook](../../../arc-honeywell-delivery/docs/charan-doc/TASK-043-GOLDEN-ARC-IMAGE-FACTORY-TEAM-RUNBOOK.md) inventories all active scripts/tests and documents prerequisites, profile review, hardening/client/runtime order, optional Local build/scans, repository credentials, six hosted jobs, artifacts/identity/promotion, the verified Task042 release, troubleshooting and an example owner-controlled ARC rollout/acceptance. This is documentation only; it triggers no new build, scan, push, publication, mirror or deployment. Actual ARC acceptance is now the planned Task044. Historical task results remain unchanged.
+
+## Task044: Ubuntu22 publication blocked by GitHub artifact storage
+
+Owner requested Ubuntu22 publication before the planned ARC acceptance. Hosted run 37581755794 at 2873c03 on 2026-10-07 passed build/runtime/export checks; GitHub rejected archive/build/verdict artifact uploads because storage quota was exceeded. GitHub Actions scans did not run; severity counts are unavailable and release remains BLOCKED. No new Local scan or registry publication occurred. Task044 preserves logs and inventories 13 unexpired binary archives (8.16 GiB). The owner subsequently waived binary backups and authorized deletion of all 13 listed transient archives. Cleanup removed exactly those 13 IDs, preserving the other 122 report/evidence artifacts. Complete attempt 2 passed build/runtime/export but failed again on the same storage quota; neither scanner nor publisher ran. GitHub usage recalculation is still required before the next complete gated retry. No source change or gate bypass is required. Task045 is the owner-controlled ARC acceptance after publication; earlier scope descriptions remain historical.
+
+## Task045: explicit Local scan publication path
+
+The owner asked to build/scan/publish locally rather than wait for GitHub storage. Docker Desktop is running and current credentials verify the same private personal Hub repository. Fresh Ubuntu22 local release local-20261007T071344Z at b72b923 passes both runtime targets, Trivy/Grype for both roles and independent native evidence inspection. Source runtime inputs match hosted2873c03, but these are separate Local scan results. The new operator publisher defaults inspection and requires -Publish, complete local provenance/hashes/native reports, original daemon IDs and authenticated private visibility, with registry config readback/partial receipts. No hosted publisher or severity gate changes; no automatic remediation. All seven isolated negative cases reject unsafe evidence. Prepublication independent review PASS, then both role uploads and registry config readbacks completed successfully. Task045 and its verbatim Local publication receipt retain full immutable digests and independent native counts. The owner subsequently requested Task046 Noble construction and Task047 Local publication; owner-controlled ARC acceptance moves to Task048. Task044 remains a failed hosted record, not retroactively successful.
+
+## Task 046 - Noble profile
+
+Ubuntu24.04 now has a pinned catalog and explicit OS/client recipes for both outputs. Fresh local build/runtime and four **Local scan** gates PASS on 2026-10-07 at source `4df2644b59cf6cee772c3bfa7ef167311d7a8af1`; exact tags/configs, complete counts and read-only review are recorded in [Task046](../../../arc-honeywell-delivery/docs/charan-doc/TASK-046-BUILD-AND-SCAN-UBUNTU-24-04.md). CI profile selection is configured but untested remotely; hosted Noble publication is not enabled. The owner subsequently requested Task047 Local publication; acceptance moves to Task048.
+
+## Task047 - Explicit Local Noble release
+
+The owner-authorized Local publisher now accepts Ubuntu22/24 with the same exact-image/native-report gates. Task046 evidence was preserved and staged into Task047; original scanned daemon images were uploaded without rebuilding. Both private Docker Hub roles and registry config readbacks verified successfully. [Task047](../../../arc-honeywell-delivery/docs/charan-doc/TASK-047-PUBLISH-LOCAL-UBUNTU-24-04-IMAGES.md) and its verbatim receipt record registry digests, original Local scan counts, source/publication commits and completion time. No hosted policy or Honeywell deployment changed.
+
+## Task048 - Authorized source synchronization and empty-folder cleanup
+
+[Task048](../../../arc-honeywell-delivery/docs/charan-doc/TASK-048-PUSH-UBUNTU-PROFILES-AND-REMOVE-EMPTY-WINDOWS-FOLDER.md) records the owner's authorization to push all pending Ubuntu source/audit commits on feature/teamleadrequirement. The exact empty, untracked docker/windows directory was removed; no Windows image files were tracked. Windows-host scanner automation remains required for local Linux-image scans. No build, scan, registry publication or Honeywell resource change occurs in this task. Remote synchronization verified: 18c3fc53e564aaf325cf187c445aded6d3755c19 was pushed to feature/teamleadrequirement and independently matched with git ls-remote; see Task048 for execution evidence. Next task: TASK049 - Document Windows host scanner settings; then TASK050 - Owner-controlled Honeywell migration and ARC acceptance.
+
+## Task 050 - Separate Linux-only Honeywell delivery branch
+
+Local delivery commit `3cf76928f71c25a28d86ea79c3d76b589a9d33c6` on `release/honeywell-factory` lives in sibling worktree `arc-honeywell-factory`. Its 49 tracked files preserve Prepare → Build → parallel Trivy/Grype → report/verdict → opt-in private Docker Hub publication with required tests and exact-image gates. Development docs/receipts, local-only publishers and Windows host scanners are omitted there and remain in this development branch.
+
+**Verified:** local dependency closure, syntax, six Linux fixture suites (155 assertions), Linux scanner installation and read-only review. **Configured, unverified:** fresh delivery image build/runtime, vulnerability scans, hosted workflow and Honeywell acceptance. Removing an unused label changes future config digests; historical scan approval is not reused. ACR remains unimplemented; hosted Ubuntu24 publication stays disabled. [Task 050](../../../arc-honeywell-delivery/docs/charan-doc/TASK-050-CREATE-CLEAN-HONEYWELL-FACTORY-BRANCH.md) records execution and setup boundaries. Next task: 051 - Configure Honeywell execution environment and verify the clean factory workflow.
+
+## Task 051 - Honeywell runner and inline ACR publisher
+
+[Task 051](../../../arc-honeywell-delivery/docs/charan-doc/TASK-051-CONFIGURE-HONEYWELL-RUNNER-AND-ACR-WORKFLOW.md) configures the clean release/honeywell-factory workflow for RUNNER_LABEL, environment arc-nonprod and ACR username/password references supplied by the owner's mirror screenshots. Job 6 imports the same checksum-verified archive, rechecks all four scanner/image gates, pushes OS/runner tags to the configured ACR arc-runner-base repository and verifies immutable manifest/config/layer/runtime/platform identity. The inline implementation requires no new publisher helper. Local static/pure checks and read-only review are verified; Honeywell builds/scans/publication/ARC remain planned. Publication allowlist Ubuntu22/26 and severity/secret/error boundaries remain enforced. Development flow/history and personal Docker Hub publisher remain preserved on feature/teamleadrequirement. No actual Task051 Local scan or GitHub Actions scan has occurred. Next task: 052 - Verify Honeywell inspect-only execution, then approved ACR publication and ARC handoff.
+
+## Task 054 - Job-local PowerShell on ephemeral ARC runners
+
+The owner reports using the hardened ARC image imported into Honeywell ACR. Task 053 records `pwsh: command not found`; the golden runtime has no PowerShell. [Task 054](../../../arc-honeywell-delivery/docs/charan-doc/TASK-054-BOOTSTRAP-POWERSHELL-FOR-EPHEMERAL-FACTORY-JOBS.md) configures the clean factory workflow to bootstrap pinned/checksummed self-contained PowerShell into RUNNER_TEMP before each job's PowerShell steps. Bash is required only for this bootstrap; the image recipe and scanner/publication gates are preserved. Static validation and five offline failure-boundary cases pass. Actual release-download connectivity, runtime dependencies and fresh Honeywell execution remain pending. The old VM storage issue remains on hold. Next task: 055 - Verify Honeywell ephemeral factory bootstrap and inspect-only execution.
+
+## Task 055 - Explicit retained-validator permissions
+
+Owner evidence advances to a nonroot image smoke failure reading validate-image.sh. [Task 055](../../../arc-honeywell-delivery/docs/charan-doc/TASK-055-FIX-VALIDATOR-PERMISSIONS-IN-ARC-BUILDS.md) normalizes five retained validators to root-owned 0644 in the OS/runner recipe, preserving UID 1001, umask/entrypoint policy and all mandatory gates. Local diff/source checks are verified; local Docker engine HTTP 500 prevents a real container test/build. The owner must copy the clean updated Dockerfile and request a fresh ubuntu-22.04 inspect-only run. New filesystem layers require fresh scan evidence before publication. Next task: 056 - Verify Honeywell nonroot smoke checks and fresh inspect-only scans.
+
+## Task 056 - Owner-observed Honeywell inspection PASS
+
+Subsequent owner screenshots show the new ubuntu-22.04 inspection succeeded: Prepare/Build/Trivy/Grype/verdict all green, with the displayed final verdict PASS. [Task 056](../../../arc-honeywell-delivery/docs/charan-doc/TASK-056-RECORD-SUCCESSFUL-HONEYWELL-EPHEMERAL-INSPECTION.md) records **GitHub Actions scan** run 37788439430, full tested commit `a982d7bba70ed8004bd5beab1e14ec04e0b5891c`, all four severity rows, original screenshots and exact local fixes. Publication was NOT REQUESTED and Job 6 skipped. This supersedes the prior pending inspection, while built image identities, exact scanner timestamps, native evidence inspection and actual ACR publication remain unverified. No Local scan is performed. Next task: 057 - Complete Honeywell scan provenance and review ACR publication readiness.
+
+## Task 082 - Kustomize source rebuild, 2026-10-12
+
+[Task082](tasks/TASK-082-REBUILD-KUSTOMIZE-WITH-PATCHED-GO.md) starts from Compose-removal commit d56588df13f44593b2c60f2f3dffe034c152141a. The runner now receives Kustomize 5.8.3 from a separate build stage using checksum-pinned Go1.27.2 and immutable upstream source. The build uses the released module graph with read-only go.mod/go.sum and retains binary provenance. Compiler/source/cache files stay outside the exported runner; Java and Docker CLI29.9.0 remain, and Compose stays excluded. Catalog contracts and Ubuntu26 build/runtime passed. Fresh Local scans show zero Kustomize/CLI/Compose findings; both images still fail on Pebble (Trivy3 HIGH/0 CRITICAL, Grype7 HIGH/1 CRITICAL). Task082 retains full severity rows, identities and UTC times. Source changes are uncommitted. No new GitHub Actions scan, source push, publication or corporate acceptance is claimed. See Task082 for the final observed outcome.
+
+## Task 083 - Pebble removal, 2026-10-12
+
+[Task083](tasks/TASK-083-REMOVE-PEBBLE-FROM-HARDENED-IMAGES.md) starts from the user-created local Kustomize checkpoint6e552a3475a18ede6689e50678700ef059396147. The OS hardening step removes untracked /usr/bin/pebble and /var/lib/pebble; the runner inherits removal. Package-owned files stop the build for dependency review, and retained validation rejects reintroduction. Four exclusion/ownership probes passed. Final Ubuntu26 build/runtime passed. All four final Local scan gates pass with zero HIGH/CRITICAL and zero Trivy secrets; LOW/MEDIUM findings remain. Task083 records exact image IDs, counts and UTC times. Source edits remain uncommitted. Ubuntu22/24 actual runtime/scan and destination execution remain pending. Corporate consumers have not been inspected; future Pebble use requires a patched reviewed tool. No push, new GitHub Actions scan, publication or ARC rollout is claimed.
+
+## Task 085 - ACR protection readback, 2026-10-12
+
+[Task085](tasks/TASK-085-DIAGNOSE-ACR-PROTECTION-READBACK.md) records supplied Ubuntu22 GitHub Actions publication run38260390746 at ff581498315578f40b3cd4865b0b2712087f9add. Both image uploads and version1.1.0 aliases are verified; OS protection remains pending and runner protection did not start. Portal visibility does not establish locks. The destination PATCH format matches Microsoft's documented contract. The source now retries only valid same-digest enabled-flag readbacks with a fixed bound and reports the failing object/flags; permission/schema errors and digest drift remain immediate failures.83 offline assertions pass. No new image scan, destination run, Azure mutation or release approval is claimed. Actual OS tag/manifest attributes are still required to establish the observed cause.
+
+## Task 086 - Final ACR console verification, 2026-10-13
+
+[Task086](tasks/TASK-086-DISPLAY-FINAL-ACR-CHECKS-IN-CONSOLE.md) adds an aligned console/summary table for the OS/runner build tags, release tags and manifests. A shared read-only helper verifies digest and actual boolean attributes during initial protection and final checks. Valid same-digest enabled flags are polled with a fixed bound; digest drift, denied/malformed metadata and persistent enabled flags block PASS. All six final rows are retained in the JSON receipt even if one fails.144 offline state-machine/formatter assertions pass; no new cloud execution, image scan, mutation or release approval is claimed. Source changes remain uncommitted; the original cloud cause is still pending actual table evidence.
+
+## Task 088 - Dedicated factory storage lifecycle, 2026-10-13
+
+[Task088](tasks/TASK-088-RECLAIM-FACTORY-STORAGE-AFTER-EVIDENCE-UPLOAD.md) implements storage reclamation on the user-confirmed dedicated Docker daemon. Preflight reclaims unused images/build cache. Data-producing jobs upload evidence before cleanup. Trivy and Grype now run sequentially; a Trivy finding failure still permits Grype when the build succeeded. Grype uses managed DB/scratch paths; exit codes, log streams and gates remain. Failed uploads hold local evidence and block later cleanup/next preflight.74 storage fixtures and144 ACR assertions PASS; all changed PowerShell and25 inline blocks parse. No corporate cleanup, new image scan, publication, commit or push occurred. Source is uncommitted; a fresh destination publish=false run is pending. Cold builds/scanner downloads take longer; peak scan disk capacity remains a real-run check.
+
+## Task 089 - Ordered ACR receipt report correction, 2026-10-13
+
+[Task089](tasks/TASK-089-FIX-ORDERED-ACR-RECEIPT-CONSOLE-CHECK.md) fixes the Task086 report writer's Hashtable-only ContainsKey call on an OrderedDictionary. The exact exception was reproduced offline using the production initializer and finally/report body. A key-membership check replaces the invalid method.260 expanded assertions PASS, including early failures, six-row final checks and real Markdown/step-summary output. No security gate, cleanup or registry lock policy changed. Source is uncommitted; no destination rerun, scan or release approval is claimed.
+
+Local commit follow-up, 2026-10-13: the user requested separate commits. README documentation is committed as00ccab1fb5f77767db491ec18599b16ea9619903. The ordered-receipt correction, its tests and Task089 records are committed together under `fix(ci): handle ordered ACR receipts in console reporting`; use the Git revision containing Task089 for the implementation hash. No push or new destination result is claimed.
+
+## Task 090 - Current publication policy, 2026-10-13
+
+[Task090](tasks/TASK-090-VERIFY-ACR-PUBLICATION-BY-REGISTRY-IDENTITY.md) records the user's decision to hold ACR write/delete protection enforcement. The current publisher applies no locks, requests no metadata_write scope and reports ReferenceStatus instead of ProtectionStatus. It still pushes the scanned content, pulls by registry digest, compares runtime/layers/platform, verifies both release aliases and reads all six tag/manifest references.285 offline assertions PASS, including zero metadata mutations, missing-reference/drift failures and real ordered-receipt reporting. Current copy files describe only upload/reference verification; hold rationale is retained in local task records. Older lock-policy descriptions remain historical evidence. Existing ACR settings were not modified; a fresh destination run remains pending.
+
+## Task 091 - Release version candidate after tag collision, 2026-10-13
+
+[Task091](tasks/TASK-091-UPDATE-RELEASE-VERSION-AFTER-ACR-TAG-COLLISION.md) records supplied run38384278948 at68c583ef83fa2e47570e46ff6845cf70ead3a44d: Ubuntu26, version1.1.0, source image identity checks VERIFIED, publication blocked before upload by an occupied OS tag with different content. The source release candidate is now1.1.1 with matching README examples. Collision diagnostics name the exact tag and config hashes.287 offline assertions PASS. Task090 policy and all scan/content gates remain; no existing release is overwritten.1.1.1 availability and fresh destination publication remain unverified.
+
+## Task 092 - Automatic publication identities and complete retries, 2026-10-13
+
+[Task092](tasks/TASK-092-GENERATE-PUBLICATION-VERSIONS-FROM-RUN-AND-ATTEMPT.md) implements `1.<run_id>.<run_attempt>` as the shared publication version. README and pipeline comments require Re-run all jobs: archives, scan evidence and approval belong to their build attempt. New runs/full retries publish distinct aliases while preserving prior names.344 offline assertions PASS, including three complete automatic publisher scenarios and rejection of old-attempt artifacts. The exporter preserves existing version/attempt binding; metadata policy and all scan/content gates remain unchanged. No new destination execution or image approval is claimed.
+
+## Task 093 - Image propagation to ARC ephemeral pods, 2026-10-13
+
+[Task093](tasks/TASK-093-EXPLAIN-IMAGE-PROPAGATION-TO-ARC-EPHEMERAL-PODS.md) explains the separate publication, promotion and runtime paths with Mermaid. The inspected reference arc/deploy.ps1 already translates project runnerImage into the Helm runner pod template and supports digest references. Publishing to ACR alone does not update that selection. New pods obtain the selected runner content through node pull access; running or already-created idle pods retain their image. Automatic publication identities do not imply automatic adoption. A candidate test, digest promotion and runtime imageID/job evidence are proposed, not executed. Only task documentation changed; no cluster, image or pipeline source was modified.
+
+### Task093 follow-up - Numbered publication explanation
+
+Task093 now includes an eight-step Mermaid publication flow: build/scan, approve evidence, load the saved archive, authenticate/check tag collisions, push build tags, verify both images by registry digest, create release aliases, and check six references/write the receipt. This is a source-based explanation, not a new publication result. Partial uploads can remain after a later failure. ARC image selection remains a separate action. No pipeline source or cluster configuration changed.
+
+## Task094 - Current runner publication, 2026-10-13
+
+[Task094](tasks/TASK-094-PUBLISH-RUNNER-WITH-BUILD-AND-RELEASE-TAGS.md) supersedes the two-image publication path: both targets are still built/scanned, but only the runner is published. Its build tag records source/run/attempt and its release tag records the generated version; both resolve to one verified manifest. The final table has three runner references. Existing OS tags are outside this path and remain unchanged; OS scan failures still block approval.468 offline assertions and25 inline PowerShell parses PASS. Current source/package is prepared for local checkpoint; no destination execution or ARC promotion is claimed. Task094 contains the numbered Mermaid flow and latest copy guide.
+
+## Task095 - Tagging recommendation for three runner families, 2026-10-13
+
+[Task095](tasks/TASK-095-REVIEW-TAGS-FOR-THREE-UBUNTU-RUNNER-FAMILIES.md) confirms Ubuntu22.04/24.04/26.04, all linux/amd64, as the current catalog families. Recommend the existing per-family build tag and generated release tag in arc-runner-base; both resolve to one runner registry digest. Select that verified digest for ARC during the recorded drain/update sequence. The version is a publication identity, independent of runner binary/tool versions. Source remains5f91047; this is a documentation recommendation with no new image or cloud execution.
+
+## Task096 - Current latest and dated runner tags, 2026-10-13
+
+[Task096](tasks/TASK-096-PUBLISH-FAMILY-LATEST-AND-DATED-RUNNER-BUILD-TAGS.md) records the owner's selected moving runner-<profile>-latest alias plus full-commit/run/attempt/UTC-export-time build tag, for Ubuntu22/24/26. Existing different tag content is no longer rejected. The publisher pushes/verifies the runner, updates selected family latest with the same raw manifest bytes and checks three references. Both images still require scans; OS registry references stay outside publication.718 offline assertions and25 inline PowerShell parses PASS. Runtime latest needs explicit Always, controlled drain/update/resume and pod imageID verification; the reference deployment script needs review for pull policy and zero maximum handling. No live publication or adoption is claimed. Task096 supersedes fixed release tags and the earlier collision policy; older records remain historical.
+
+## Task098 - Project driven tool installation research, 2026-10-13
+
+[Task098](tasks/TASK-098-RESEARCH-PROJECT-DRIVEN-RUNNER-TOOL-INSTALLATION.md) compares eight practical approaches and recommends reviewed project manifests plus approved tool catalog/reusable toolsets, implemented through existing PowerShell/Docker stages and full-image gates. Future variant names must include toolset so different project requirements do not share an OS-only latest alias. Start with two pilot projects, validated exact plans and functional tool probes; current publication source and package remain unchanged. This is research only, not a catalog, image or ARC implementation. Existing unrelated Task097 work was preserved.
+
+## Task099 - JSON timestamp publication fix, 2026-10-13
+
+[Task099](tasks/TASK-099-FIX-JSON-HANDOFF-TIMESTAMP-FOR-ACR-TAGS.md) reproduces the supplied timestamp exception using PowerShell7.6.5 and the actual checksum handoff reader. ConvertFrom-Json returns UTC DateTime; the original string parameter lost UTC format. The helper now preserves typed UTC values while retaining string validation and existing naming/replacement policy.749 offline assertions and25 inline PowerShell parses PASS. The two-file fix awaits destination dispatch; no image scan, registry mutation or ARC rollout ran. Separate Task098 research is preserved.
+
+## Task100 - Demo preparation, 2026-10-13
+
+Use [Client demo preparation](client-demo/CLIENT-DEMO-PREPARATION.md) for Thursday15October2026. It covers current source24dfcca, every script/test, six numbered diagrams, detailed Dockerfile stages, identity/security/publication/storage and planned ARC adoption. Rehearse section18 and use the status/evidence matrix to distinguish historical Local scans, source/offline verification and pending fresh corporate publication/runtime acceptance. This is documentation only, not a deployment milestone. [Task100](tasks/TASK-100-CREATE-COMPREHENSIVE-ARC-FACTORY-DEMO-GUIDE.md) retains review evidence; preserve Task098's separate research scope.
+
+## Task106 - Validated Local .NET source rebuild, 14 October 2026
+
+The Ubuntu24 corporate run38518668069 blocked publication on32 Trivy HIGH records. The records describe bundled .NET8.0.30 and PKCS10.0.11 across repeated runner dependency files. The matching Grype run reported no HIGH/CRITICAL records. Task105 keeps the two engines' database times and exact image identities separate. No scanner gate was removed.
+
+The owner selected a repair with .NET8.0.32 and PKCS10.0.13. Task106 validated it in the isolated feature/runner-dotnet-security-repair candidate. All 21 tested source files are now copied and hash-verified in release/honeywell-factory. The changes are uncommitted. Local Ubuntu24 acceptance passed; Honeywell acceptance remains pending.
+
+The candidate adds a fourth Dockerfile stage, runner-dotnet-builder. It rebuilds runner2.337.0 from verified source with SDK8.0.426. It pins PKCS, Asn1 and Bcl.Cryptography to10.0.13. NuGet lock records bind the complete transitive graph. The builder compares actual runtime/DLL bytes with verified input assets. The final stage receives a rebuilt archive through a read-only RUN mount, then performs the existing Node/npm repair. The SDK, source and package cache stay outside the final image.
+
+Current configured flow. Steps 1–8 passed locally on Ubuntu24. Registry publication and ARC adoption are planned destination steps:
+
+```mermaid
+flowchart TD
+    N01["1. Resolve the selected Ubuntu profile and verified inputs"] --> N02["2. Build and validate the hardened OS"]
+    N02 --> N03["3. Rebuild Kustomize with pinned Go"]
+    N02 --> N04["4. Rebuild runner binaries with patched .NET and packages"]
+    N03 --> N05["5. Assemble runner tools and repaired payload"]
+    N04 --> N05
+    N05 --> N06["6. Test actual bytes, listener and tools as UID 1001"]
+    N06 --> N07["7. Save exact images and hash the build handoff"]
+    N07 --> N08["8. Trivy and then Grype scan both saved images"]
+    N08 --> N09{"9. All security and evidence gates pass?"}
+    N09 -->|Yes, publication requested| N10["10. Publish and verify runner build and latest tags"]
+    N09 -->|No| N11["11. Keep reports and block publication"]
+    N10 --> N12["12. Adopt the verified runner through a separate ARC deployment"]
+```
+
+The source SHA identifies the code input. The archive SHA identifies rebuilt bytes. The existing image handoff then records config digest, runtime configuration, ordered layer diffIDs and platform. Publication continues to verify that exact scanned image. The .NET repair does not rebuild an image during scanning or publication.
+
+Current Task106 result: the exact 21 tested source files are applied in the local mirror as uncommitted changes. Final Ubuntu24 image tests, UID1001 cryptography, 182 runtime asset checks, 969 offline assertions, all four Local scanner gates and exact-image handoff PASS. Both images have zero HIGH/CRITICAL records; LOW/MEDIUM records remain. Destination Actions, final Ubuntu22/26 and ARC acceptance remain pending. See [Task106](tasks/TASK-106-REBUILD-RUNNER-WITH-PATCHED-DOTNET-AND-CRYPTOGRAPHY.md) for identities, evidence and the copy bundle.
+
+
+## Task109 - Clear-English demo edition, 14 October 2026
+
+Use [Client demo preparation in clear English](client-demo/CLIENT-DEMO-PREPARATION-ASD-STE100.md) for the current four-stage source and Task106 repair. The separate guide covers the original guide's topics, every script/test, SHA transfer, current and historical results, and a 15-minute demo procedure. This is documentation only. The original guide and existing source changes are preserved. [Task109](tasks/TASK-109-CREATE-CLEAR-ENGLISH-CLIENT-DEMO-GUIDE.md) records document review and handover.
+
+## Task108 - Official runner comparison,14 October2026
+
+[Task108](tasks/TASK-108-VALIDATE-OFFICIAL-RUNNER-2338-SECURITY-REPLACEMENT.md) completes actual official2.338.0 archive inspection and an isolated Ubuntu24 image comparison. The archive and installed DLLs contain .NET8.0.31 and PKCS/Asn1/Bcl.Cryptography10.0.12. The listener, tools and UID1001 probes PASS. Required patched-version acceptance FAILS. Fresh Local runner Trivy0.74.0 reports32HIGH/0CRITICAL; Grype0.119.0 reports7HIGH/0CRITICAL. Both OS scans PASS. Exact-image config/layer/platform and report bindings PASS. No source was promoted. Keep Task106's tested8.0.32/10.0.13 repair and its source bundle. This comparison does not change publication or ARC configuration.
+
+## Task112 - Workflow and SHA flowchart companion,15 October2026
+
+[Workflow and SHA traceability charts](client-demo/IMAGE-FACTORY-WORKFLOW-AND-SHA-TRACEABILITY.md) contains27 numbered Mermaid diagrams only. It maps all6 jobs,52 steps,39 script names with execution/scope notes, four Dockerfile stages, all SHA handoffs, native evidence, gated ACR publication, cleanup and retry behavior. [Task112](tasks/TASK-112-CREATE-WORKFLOW-AND-SHA-TRACEABILITY-FLOWCHARTS.md) retains static coverage/source review. This is documentation only; the workflow and its acceptance state did not change.
