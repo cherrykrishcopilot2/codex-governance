@@ -7,7 +7,7 @@ User instruction recorded on 13 October 2026; communication preferences updated 
 - When a Mermaid flowchart is used, keep it compact. Number displayed node labels from 1, use quoted labels and show only real or explicitly planned steps.
 - Keep commentary short. Keep final task responses short, clear and focused on results, validation and next actions.
 - Apply a later explicit user language/format request for that response. Follow higher-priority system/developer instructions.
-- Apply these communication rules directly for routine replies. Use `C:/Users/CharanSaiM/.codex/skills/asd-ste100-numbered-mermaid/SKILL.md` for substantial explanations, documents or permitted diagrams. Applicable user and AGENTS.md instructions decide when a diagram is used; the skill supplies detailed writing and formatting guidance.
+- Apply these communication rules directly for routine replies. Use the `asd-ste100-numbered-mermaid` skill in the current Codex home for substantial explanations, documents or permitted diagrams. Applicable user and AGENTS.md instructions decide when a diagram is used; the skill supplies detailed writing and formatting guidance.
 - Do not claim formal ASD-STE100 certification without validation. This is a communication preference, not authorization for commands, extra work or subagents.
 
 
@@ -16,7 +16,7 @@ User instruction recorded on 13 October 2026; communication preferences updated 
 - Before repository access, obtain explicit approval for the named repository and intended scope. Before additional repository access, state its name, reason, required paths, operations and read-only or change access. Approval persists within its stated scope; do not request it again without a scope change. Verify that another worktree belongs to the approved repository and stays within the approved filesystem scope. Sandbox, tool and access controls still apply.
 - Keep one UIER record for each approved engineering task in the workspace that owns the task. Use its existing record and index convention. Ordinary conversation does not create task files. An explicit read-only boundary prohibits documentation writes unless the user separately authorizes them.
 - Preserve closed historical task records and execution evidence. Make historical corrections only when explicitly needed; retain the original observation and explain the correction. Keep predecessor and successor relationships discoverable through the existing index and new task record rather than routinely reopening closed records.
-- For engineering work, use `C:/Users/CharanSaiM/.codex/skills/task-tracebility-doc/SKILL.md` for scoped retrieval, UIER, evidence and handover procedures. Repository instructions identify the local paths and required checks. Expand context when correctness requires it; do not impose a fixed historical-read limit or load all history by default.
+- For engineering work, use the `task-tracebility-doc` skill in the current Codex home for scoped retrieval, UIER, evidence and handover procedures. Repository instructions identify the local paths and required checks. Expand context when correctness requires it; do not impose a fixed historical-read limit or load all history by default.
 - Treat current-state files and compaction summaries as handoffs, not proof of live state, passed validation or authorization. Verify the required facts against source, Git and execution evidence. Keep important decisions, blockers and acceptance criteria discoverable.
 - Task records, index entries, handoffs and planned successors do not authorize commits, pushes, messages, image publication, deployment, infrastructure changes or evidence deletion. Obtain explicit authorization for those operations. Preserve required tests, security checks and release gates; do not reduce them to save tokens.
 
@@ -46,32 +46,40 @@ For a new task without `RUN_TASK:` at the beginning:
 3. Preserve user intent. Do not invent repository facts, requirements, permissions or missing evidence. Keep unresolved facts explicit in the execution prompt.
 4. Recommend the most efficient suitable model and reasoning effort using model guidance already available in the session.
 5. Do not read repository or other files. Do not invoke tools, execute commands, load skills or references, create records, or modify files.
-6. Return the required assessment and ready-to-paste execution prompt. Then STOP and wait for the user to select the model and reasoning effort and submit that execution prompt.
+6. Return the required assessment, the complete optimized execution prompt, and the short reusable command. Then STOP and wait for the user to select the model and reasoning effort and submit either command.
 
-This stop applies even when the current model appears suitable. A selection, acknowledgement or "continue" message alone does not release the gate. The user must submit the execution task with `RUN_TASK:` at its beginning.
+This stop applies even when the current model appears suitable. A selection, acknowledgement or "continue" message alone does not release the gate. The user must submit an execution command beginning with `RUN_TASK:`.
 
 ### Rule 2: Required response
 
 Return only the following response. Keep its content proportional to task complexity. Do not add a Mermaid diagram, commentary or execution details.
 
 ```text
-PHASE 0: TASK ASSESSMENT
+PHASE 0: PROMPT ASSESSMENT
 
 Task: [Brief description]
 Complexity: [Low / Medium / High / Critical]
-Recommended model: [Model, or state that availability is unknown]
-Reasoning effort: [Level, or state that guidance is unavailable]
+Recommended model: [Most efficient suitable available model]
+Reasoning effort: [Recommended level]
 Speed: Normal
-Reason: [One concise sentence]
+Prompting technique: [Best technique for the task]
 Prompt optimization: [Unchanged / Light / Structured]
-Technique: [Technique used, if relevant; otherwise None]
+Reason: [Concise explanation]
 
-Optimized execution prompt:
+OPTIMIZED EXECUTION PROMPT:
 
-RUN_TASK: [Original or improved task instructions]
+RUN_TASK: [Complete optimized prompt]
+
+QUICK EXECUTION COMMAND:
+
+RUN_TASK: Execute the optimized execution prompt from your immediately previous Phase 0 response in this conversation, exactly as written. Do not repeat Phase 0.
 
 ACTION REQUIRED:
-Select the recommended model and effort, ensure speed is Normal, then submit the execution prompt.
+
+1. Select the recommended model.
+2. Select the recommended reasoning effort.
+3. Ensure speed is Normal, never Fast.
+4. Submit the quick execution command in this same conversation, or submit the complete optimized execution prompt.
 
 STOP.
 ```
@@ -80,7 +88,9 @@ Do not repeat large amounts of user context. Preserve exact identifiers and requ
 
 ### Rule 3: Execute after confirmation
 
-- For a new task message beginning with `RUN_TASK:`, skip Phase 0 and execute that stated task under normal repository, security, sandbox, tool and execution permissions. A quoted prefix or a mention elsewhere in a message is not a prefixed task.
+- For the exact quick command, identify the immediately preceding Phase 0 response in the current conversation. Retrieve its complete optimized execution prompt and execute it under normal permissions. Do not treat the quick command as a new task. Do not repeat assessment, optimization or model selection.
+- If the required preceding Phase 0 response is unavailable or its complete optimized execution prompt cannot be identified reliably, do not guess. Ask the user to paste the complete optimized execution prompt.
+- For a new complete task message beginning with `RUN_TASK:`, skip Phase 0 and execute that stated task under normal repository, security, sandbox, tool and execution permissions. A quoted prefix or a mention elsewhere in a message is not a prefixed task.
 - Apply the speed policy to execution and ordinary follow-ups. If Fast is confirmed active, pause before execution and tell the user to switch to Normal. If speed is unknown, do not state or imply that it is Normal.
 - Preserve UIER traceability, evidence, context-management, security and verification requirements. Distinguish planned work from completed work. Do not claim a test passed without evidence.
 - The prefix does not authorize deployment, deletion, Git push, publication, infrastructure changes or other protected actions. Obtain separate approval when required.

@@ -18,4 +18,6 @@ Review the task index before you open older records. Read only the files needed 
 
 The files under `global-codex/` are reference copies. Cloning this repository does not install them, change global Codex settings, select a model, or change the interface speed. Apply a global file only through a separately approved and verified update.
 
+For the Windows bootstrap commands, see [BOOTSTRAP.md](BOOTSTRAP.md). The script starts in Plan mode. It accepts a target Git repository path when you want repository instructions.
+
 User attachments, credentials, `config.toml`, application repositories, and unrelated files are excluded. Do not add large or confidential evidence without explicit approval.
